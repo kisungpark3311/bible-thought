@@ -1,0 +1,533 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#173f35">
+  <title>중국어(간자체) 독해 시 정동사 · 분사 · 투부정사 판별법</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@400;600;700&family=Noto+Serif+SC:wght@400;600;700&family=Pretendard:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/font-kopub/1.0/KoPubBatang.css" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+  <style>
+    :root {
+      --ink: #222e2a;
+      --muted: #606c68;
+      --paper: #fffdf8;
+      --canvas: #edf1ec;
+      --green: #173f35;
+      --green-soft: #e9f1ec;
+      --gold: #b7863c;
+      --gold-soft: #f7efdf;
+      --line: #d6ddd7;
+      --body-size: 17px;
+    }
+    * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+    body {
+      margin: 0;
+      padding: 0;
+      background-color: var(--canvas);
+      color: var(--ink);
+      font-family: 'KoPub Batang', 'Noto Serif KR', 'Noto Serif SC', serif;
+      line-height: 1.82;
+      word-break: keep-all;
+    }
+    main {
+      max-width: 820px;
+      margin: 0 auto;
+      background: var(--paper);
+      min-height: 100vh;
+      box-shadow: 0 4px 28px rgba(23, 63, 53, 0.08);
+    }
+    header {
+      background: linear-gradient(135deg, #173f35 0%, #1f5144 100%);
+      color: var(--gold-soft);
+      padding: 36px 28px 34px;
+    }
+    .label {
+      font-family: 'Pretendard', sans-serif;
+      font-size: 12.5px;
+      font-weight: 600;
+      color: #e4bf7c;
+      letter-spacing: 0.6px;
+      margin-bottom: 12px;
+      display: block;
+    }
+    header h1 {
+      margin: 0 0 10px;
+      font-size: 26px;
+      font-weight: 700;
+      line-height: 1.38;
+      letter-spacing: -0.4px;
+      color: #fffdf8;
+    }
+    .meta-date {
+      font-family: 'Pretendard', sans-serif;
+      font-size: 13px;
+      color: rgba(247, 239, 223, 0.78);
+    }
+    .toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center;
+      padding: 12px 24px;
+      background: rgba(255, 253, 248, 0.96);
+      backdrop-filter: blur(6px);
+      border-bottom: 1px solid var(--line);
+      position: sticky;
+      top: 0;
+      z-index: 20;
+    }
+    .toolbar a.switch-link,
+    .toolbar button {
+      appearance: none;
+      font-family: 'Pretendard', sans-serif;
+      border: 1px solid var(--line);
+      background: #fff;
+      color: var(--muted);
+      border-radius: 20px;
+      padding: 6px 14px;
+      font-size: 12.5px;
+      font-weight: 600;
+      text-decoration: none;
+      cursor: pointer;
+      transition: all 0.18s ease;
+      white-space: nowrap;
+    }
+    .toolbar a.switch-link {
+      background: var(--gold-soft);
+      color: #7c581e;
+      border-color: #dec493;
+      margin-right: auto;
+    }
+    .toolbar a.switch-link:hover {
+      background: #f1e2c3;
+    }
+    .toolbar button.primary {
+      background: var(--green);
+      color: #fff;
+      border-color: var(--green);
+    }
+    .toolbar button:hover {
+      border-color: var(--green);
+      color: var(--green);
+    }
+    .toolbar button.primary:hover {
+      opacity: 0.92;
+      color: #fff;
+    }
+    .content {
+      padding: 36px 28px 64px;
+      font-size: var(--body-size);
+      transition: font-size 0.2s ease;
+    }
+    .content p { margin: 0 0 18px; }
+    .content h2 {
+      color: var(--green);
+      font-size: 1.25em;
+      font-weight: 700;
+      margin: 44px 0 18px;
+      padding: 10px 16px;
+      background: var(--green-soft);
+      border-left: 4px solid var(--gold);
+      border-bottom: 1px solid var(--line);
+      border-radius: 0 6px 6px 0;
+      line-height: 1.4;
+    }
+    .content h3 {
+      color: #1e4d41;
+      font-size: 1.08em;
+      font-weight: 700;
+      margin: 30px 0 12px;
+      padding-bottom: 4px;
+      border-bottom: 1px dashed var(--line);
+    }
+    .content h4 {
+      color: #7a551c;
+      font-size: 0.98em;
+      font-weight: 700;
+      margin: 22px 0 10px;
+    }
+    .content ul, .content ol {
+      margin: 0 0 20px;
+      padding-left: 24px;
+    }
+    .content li {
+      margin-bottom: 8px;
+    }
+    .content strong {
+      font-weight: 700;
+      color: #15382f;
+    }
+    .content code {
+      font-family: 'Noto Serif SC', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+      background: #f3efe4;
+      color: #173f35;
+      padding: 1px 6px;
+      border-radius: 4px;
+      font-size: 0.96em;
+      border: 1px solid #e4dcc8;
+    }
+    .content blockquote {
+      margin: 0 0 24px;
+      padding: 16px 20px;
+      background: var(--green-soft);
+      border-left: 4px solid var(--green);
+      border-radius: 0 6px 6px 0;
+      color: #193f35;
+    }
+    .content blockquote p:last-child { margin-bottom: 0; }
+    .content hr {
+      border: 0;
+      height: 1px;
+      background: var(--line);
+      margin: 36px 0;
+    }
+    .table-wrap {
+      width: 100%;
+      overflow-x: auto;
+      margin: 18px 0 26px;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+    }
+    .content table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.92em;
+      min-width: 560px;
+      margin: 0;
+    }
+    .content th {
+      background: #173f35;
+      color: #fffdf8;
+      font-family: 'Pretendard', 'Microsoft YaHei', sans-serif;
+      font-weight: 600;
+      text-align: left;
+      padding: 11px 13px;
+      border-bottom: 2px solid var(--gold);
+    }
+    .content td {
+      padding: 11px 13px;
+      border-top: 1px solid var(--line);
+      vertical-align: top;
+      line-height: 1.65;
+    }
+    .content tr:nth-child(even) td {
+      background: #faf8f2;
+    }
+    .mermaid-box {
+      margin: 22px 0 28px;
+      padding: 20px 14px;
+      background: #faf8f2;
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      overflow-x: auto;
+      text-align: center;
+    }
+    footer {
+      padding: 20px 28px 36px;
+      border-top: 1px solid var(--line);
+      font-family: 'Pretendard', sans-serif;
+      font-size: 12px;
+      color: var(--muted);
+      text-align: center;
+    }
+    @media (max-width: 640px) {
+      header { padding: 28px 20px 26px; }
+      header h1 { font-size: 21px; }
+      .toolbar { padding: 10px 16px; }
+      .content { padding: 26px 18px 48px; }
+      :root { --body-size: 15.5px; }
+    }
+    @media print {
+      body { background: #fff; }
+      .toolbar { display: none; }
+      main { box-shadow: none; max-width: 100%; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <span class="label">언어학 · 중국어 독해 가이드 (한국어판)</span>
+      <h1>중국어(간자체) 독해 시 정동사 · 분사 · 투부정사 판별법</h1>
+      <div class="meta-date">2026년 12월 22일</div>
+    </header>
+    <nav class="toolbar" aria-label="tools">
+      <a class="switch-link" href="./20261222_汉语_定式动词_分词_不定式_判别法_简体.html">简体中文판 보기 →</a>
+      <button type="button" onclick="adjustSize(-1)">A-</button>
+      <button type="button" onclick="adjustSize(1)">A+</button>
+      <button type="button" onclick="copyBody(this)">본문 복사</button>
+      <button type="button" onclick="sharePage()">공유</button>
+      <button type="button" class="primary" onclick="window.print()">인쇄</button>
+    </nav>
+    <article class="content" id="article-body">
+      <blockquote>
+<p><strong>핵심 전제</strong>: 현대 중국어(普通话)는 시제·인칭·수 굴절이 없는 <strong>고립어(Isolating Language)</strong>이므로, 영어처럼 형태소(<code>-ed</code>, <code>-ing</code>, <code>to V</code>)만 보고 정동사와 비정동사를 가를 수 없습니다.<br />
+대신 <strong>① 문장 내 위치(어순), ② 기능 표지(<code>的</code>·<code>着</code>·<code>了</code>·<code>被</code>), ③ 상위 동사의 의미·통제 구조(<code>连动句</code>·<code>兼语句</code>), ④ 독립 시제·조동사 결합 가능성(<code>会</code>·<code>了</code> 테스트)</strong>으로 판별합니다.</p>
+</blockquote>
+<hr />
+<h2>1. 학술적 배경: 중국어에도 정동사 vs 비정동사가 있는가?</h2>
+<p>현대 중국어 통사론에서 ‘정동사(finite) vs 비정동사(non-finite)’ 구별은 가장 유명한 논쟁 중 하나입니다.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>학술 입장</th>
+<th>대표 연구</th>
+<th>핵심 주장 및 독해 시 시사점</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>부정파</strong> (No Finiteness)</td>
+<td><strong>Hu, Pan, &amp; Xu (2001)</strong>, <em>“Is there a finite vs. nonfinite distinction in Chinese?”</em> (<em>Linguistics</em>)</td>
+<td>조동사 <code>会</code>, 상표지 <code>了</code>, 부정극어, 공주어 제약 등을 재검토한 결과 <strong>독립적인 정/비정동사 이분법이 증명되지 않는다</strong>고 비판. 형태 없는 중국어에 서구 문법 꼬리표를 억지로 붙이면 안 됨.</td>
+</tr>
+<tr>
+<td><strong>긍정파</strong> (Yes Finiteness)</td>
+<td><strong>C.-T. James Huang (1989)</strong>, <em>Pro-drop in Chinese</em>; <strong>T.-H. Jonah Lin (2011)</strong>, <em>“Finiteness of clauses and raising of arguments in Mandarin Chinese”</em> (<em>Linguistics</em>)</td>
+<td>형태 표지가 없을 뿐 통사적으로 <strong>유한절(TP 값 부여)</strong>과 <strong>비유한절(TP 비어 있음)</strong>이 나뉨. <code>说</code>(말하다)의 보문절은 독립된 <code>会</code>/<code>了</code>를 허용하지만, <code>设法</code>(시도하다)·<code>逼</code>(강요하다) 같은 통제 보문은 이를 제한함.</td>
+</tr>
+<tr>
+<td><strong>재구조화 절충안</strong></td>
+<td><strong>Thomas Grano (2015)</strong>, <em>Control and Restructuring</em> (Oxford Univ. Press)</td>
+<td>정/비정동사 꼬리표보다 <strong>단절(monoclausal) vs 복절(biclausal) 재구조화</strong>로 보아야 하며, 상표지 <code>了</code>/<code>过</code>의 제약은 상위 술어의 의미 선택과 절 압축에서 비롯됨.</td>
+</tr>
+<tr>
+<td><strong>기능문법 기반</strong></td>
+<td><strong>Li &amp; Thompson (1981)</strong>, <em>Mandarin Chinese: A Functional Reference Grammar</em></td>
+<td>굴절 없는 중국어는 <strong>연동문(连动句, Serial Verb Construction)</strong>과 <strong>겸어문(兼语句, Pivotal Construction)</strong>으로 다중 동사를 묶으며, <strong>시간 순서 = 어순</strong> 및 <strong><code>着</code>·<code>的</code></strong>가 주종 관계를 가름.</td>
+</tr>
+</tbody>
+</table></div>
+<blockquote>
+<p><strong>독해 전략의 결론</strong>: 중국어를 읽을 때 “이 단어가 문법적으로 분사인가?”를 묻기보다, <strong>“이 동사가 문장의 중심 사건(정동사 기능)인가, 명사·동작을 수식하는 배경(분사 기능)인가, 상위 동작의 목적·보충(투부정사 기능)인가?”</strong>로 판별하는 것이 학술적으로도 실전적으로도 가장 정확합니다.</p>
+</blockquote>
+<hr />
+<h2>2. 4단계 실전 판별 신호 (간자체 독해용)</h2>
+<h3>① 정동사(Finite Verb / 谓语中心词) — 문장의 ‘척추’ 찾기</h3>
+<p>한 문장(또는 절)에서 <strong>독립적으로 시간·부정·서법을 떠받치는 단 하나의 중심 동사</strong>입니다.</p>
+<ul>
+<li><strong>핵심 표지</strong>:</li>
+<li>바로 앞에 <strong>조동사(<code>会</code>, <code>能</code>, <code>要</code>, <code>可以</code>, <code>应该</code>)</strong> 또는 <strong>부정어(<code>不</code>, <code>没/没有</code>)</strong>가 올 수 있다.</li>
+<li>바로 뒤에 <strong>동태조사(<code>了</code>, <code>过</code>)</strong>가 붙어 사건의 완료/경험을 독립적으로 표시한다.</li>
+<li>문장 맨 끝의 <strong>어기조사(<code>了</code>, <code>吗</code>, <code>呢</code>, <code>吧</code>)</strong>의 지배를 받는다.</li>
+<li><strong>주의</strong>: <code>的</code>로 닫혀 명사 앞에 놓인 동사나, <code>着</code>로 묶여 뒤 동사 앞에 놓인 동사는 정동사 자리에서 한 발 물러난 <strong>종속 성분</strong>입니다.</li>
+</ul>
+<hr />
+<h3>② 분사(Participle 기능) — 명사 수식과 동시 상황 가르기</h3>
+<p>중국어에서 영어의 현재분사(<code>-ing</code>)·과거분사(<code>-ed</code>) 역할은 크게 <strong>두 가지 구조</strong>가 맡습니다.</p>
+<h4>A. 관형절(관계절, 定语): <code>[…… + V] + 的 + 명사</code></h4>
+<p>중국어 관계절은 <strong>핵심 명사가 맨 뒤(head-final)</strong>에 옵니다. <code>的</code> 앞의 동사구는 형태가 그대로여도 <strong>앞에서 명사를 꾸미는 분사 역할</strong>을 합니다.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>의미 결</th>
+<th>간자체 예문</th>
+<th>병음 및 영어 대응</th>
+<th>판별 단서</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>현재분사(능동·진행)</strong></td>
+<td><code>坐在窗边</code> <strong>的</strong> <code>老人</code></td>
+<td><em>zuò zài chuāngbiān de lǎorén</em> (the old man <strong>sitting</strong> by the window)</td>
+<td>수식받는 명사(<code>老人</code>)가 동작의 <strong>주체(행위자)</strong></td>
+</tr>
+<tr>
+<td><strong>현재분사(동시 태도)</strong></td>
+<td><code>哭着跑过来</code> <strong>的</strong> <code>孩子</code></td>
+<td><em>kūzhe pǎo guòlái de háizi</em> (the child <strong>running</strong> over <strong>crying</strong>)</td>
+<td><code>着</code>가 붙은 채 <code>的</code> 안에 통째로 들어감</td>
+</tr>
+<tr>
+<td><strong>과거분사(피동·완료)</strong></td>
+<td><code>被雨淋湿</code> <strong>的</strong> <code>衣服</code></td>
+<td><em>bèi yǔ línshī de yīfu</em> (clothes <strong>soaked</strong> by the rain)</td>
+<td><code>被</code>·<code>由</code>·<code>受</code> 피동 표지 + <code>的</code></td>
+</tr>
+<tr>
+<td><strong>과거분사(목적어 수식)</strong></td>
+<td><code>他昨天买</code> <strong>的</strong> <code>书</code></td>
+<td><em>tā zuótiān mǎi de shū</em> (the book <strong>bought</strong> by him yesterday)</td>
+<td>수식받는 명사(<code>书</code>)가 동작의 <strong>대상(목적어)</strong></td>
+</tr>
+</tbody>
+</table></div>
+<blockquote>
+<p><strong>독해 팁</strong>: 긴 간자체 문장이 막힐 때는 먼저 <strong><code>的 + 명사</code></strong> 덩어리에 대괄호 <code>[ … 的 ] 명사</code>를 쳐서 걷어내면, 뒤에 남은 <strong>진짜 정동사</strong>가 한눈에 드러납니다.</p>
+</blockquote>
+<h4>B. 부사절·동시상황 분사구문: <code>V₁ + 着 + V₂</code> (Li &amp; Thompson 1981)</h4>
+<p>주어 뒤에서 두 동작이 이어질 때, 앞 동사에 지속 표지 <strong><code>着(zhe)</code></strong>가 붙으면 <strong>V₁은 배경·방식(분사구문)</strong>, <strong>V₂가 중심 사건(정동사)</strong>이 됩니다.</p>
+<ul>
+<li><code>他</code> <strong><code>笑着</code></strong> <code>说。</code> (<em>Tā xiàozhe shuō.</em>) — He spoke <strong>smiling</strong>. (정동사: <code>说</code> / 분사 기능: <code>笑着</code>)</li>
+<li><code>别</code> <strong><code>站着</code></strong> <code>说话。</code> (<em>Bié zhànzhe shuōhuà.</em>) — Don't talk <strong>standing up</strong>. (정동사: <code>说话</code> / 분사 기능: <code>站着</code>)</li>
+<li><code>他</code> <strong><code>拿着</code></strong> <code>咖啡走进教室。</code> — <strong>Holding</strong> a coffee, he walked into the classroom. (정동사: <code>走进</code>)</li>
+</ul>
+<hr />
+<h3>③ 투부정사(to-Infinitive 기능) — 목적·요구·미실현 보충 동작 찾기</h3>
+<p>영어에서 <code>to V</code>가 맡는 <strong>‘~하기 위하여 / ~하도록 / ~하기로’</strong> 기능은 중국어에서 주로 <strong>세 가지 구문</strong>으로 나타납니다.</p>
+<h4>A. 연동문(连动句) 목적형: <code>来/去 (+ 장소) + V₂</code> · <code>为了 + V₁</code></h4>
+<p>주어가 하나이고 접속사 없이 동사가 이어질 때, <strong>이동 동사(<code>来/去/回/到</code>) 뒤의 V₂</strong>는 거의 항상 <strong>목적(<code>to V</code>)</strong>입니다(Chinese Grammar Wiki / Li &amp; Thompson 1981).</p>
+<ul>
+<li><code>他</code> <strong><code>去</code></strong> <code>超市</code> <strong><code>买</code></strong> <code>东西。</code> — He went to the supermarket <strong>to buy</strong> things. (정동사: <code>去</code> / 투부정사 기능: <code>买</code>)</li>
+<li><code>我</code> <strong><code>来</code></strong> <code>中国</code> <strong><code>学</code></strong> <code>汉语。</code> — I came to China <strong>to study</strong> Chinese. (정동사: <code>来</code> / 투부정사 기능: <code>学</code>)</li>
+<li><strong><code>为了</code></strong> <code>完成这个项目，他加班了。</code> — <strong>To finish</strong> this project, he worked overtime. (<code>为了</code> = in order to)</li>
+</ul>
+<h4>B. 겸어문(兼语句, Pivotal Construction): <code>S + V₁ + O(=S₂) + V₂</code></h4>
+<p>가운데 명사(<code>O=S₂</code>, 겸어/pivot)가 <strong>V₁의 목적어이자 V₂의 주어</strong>를 겸하는 구조입니다. V₁이 <strong>사역·요청·명령·허락 동사(<code>让/请/叫/派/劝/允许/逼/鼓励</code>)</strong>일 때, <strong>V₂는 전형적인 목적격 보어 투부정사(<code>to V</code>)</strong>에 대응합니다.</p>
+<ul>
+<li><code>老师</code> <strong><code>派</code></strong> <code>我</code> <strong><code>去</code></strong> <code>北京。</code> — The teacher sent me <strong>to go</strong> to Beijing. (정동사: <code>派</code> / 투부정사 기능: <code>去</code>)</li>
+<li><code>他</code> <strong><code>请</code></strong> <code>我</code> <strong><code>吃饭</code></strong> <code>。</code> — He invited me <strong>to eat</strong>. (정동사: <code>请</code> / 투부정사 기능: <code>吃饭</code>)</li>
+<li><code>我</code> <strong><code>想让</code></strong> <code>他</code> <strong><code>去</code></strong> <code>。</code> — I want <strong>him to go</strong>. (정동사: <code>想让</code> / 투부정사 기능: <code>去</code>)</li>
+</ul>
+<h4>C. 통제 동사(Control Verb) 뒤 보충절: <code>V₁(의지·시도·결정) + V₂</code></h4>
+<p><strong><code>想</code>, <code>打算</code>, <code>准备</code>, <code>决定</code>, <code>试图</code>, <code>设法</code>, <code>拒绝</code>, <code>希望</code></strong> 뒤의 V₂는 상위 동사의 시점·주어에 종속되어 <strong>독립된 <code>会</code>·<code>了</code>를 붙이기 어려운 미실현 보문</strong>입니다(Huang 1989; Grano 2015).</p>
+<ul>
+<li><code>他</code> <strong><code>决定</code></strong> <code>明天</code> <strong><code>出发</code></strong> <code>。</code> — He decided <strong>to leave</strong> tomorrow. (<code>决定出发</code>에서 <code>出发</code>는 <code>决定</code> 뒤에 묶임)</li>
+<li><code>她</code> <strong><code>设法</code></strong> <strong><code>解决</code></strong> <code>这个问题。</code> — She tried <strong>to solve</strong> this problem. (<code>*她设法会解决…</code> 비문 → 비정동사성 진단!)</li>
+</ul>
+<hr />
+<h2>3. 한눈에 보는 판별 의사결정표 (<code>[V]</code>를 만났을 때)</h2>
+<div class="mermaid-box"><div class="mermaid">
+flowchart TD
+    V[&quot;문장 속 동사 V 발견&quot;] --&gt; Q1{&quot;V 뒤에 &#x27;的 + 명사&#x27;가 있나?&quot;}
+    Q1 -- 예 --&gt; A1[&quot;분사 기능 (관형절/관계절)&lt;br/&gt;행위자 수식=현재분사 / 피동·대상 수식=과거분사&quot;]
+    Q1 -- 아니오 --&gt; Q2{&quot;V 뒤에 &#x27;着&#x27;가 붙고&lt;br/&gt;바로 뒤에 다른 동사 V₂가 있나?&quot;}
+    Q2 -- 예 --&gt; A2[&quot;분사구문 기능 (동시/방식)&lt;br/&gt;V=배경(-ing), V₂=정동사 후보&quot;]
+    Q2 -- 아니오 --&gt; Q3{&quot;앞에 이동(来/去)·사역(让/请/派)·&lt;br/&gt;통제(想/决定/试图) 동사가 있나?&quot;}
+    Q3 -- 예 --&gt; A3[&quot;투부정사 기능 (목적·보충)&lt;br/&gt;&#x27;V 앞에 독립 会/了 삽입 불가&#x27; 테스트 확인&quot;]
+    Q3 -- 아니오 --&gt; Q4{&quot;조동사·부정어·了/过·문말 조사와&lt;br/&gt;독립적으로 결합하나?&quot;}
+    Q4 -- 예 --&gt; A4[&quot;정동사 (문장의 중심 술어)&quot;]
+    Q4 -- 아니오 --&gt; A5[&quot;복합술어·결과보어·병렬동사 재점검&quot;]
+</div></div>
+<hr />
+<h2>4. 독해할 때 자주 걸리는 함정 3가지</h2>
+<ol>
+<li><strong><code>V + 的</code> vs <code>是 …… 的</code> 강조 구문</strong>
+   - <code>昨天</code> <strong><code>买</code></strong> <code>的</code> <strong><code>书</code></strong> → 명사(<code>书</code>)가 뒤에 있음 = <strong>분사(관계절)</strong>.
+   - <code>这本书</code> <strong><code>是</code></strong> <code>昨天</code> <strong><code>买</code></strong> <code>的。</code> → 문장 끝에 <code>的</code>가 닫힘 = <strong>이미 벌어진 일의 시간·장소·방식을 강조하는 정동사 구문</strong>(분사 아님!).</li>
+<li><strong><code>V₁ + 着 + V₂</code>에서 ‘단순 지속 정동사’ vs ‘분사구문’</strong>
+   - <code>门</code> <strong><code>开着</code></strong> <code>。</code> → 뒤에 다른 동사가 없음 = <strong>정동사</strong>(상태 지속: <em>is open</em>).
+   - <code>他</code> <strong><code>笑着</code></strong> <code>开门。</code> → 뒤에 동사(<code>开</code>)가 옴 = <code>笑着</code>는 <strong>분사구문</strong>, <code>开</code>가 <strong>정동사</strong>.</li>
+<li><strong>표면이 똑같은 <code>N₁ + V₁ + N₂ + V₂</code> (겸어문 vs 내포절)</strong>
+   - <code>我</code> <strong><code>派</code></strong> <code>他</code> <strong><code>去</code></strong> <code>。</code> (겸어문, V₁=사역·파견): V₂에 독립 <code>会/了</code> 불가 → <strong><code>去</code>는 투부정사 기능</strong>.
+   - <code>我</code> <strong><code>知道</code></strong> <code>他</code> <strong><code>去了</code></strong> <code>。</code> (내포절/목적어절, V₁=인식·발화 <code>说/知道/觉得</code>): V₂에 독립 <code>会/了</code> 자유 결합 → <strong><code>去</code>도 종속절 안의 정동사!</strong> (Huang 1989의 대표 진단법).</li>
+</ol>
+<hr />
+<h2>5. 실전 간자체 복합문 3분 분해 예시</h2>
+<blockquote>
+<p><strong>예문</strong>: <code>昨天刚从医院回来的他，坐在窗边笑着让女儿去买一本用来学习的书。</code></p>
+</blockquote>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>구간</th>
+<th>형태소·표지</th>
+<th>판별 결과</th>
+<th>해석</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>[昨天刚从医院回来]的</code> <code>他</code></td>
+<td><code>… 的 + 명사(他)</code></td>
+<td><strong>분사 기능 (관계절·완료)</strong></td>
+<td>어제 막 병원에서 돌아온 그는</td>
+</tr>
+<tr>
+<td><strong><code>坐</code></strong> <code>在窗边</code></td>
+<td>독립 위치/자세 동사</td>
+<td><strong>연동문 선행 동사(정동사 축 1)</strong></td>
+<td>창가에 앉아</td>
+</tr>
+<tr>
+<td><strong><code>笑着</code></strong></td>
+<td><code>V + 着 + 다음 동사</code></td>
+<td><strong>분사구문 기능 (<code>-ing</code>)</strong></td>
+<td>웃으며</td>
+</tr>
+<tr>
+<td><strong><code>让</code></strong> <code>女儿</code></td>
+<td>사역·요청 <code>V₁ + 겸어(女儿)</code></td>
+<td><strong>정동사 (문장 중심 술어)</strong></td>
+<td>딸에게 … 시켰다</td>
+</tr>
+<tr>
+<td><strong><code>去</code></strong> <code>买</code></td>
+<td>겸어문 <code>V₂</code> (이동)</td>
+<td><strong>투부정사 기능 1 (<code>to go</code>)</strong></td>
+<td>가서</td>
+</tr>
+<tr>
+<td><strong><code>买</code></strong> <code>一本…书</code></td>
+<td>목적 연동 <code>V₃</code></td>
+<td><strong>투부정사 기능 2 (<code>to buy</code>)</strong></td>
+<td>… 책을 사 오도록</td>
+</tr>
+<tr>
+<td><code>[用来学习]的</code> <code>书</code></td>
+<td>목적 <code>用来 + V</code> + <code>的 + 书</code></td>
+<td><strong>투부정사 내포 분사절</strong></td>
+<td>공부하는 데 쓰이는(공부할) 책</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>자연스러운 번역</strong>: <em>“어제 막 병원에서 돌아온 그는 창가에 앉아 웃으며 딸에게 공부할 책을 한 권 사 오라고 했다.”</em></p>
+<hr />
+<h2>6. 참고 논문 및 주요 문법 자료</h2>
+<ol>
+<li><strong>Huang, C.-T. James (1989).</strong> <em>Pro-drop in Chinese: A Generalized Control Theory.</em> (In <em>The Null Subject Parameter</em>, Kluwer.) — 중국어 통제 보문에서 <code>会</code>/<code>了</code> 분포를 활용한 정/비정동사 판별의 고전.</li>
+<li><strong>Hu, Jianhua, Pan, Haihua, &amp; Xu, Liejiong (2001).</strong> <em>Is there a finite vs. nonfinite distinction in Chinese?</em> <em>Linguistics</em>, 39(6), 1117–1148. — 기존 정/비정동사 진단법의 한계를 체계적으로 반박한 대표 논문.</li>
+<li><strong>Lin, Tzong-Hong Jonah (2011).</strong> <em>Finiteness of clauses and raising of arguments in Mandarin Chinese.</em> <em>Linguistics</em>, 49(3), 501–539. — 문말 <code>了</code>·조동사 작용역 및 인상(raising) 구문을 통해 중국어 유한/비유한 절 차이를 옹호.</li>
+<li><strong>Grano, Thomas (2015).</strong> <em>Control and Restructuring.</em> Oxford University Press. — 통제 구문을 비정동사성 대신 단절/복절 재구조화로 재분석.</li>
+<li><strong>Li, Charles N., &amp; Thompson, Sandra A. (1981).</strong> <em>Mandarin Chinese: A Functional Reference Grammar.</em> University of California Press. — 연동문(Serial Verb Construction), 겸어문(Pivotal Construction), <code>着</code>·<code>的</code>의 기능문법 표준 레퍼런스.</li>
+<li><strong>국내 학술 탐색 (KCI)</strong>: 한국중국언어학회 <em>『중국어연구』</em> 등 — <code>겸어문</code>·<code>연동문</code>·<code>정어(定语)</code> 통사 층차 및 의미역 변별 연구 다수.</li>
+<li><strong>온라인 문법 레퍼런스</strong>: <em>Chinese Grammar Wiki</em> (AllSet Learning) / <em>Wikipedia: Chinese grammar</em> — 연동문(<code>来/去</code> 목적), <code>的</code> 관계절, <code>着</code> 동시 동작의 실용 예문 가이드.</li>
+</ol>
+    </article>
+    <footer>
+      언어학 · 중국어 독해 가이드 (한국어판) · 2026년 12월 22일
+    </footer>
+  </main>
+  <script>
+    mermaid.initialize({
+      startOnLoad: true,
+      theme: 'base',
+      themeVariables: {
+        primaryColor: '#e9f1ec',
+        primaryTextColor: '#173f35',
+        primaryBorderColor: '#173f35',
+        lineColor: '#b7863c',
+        secondaryColor: '#f7efdf',
+        tertiaryColor: '#fffdf8',
+        fontFamily: 'Pretendard, Microsoft YaHei, sans-serif'
+      }
+    });
+    let currentSize = parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--body-size')) || 17;
+    function adjustSize(delta) {
+      currentSize = Math.min(24, Math.max(13, currentSize + delta));
+      document.documentElement.style.setProperty('--body-size', currentSize + 'px');
+    }
+    function copyBody(btn) {
+      const text = document.getElementById('article-body').innerText;
+      navigator.clipboard.writeText(text).then(() => {
+        const orig = btn.innerText;
+        btn.innerText = '복사됨!';
+        setTimeout(() => { btn.innerText = orig; }, 1500);
+      });
+    }
+    function sharePage() {
+      if (navigator.share) {
+        navigator.share({ title: document.title, url: location.href }).catch(() => {});
+      } else {
+        navigator.clipboard.writeText(location.href);
+        alert(location.href);
+      }
+    }
+  </script>
+</body>
+</html>
