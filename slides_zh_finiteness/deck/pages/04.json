@@ -1,0 +1,140 @@
+{
+  "title": "三种句法功能总览 (3대 통사 기능 한눈에 보기)",
+  "type": "content",
+  "layout": "three_column_cards",
+  "background": "#FFFDF8",
+  "elements": [
+    {
+      "type": "text",
+      "x": 70,
+      "y": 40,
+      "w": 900,
+      "h": 28,
+      "paragraphs": [{ "runs": [{ "text": "01  ·  OVERVIEW (전체 구조)", "sizePt": 14, "bold": true, "color": "#B7863C", "font": "Microsoft YaHei" }] }]
+    },
+    {
+      "type": "text",
+      "x": 1130,
+      "y": 40,
+      "w": 80,
+      "h": 28,
+      "paragraphs": [{ "align": "right", "runs": [{ "text": "04 / 12", "sizePt": 14, "color": "#52615B", "font": "Microsoft YaHei" }] }]
+    },
+    {
+      "type": "shape",
+      "shape": "rect",
+      "x": 70,
+      "y": 76,
+      "w": 1140,
+      "h": 1,
+      "fill": "#D4DCD6"
+    },
+    {
+      "type": "text",
+      "x": 70,
+      "y": 98,
+      "w": 1140,
+      "h": 54,
+      "paragraphs": [{ "runs": [{ "text": "三种句法功能总览 (3대 통사 기능 한눈에 보기)", "sizePt": 32, "bold": true, "color": "#173F35", "font": "Microsoft YaHei" }] }]
+    },
+    {
+      "type": "shape",
+      "shape": "rect",
+      "x": 70,
+      "y": 192,
+      "w": 360,
+      "h": 428,
+      "fill": "#EDF2EE",
+      "stroke": { "color": "#173F35", "widthPt": 1.5 }
+    },
+    {
+      "type": "shape",
+      "shape": "rect",
+      "x": 70,
+      "y": 192,
+      "w": 360,
+      "h": 10,
+      "fill": "#173F35"
+    },
+    {
+      "type": "text",
+      "x": 96,
+      "y": 225,
+      "w": 308,
+      "h": 365,
+      "paragraphs": [
+        { "spaceAfterPt": 6, "runs": [{ "text": "①  FINITE VERB", "sizePt": 14, "bold": true, "color": "#B7863C", "font": "Microsoft YaHei" }] },
+        { "spaceAfterPt": 16, "runs": [{ "text": "定式动词\n(정동사)", "sizePt": 28, "bold": true, "color": "#173F35", "font": "Microsoft YaHei" }] },
+        { "spaceAfterPt": 14, "runs": [{ "text": "句子的脊梁 (문장의 척추)", "sizePt": 18, "bold": true, "color": "#2C6E5D", "font": "Microsoft YaHei" }] },
+        { "lineSpacingPct": 145, "spaceAfterPt": 18, "runs": [{ "text": "独立承载时间 · 否定 · 情态\n(시제·부정·서법을 독립 담당)", "sizePt": 17, "color": "#173F35", "font": "Microsoft YaHei" }] },
+        { "lineSpacingPct": 140, "runs": [{ "text": "信号 (표지):\n会 · 能 · 不 · 没 · 了 · 过", "sizePt": 16, "color": "#52615B", "font": "Microsoft YaHei" }] }
+      ]
+    },
+    {
+      "type": "shape",
+      "shape": "rect",
+      "x": 460,
+      "y": 192,
+      "w": 360,
+      "h": 428,
+      "fill": "#F5F2EA",
+      "stroke": { "color": "#B7863C", "widthPt": 1.5 }
+    },
+    {
+      "type": "shape",
+      "shape": "rect",
+      "x": 460,
+      "y": 192,
+      "w": 360,
+      "h": 10,
+      "fill": "#B7863C"
+    },
+    {
+      "type": "text",
+      "x": 486,
+      "y": 225,
+      "w": 308,
+      "h": 365,
+      "paragraphs": [
+        { "spaceAfterPt": 6, "runs": [{ "text": "②  PARTICIPLE", "sizePt": 14, "bold": true, "color": "#B7863C", "font": "Microsoft YaHei" }] },
+        { "spaceAfterPt": 16, "runs": [{ "text": "分词功能\n(분사 기능)", "sizePt": 28, "bold": true, "color": "#173F35", "font": "Microsoft YaHei" }] },
+        { "spaceAfterPt": 14, "runs": [{ "text": "修饰与伴随 (수식·동시상황)", "sizePt": 18, "bold": true, "color": "#2C6E5D", "font": "Microsoft YaHei" }] },
+        { "lineSpacingPct": 145, "spaceAfterPt": 18, "runs": [{ "text": "相当于 -ing / -ed 修饰成分\n(명사 수식 또는 배경 동작)", "sizePt": 17, "color": "#173F35", "font": "Microsoft YaHei" }] },
+        { "lineSpacingPct": 140, "runs": [{ "text": "信号 (표지):\n[V + 的 + N]   ·   [V₁ + 着 + V₂]", "sizePt": 16, "color": "#52615B", "font": "Microsoft YaHei" }] }
+      ]
+    },
+    {
+      "type": "shape",
+      "shape": "rect",
+      "x": 850,
+      "y": 192,
+      "w": 360,
+      "h": 428,
+      "fill": "#EDF2EE",
+      "stroke": { "color": "#2C6E5D", "widthPt": 1.5 }
+    },
+    {
+      "type": "shape",
+      "shape": "rect",
+      "x": 850,
+      "y": 192,
+      "w": 360,
+      "h": 10,
+      "fill": "#2C6E5D"
+    },
+    {
+      "type": "text",
+      "x": 876,
+      "y": 225,
+      "w": 308,
+      "h": 365,
+      "paragraphs": [
+        { "spaceAfterPt": 6, "runs": [{ "text": "③  TO-INFINITIVE", "sizePt": 14, "bold": true, "color": "#B7863C", "font": "Microsoft YaHei" }] },
+        { "spaceAfterPt": 16, "runs": [{ "text": "不定式功能\n(투부정사 기능)", "sizePt": 28, "bold": true, "color": "#173F35", "font": "Microsoft YaHei" }] },
+        { "spaceAfterPt": 14, "runs": [{ "text": "目的与补足 (목적·보충)", "sizePt": 18, "bold": true, "color": "#2C6E5D", "font": "Microsoft YaHei" }] },
+        { "lineSpacingPct": 145, "spaceAfterPt": 18, "runs": [{ "text": "相当于 to V 未实现动作\n(의도·사역·통제 뒤 행동)", "sizePt": 17, "color": "#173F35", "font": "Microsoft YaHei" }] },
+        { "lineSpacingPct": 140, "runs": [{ "text": "信号 (표지):\n来/去 · 让/请/派 · 想/决定/设法", "sizePt": 16, "color": "#52615B", "font": "Microsoft YaHei" }] }
+      ]
+    }
+  ]
+}

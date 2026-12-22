@@ -1,0 +1,91 @@
+{
+  "title": "① 定式动词：句子的脊梁 (정동사: 문장의 척추)",
+  "type": "content",
+  "layout": "two_column_comparison",
+  "background": "#FFFDF8",
+  "elements": [
+    {
+      "type": "text",
+      "x": 70,
+      "y": 40,
+      "w": 900,
+      "h": 28,
+      "paragraphs": [{ "runs": [{ "text": "02  ·  FINITE VERB (정동사)", "sizePt": 14, "bold": true, "color": "#B7863C", "font": "Microsoft YaHei" }] }]
+    },
+    {
+      "type": "text",
+      "x": 1130,
+      "y": 40,
+      "w": 80,
+      "h": 28,
+      "paragraphs": [{ "align": "right", "runs": [{ "text": "05 / 12", "sizePt": 14, "color": "#52615B", "font": "Microsoft YaHei" }] }]
+    },
+    {
+      "type": "shape",
+      "shape": "rect",
+      "x": 70,
+      "y": 76,
+      "w": 1140,
+      "h": 1,
+      "fill": "#D4DCD6"
+    },
+    {
+      "type": "text",
+      "x": 70,
+      "y": 98,
+      "w": 1140,
+      "h": 54,
+      "paragraphs": [{ "runs": [{ "text": "① 定式动词：句子的脊梁 (정동사: 문장의 척추)", "sizePt": 32, "bold": true, "color": "#173F35", "font": "Microsoft YaHei" }] }]
+    },
+    {
+      "type": "shape",
+      "shape": "rect",
+      "x": 70,
+      "y": 185,
+      "w": 545,
+      "h": 430,
+      "fill": "#EDF2EE",
+      "stroke": { "color": "#D4DCD6", "widthPt": 1 }
+    },
+    {
+      "type": "text",
+      "x": 100,
+      "y": 215,
+      "w": 485,
+      "h": 380,
+      "paragraphs": [
+        { "spaceAfterPt": 16, "runs": [{ "text": "四大核心信号 (4대 핵심 표지)", "sizePt": 21, "bold": true, "color": "#173F35", "font": "Microsoft YaHei" }] },
+        { "bullet": true, "spaceAfterPt": 13, "lineSpacingPct": 130, "runs": [{ "text": "能愿动词 (조동사)\n会 · 能 · 要 · 可以 · 应该", "sizePt": 17, "color": "#173F35", "font": "Microsoft YaHei" }] },
+        { "bullet": true, "spaceAfterPt": 13, "lineSpacingPct": 130, "runs": [{ "text": "否定副词 (부정어)\n不 (비완결/의지) · 没/没有 (미완료)", "sizePt": 17, "color": "#173F35", "font": "Microsoft YaHei" }] },
+        { "bullet": true, "spaceAfterPt": 13, "lineSpacingPct": 130, "runs": [{ "text": "动态助词 (상표지)\n了 (완료) · 过 (경험)", "sizePt": 17, "color": "#173F35", "font": "Microsoft YaHei" }] },
+        { "bullet": true, "lineSpacingPct": 130, "runs": [{ "text": "句末语气词 (문말 어기조사)\n了 · 吗 · 呢 · 吧", "sizePt": 17, "color": "#173F35", "font": "Microsoft YaHei" }] }
+      ]
+    },
+    {
+      "type": "shape",
+      "shape": "rect",
+      "x": 655,
+      "y": 185,
+      "w": 555,
+      "h": 430,
+      "fill": "#F5F2EA",
+      "stroke": { "color": "#B7863C", "widthPt": 1.5 }
+    },
+    {
+      "type": "text",
+      "x": 685,
+      "y": 215,
+      "w": 495,
+      "h": 380,
+      "paragraphs": [
+        { "spaceAfterPt": 22, "runs": [{ "text": "典型例句 (대표 예문)", "sizePt": 22, "bold": true, "color": "#173F35", "font": "Microsoft YaHei" }] },
+        { "spaceAfterPt": 6, "runs": [{ "text": "他明天 会来。", "sizePt": 22, "bold": true, "color": "#173F35", "font": "Microsoft YaHei" }] },
+        { "spaceAfterPt": 24, "runs": [{ "text": "(그는 내일 올 것이다 — 조동사 会 + 定式)", "sizePt": 16, "color": "#52615B", "font": "Microsoft YaHei" }] },
+        { "spaceAfterPt": 6, "runs": [{ "text": "我 看过 这本书。", "sizePt": 22, "bold": true, "color": "#173F35", "font": "Microsoft YaHei" }] },
+        { "spaceAfterPt": 24, "runs": [{ "text": "(나는 이 책을 읽어 보았다 — 过 경험)", "sizePt": 16, "color": "#52615B", "font": "Microsoft YaHei" }] },
+        { "spaceAfterPt": 6, "runs": [{ "text": "我 知道 他 去了。", "sizePt": 22, "bold": true, "color": "#B7863C", "font": "Microsoft YaHei" }] },
+        { "lineSpacingPct": 135, "runs": [{ "text": "(나는 그가 갔다는 것을 안다\n — 去 亦为宾语从句中的定式动词 / 내포절 정동사)", "sizePt": 16, "color": "#52615B", "font": "Microsoft YaHei" }] }
+      ]
+    }
+  ]
+}

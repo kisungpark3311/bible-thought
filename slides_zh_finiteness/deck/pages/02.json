@@ -1,0 +1,149 @@
+{
+  "title": "核心前提：0 个屈折变化 (굴절 표지 0개)",
+  "type": "content",
+  "layout": "hero_big_number",
+  "background": "#FFFDF8",
+  "elements": [
+    {
+      "type": "text",
+      "x": 70,
+      "y": 40,
+      "w": 900,
+      "h": 28,
+      "paragraphs": [{ "runs": [{ "text": "01  ·  CORE PREMISE (핵심 전제)", "sizePt": 14, "bold": true, "color": "#B7863C", "font": "Microsoft YaHei" }] }]
+    },
+    {
+      "type": "text",
+      "x": 1130,
+      "y": 40,
+      "w": 80,
+      "h": 28,
+      "paragraphs": [{ "align": "right", "runs": [{ "text": "02 / 12", "sizePt": 14, "color": "#52615B", "font": "Microsoft YaHei" }] }]
+    },
+    {
+      "type": "shape",
+      "shape": "rect",
+      "x": 70,
+      "y": 76,
+      "w": 1140,
+      "h": 1,
+      "fill": "#D4DCD6"
+    },
+    {
+      "type": "text",
+      "x": 70,
+      "y": 98,
+      "w": 1140,
+      "h": 54,
+      "paragraphs": [{ "runs": [{ "text": "核心前提：0 个屈折变化 (굴절 표지 0개)", "sizePt": 32, "bold": true, "color": "#173F35", "font": "Microsoft YaHei" }] }]
+    },
+    {
+      "type": "shape",
+      "shape": "roundRect",
+      "x": 70,
+      "y": 190,
+      "w": 410,
+      "h": 420,
+      "fill": "#173F35"
+    },
+    {
+      "type": "text",
+      "x": 100,
+      "y": 230,
+      "w": 350,
+      "h": 180,
+      "paragraphs": [{ "align": "center", "runs": [{ "text": "0", "sizePt": 120, "bold": true, "color": "#B7863C", "font": "Microsoft YaHei" }] }]
+    },
+    {
+      "type": "text",
+      "x": 100,
+      "y": 415,
+      "w": 350,
+      "h": 150,
+      "paragraphs": [
+        { "align": "center", "spaceAfterPt": 12, "runs": [{ "text": "形态屈折变化 (형태 변화 없음)", "sizePt": 22, "bold": true, "color": "#FFFDF8", "font": "Microsoft YaHei" }] },
+        { "align": "center", "lineSpacingPct": 140, "runs": [{ "text": "无 -ed / -ing / to V\n现代汉语是孤立语 (고립어)", "sizePt": 18, "color": "#DCE5DF", "font": "Microsoft YaHei" }] }
+      ]
+    },
+    {
+      "type": "text",
+      "x": 540,
+      "y": 196,
+      "w": 670,
+      "h": 50,
+      "paragraphs": [{ "runs": [{ "text": "替代词形的四步判别信号 (4단계 판별 신호)", "sizePt": 20, "bold": true, "color": "#173F35", "font": "Microsoft YaHei" }] }]
+    },
+    {
+      "type": "shape",
+      "shape": "roundRect",
+      "x": 540,
+      "y": 265,
+      "w": 670,
+      "h": 74,
+      "fill": "#EDF2EE",
+      "stroke": { "color": "#D4DCD6", "widthPt": 1 }
+    },
+    {
+      "type": "text",
+      "x": 568,
+      "y": 284,
+      "w": 615,
+      "h": 40,
+      "paragraphs": [{ "runs": [{ "text": "① 语序位置 (어순) — 位置决定主次 (위치가 주종 결정)", "sizePt": 16, "color": "#173F35", "font": "Microsoft YaHei" }] }]
+    },
+    {
+      "type": "shape",
+      "shape": "roundRect",
+      "x": 540,
+      "y": 356,
+      "w": 670,
+      "h": 74,
+      "fill": "#EDF2EE",
+      "stroke": { "color": "#D4DCD6", "widthPt": 1 }
+    },
+    {
+      "type": "text",
+      "x": 568,
+      "y": 375,
+      "w": 615,
+      "h": 40,
+      "paragraphs": [{ "runs": [{ "text": "② 功能虚词 (허사 표지) — 的 · 着 · 了 · 过 · 被", "sizePt": 16, "color": "#173F35", "font": "Microsoft YaHei" }] }]
+    },
+    {
+      "type": "shape",
+      "shape": "roundRect",
+      "x": 540,
+      "y": 447,
+      "w": 670,
+      "h": 74,
+      "fill": "#EDF2EE",
+      "stroke": { "color": "#D4DCD6", "widthPt": 1 }
+    },
+    {
+      "type": "text",
+      "x": 568,
+      "y": 466,
+      "w": 615,
+      "h": 40,
+      "paragraphs": [{ "runs": [{ "text": "③ 上层动词 (상위 동사) — 连动 · 兼语 · 控制动词", "sizePt": 16, "color": "#173F35", "font": "Microsoft YaHei" }] }]
+    },
+    {
+      "type": "shape",
+      "shape": "roundRect",
+      "x": 540,
+      "y": 538,
+      "w": 670,
+      "h": 74,
+      "fill": "#F5F2EA",
+      "stroke": { "color": "#B7863C", "widthPt": 1.5 }
+    },
+    {
+      "type": "text",
+      "x": 568,
+      "y": 557,
+      "w": 615,
+      "h": 40,
+      "paragraphs": [{ "runs": [{ "text": "④ 会/了 测试 (결합 테스트) — 检验定式性 (정동사성 검증)", "sizePt": 16, "bold": true, "color": "#173F35", "font": "Microsoft YaHei" }] }]
+    }
+  ]
+}

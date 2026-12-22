@@ -1,0 +1,116 @@
+{
+  "title": "阅读三大常见陷阱 (독해 3대 함정)",
+  "type": "content",
+  "layout": "three_column_cards",
+  "background": "#FFFDF8",
+  "elements": [
+    {
+      "type": "text",
+      "x": 70,
+      "y": 40,
+      "w": 900,
+      "h": 28,
+      "paragraphs": [{ "runs": [{ "text": "05  ·  COMMON TRAPS (독해 함정 주의)", "sizePt": 14, "bold": true, "color": "#B7863C", "font": "Microsoft YaHei" }] }]
+    },
+    {
+      "type": "text",
+      "x": 1130,
+      "y": 40,
+      "w": 80,
+      "h": 28,
+      "paragraphs": [{ "align": "right", "runs": [{ "text": "10 / 12", "sizePt": 14, "color": "#52615B", "font": "Microsoft YaHei" }] }]
+    },
+    {
+      "type": "shape",
+      "shape": "rect",
+      "x": 70,
+      "y": 76,
+      "w": 1140,
+      "h": 1,
+      "fill": "#D4DCD6"
+    },
+    {
+      "type": "text",
+      "x": 70,
+      "y": 98,
+      "w": 1140,
+      "h": 54,
+      "paragraphs": [{ "runs": [{ "text": "阅读三大常见陷阱 (독해 3대 함정)", "sizePt": 32, "bold": true, "color": "#173F35", "font": "Microsoft YaHei" }] }]
+    },
+    {
+      "type": "shape",
+      "shape": "rect",
+      "x": 70,
+      "y": 195,
+      "w": 360,
+      "h": 420,
+      "fill": "#F5F2EA",
+      "stroke": { "color": "#B7863C", "widthPt": 1.5 }
+    },
+    {
+      "type": "text",
+      "x": 96,
+      "y": 225,
+      "w": 308,
+      "h": 365,
+      "paragraphs": [
+        { "spaceAfterPt": 10, "runs": [{ "text": "TRAP 01", "sizePt": 14, "bold": true, "color": "#B7863C", "font": "Microsoft YaHei" }] },
+        { "spaceAfterPt": 18, "runs": [{ "text": "V + 的  vs  是…的", "sizePt": 22, "bold": true, "color": "#173F35", "font": "Microsoft YaHei" }] },
+        { "spaceAfterPt": 8, "runs": [{ "text": "昨天买的书", "sizePt": 20, "bold": true, "color": "#2C6E5D", "font": "Microsoft YaHei" }] },
+        { "spaceAfterPt": 20, "runs": [{ "text": "(뒤에 명사 书 = 분사 관형절)", "sizePt": 15, "color": "#52615B", "font": "Microsoft YaHei" }] },
+        { "spaceAfterPt": 8, "runs": [{ "text": "这本书是昨天买的。", "sizePt": 20, "bold": true, "color": "#B7863C", "font": "Microsoft YaHei" }] },
+        { "runs": [{ "text": "(문장 끝 的 = 시간·장소 강조 정동사 구문, 분사 아님!)", "sizePt": 15, "color": "#52615B", "font": "Microsoft YaHei" }] }
+      ]
+    },
+    {
+      "type": "shape",
+      "shape": "rect",
+      "x": 460,
+      "y": 195,
+      "w": 360,
+      "h": 420,
+      "fill": "#EDF2EE",
+      "stroke": { "color": "#173F35", "widthPt": 1.5 }
+    },
+    {
+      "type": "text",
+      "x": 486,
+      "y": 225,
+      "w": 308,
+      "h": 365,
+      "paragraphs": [
+        { "spaceAfterPt": 10, "runs": [{ "text": "TRAP 02", "sizePt": 14, "bold": true, "color": "#B7863C", "font": "Microsoft YaHei" }] },
+        { "spaceAfterPt": 18, "runs": [{ "text": "V+着 单独 vs 连用", "sizePt": 22, "bold": true, "color": "#173F35", "font": "Microsoft YaHei" }] },
+        { "spaceAfterPt": 8, "runs": [{ "text": "门开着。", "sizePt": 20, "bold": true, "color": "#2C6E5D", "font": "Microsoft YaHei" }] },
+        { "spaceAfterPt": 20, "runs": [{ "text": "(뒤에 V₂ 없음 = 상태 지속 정동사)", "sizePt": 15, "color": "#52615B", "font": "Microsoft YaHei" }] },
+        { "spaceAfterPt": 8, "runs": [{ "text": "他笑着开门。", "sizePt": 20, "bold": true, "color": "#B7863C", "font": "Microsoft YaHei" }] },
+        { "runs": [{ "text": "(笑着 = 동시 분사구문 / 开 = 중심 정동사)", "sizePt": 15, "color": "#52615B", "font": "Microsoft YaHei" }] }
+      ]
+    },
+    {
+      "type": "shape",
+      "shape": "rect",
+      "x": 850,
+      "y": 195,
+      "w": 360,
+      "h": 420,
+      "fill": "#F5F2EA",
+      "stroke": { "color": "#2C6E5D", "widthPt": 1.5 }
+    },
+    {
+      "type": "text",
+      "x": 876,
+      "y": 225,
+      "w": 308,
+      "h": 365,
+      "paragraphs": [
+        { "spaceAfterPt": 10, "runs": [{ "text": "TRAP 03", "sizePt": 14, "bold": true, "color": "#B7863C", "font": "Microsoft YaHei" }] },
+        { "spaceAfterPt": 18, "runs": [{ "text": "N₁+V₁+N₂+V₂ 同形", "sizePt": 21, "bold": true, "color": "#173F35", "font": "Microsoft YaHei" }] },
+        { "spaceAfterPt": 8, "runs": [{ "text": "我派他去。", "sizePt": 20, "bold": true, "color": "#2C6E5D", "font": "Microsoft YaHei" }] },
+        { "spaceAfterPt": 20, "runs": [{ "text": "(겸어문: 去 = 투부정사 기능)", "sizePt": 15, "color": "#52615B", "font": "Microsoft YaHei" }] },
+        { "spaceAfterPt": 8, "runs": [{ "text": "我知道他去了。", "sizePt": 20, "bold": true, "color": "#B7863C", "font": "Microsoft YaHei" }] },
+        { "runs": [{ "text": "(내포절: 去 = 종속절 정동사)", "sizePt": 15, "color": "#52615B", "font": "Microsoft YaHei" }] }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,119 @@
+{
+  "title": "② 分词功能 A：V + 的 + 名词 (관형절)",
+  "type": "content",
+  "layout": "three_column_cards",
+  "background": "#FFFDF8",
+  "elements": [
+    {
+      "type": "text",
+      "x": 70,
+      "y": 40,
+      "w": 900,
+      "h": 28,
+      "paragraphs": [{ "runs": [{ "text": "03  ·  PARTICIPLE A (분사 기능 A: 관형절)", "sizePt": 14, "bold": true, "color": "#B7863C", "font": "Microsoft YaHei" }] }]
+    },
+    {
+      "type": "text",
+      "x": 1130,
+      "y": 40,
+      "w": 80,
+      "h": 28,
+      "paragraphs": [{ "align": "right", "runs": [{ "text": "06 / 12", "sizePt": 14, "color": "#52615B", "font": "Microsoft YaHei" }] }]
+    },
+    {
+      "type": "shape",
+      "shape": "rect",
+      "x": 70,
+      "y": 76,
+      "w": 1140,
+      "h": 1,
+      "fill": "#D4DCD6"
+    },
+    {
+      "type": "text",
+      "x": 70,
+      "y": 98,
+      "w": 1140,
+      "h": 54,
+      "paragraphs": [{ "runs": [{ "text": "② 分词功能 A：V + 的 + 名词 (관형절)", "sizePt": 32, "bold": true, "color": "#173F35", "font": "Microsoft YaHei" }] }]
+    },
+    {
+      "type": "text",
+      "x": 70,
+      "y": 162,
+      "w": 1140,
+      "h": 34,
+      "paragraphs": [{ "runs": [{ "text": "技巧：先给 [ …… 的 ] 名词 加方括号，剥离后即可找到定式动词 (대괄호로 먼저 묶어 걷어내기)", "sizePt": 18, "color": "#2C6E5D", "font": "Microsoft YaHei" }] }]
+    },
+    {
+      "type": "shape",
+      "shape": "rect",
+      "x": 70,
+      "y": 220,
+      "w": 360,
+      "h": 395,
+      "fill": "#EDF2EE",
+      "stroke": { "color": "#173F35", "widthPt": 1.2 }
+    },
+    {
+      "type": "text",
+      "x": 96,
+      "y": 248,
+      "w": 308,
+      "h": 340,
+      "paragraphs": [
+        { "spaceAfterPt": 12, "runs": [{ "text": "主动 · 进行 (현재분사 -ing)", "sizePt": 18, "bold": true, "color": "#B7863C", "font": "Microsoft YaHei" }] },
+        { "spaceAfterPt": 8, "runs": [{ "text": "[坐在窗边] 的 老人", "sizePt": 22, "bold": true, "color": "#173F35", "font": "Microsoft YaHei" }] },
+        { "spaceAfterPt": 22, "runs": [{ "text": "(창가에 앉아 있는 노인)\nthe man sitting by the window", "sizePt": 15, "color": "#52615B", "font": "Microsoft YaHei" }] },
+        { "spaceAfterPt": 8, "runs": [{ "text": "[哭着跑过来] 的 孩子", "sizePt": 22, "bold": true, "color": "#173F35", "font": "Microsoft YaHei" }] },
+        { "spaceAfterPt": 18, "runs": [{ "text": "(울며 달려오는 아이)\n中心语=施事 (주체 수식)", "sizePt": 15, "color": "#52615B", "font": "Microsoft YaHei" }] }
+      ]
+    },
+    {
+      "type": "shape",
+      "shape": "rect",
+      "x": 460,
+      "y": 220,
+      "w": 360,
+      "h": 395,
+      "fill": "#F5F2EA",
+      "stroke": { "color": "#B7863C", "widthPt": 1.2 }
+    },
+    {
+      "type": "text",
+      "x": 486,
+      "y": 248,
+      "w": 308,
+      "h": 340,
+      "paragraphs": [
+        { "spaceAfterPt": 12, "runs": [{ "text": "被动 · 完成 (과거분사 -ed)", "sizePt": 18, "bold": true, "color": "#B7863C", "font": "Microsoft YaHei" }] },
+        { "spaceAfterPt": 8, "runs": [{ "text": "[被雨淋湿] 的 衣服", "sizePt": 22, "bold": true, "color": "#173F35", "font": "Microsoft YaHei" }] },
+        { "spaceAfterPt": 22, "runs": [{ "text": "(비에 젖은 옷)\nclothes soaked by the rain", "sizePt": 15, "color": "#52615B", "font": "Microsoft YaHei" }] },
+        { "lineSpacingPct": 145, "runs": [{ "text": "标记 (표지):\n被 · 由 · 受 + V + 的 + N\n(피동 표지 동반 완료 상태)", "sizePt": 17, "color": "#173F35", "font": "Microsoft YaHei" }] }
+      ]
+    },
+    {
+      "type": "shape",
+      "shape": "rect",
+      "x": 850,
+      "y": 220,
+      "w": 360,
+      "h": 395,
+      "fill": "#EDF2EE",
+      "stroke": { "color": "#2C6E5D", "widthPt": 1.2 }
+    },
+    {
+      "type": "text",
+      "x": 876,
+      "y": 248,
+      "w": 308,
+      "h": 340,
+      "paragraphs": [
+        { "spaceAfterPt": 12, "runs": [{ "text": "受事修饰 (과거분사 -ed)", "sizePt": 18, "bold": true, "color": "#B7863C", "font": "Microsoft YaHei" }] },
+        { "spaceAfterPt": 8, "runs": [{ "text": "[他昨天买] 的 书", "sizePt": 22, "bold": true, "color": "#173F35", "font": "Microsoft YaHei" }] },
+        { "spaceAfterPt": 22, "runs": [{ "text": "(그가 어제 산 책)\nthe book bought by him", "sizePt": 15, "color": "#52615B", "font": "Microsoft YaHei" }] },
+        { "lineSpacingPct": 145, "runs": [{ "text": "关键 (핵심):\n中心语(书) = 宾语 (목적어)\n→ 汉译/英译均作受事定语", "sizePt": 17, "color": "#173F35", "font": "Microsoft YaHei" }] }
+      ]
+    }
+  ]
+}

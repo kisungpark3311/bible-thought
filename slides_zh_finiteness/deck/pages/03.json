@@ -1,0 +1,141 @@
+{
+  "title": "学术争论：汉语有定式/非定式吗？ (학술 논쟁)",
+  "type": "content",
+  "layout": "two_column_comparison",
+  "background": "#FFFDF8",
+  "elements": [
+    {
+      "type": "text",
+      "x": 70,
+      "y": 40,
+      "w": 900,
+      "h": 28,
+      "paragraphs": [{ "runs": [{ "text": "01  ·  LINGUISTIC DEBATE (학술 논쟁)", "sizePt": 14, "bold": true, "color": "#B7863C", "font": "Microsoft YaHei" }] }]
+    },
+    {
+      "type": "text",
+      "x": 1130,
+      "y": 40,
+      "w": 80,
+      "h": 28,
+      "paragraphs": [{ "align": "right", "runs": [{ "text": "03 / 12", "sizePt": 14, "color": "#52615B", "font": "Microsoft YaHei" }] }]
+    },
+    {
+      "type": "shape",
+      "shape": "rect",
+      "x": 70,
+      "y": 76,
+      "w": 1140,
+      "h": 1,
+      "fill": "#D4DCD6"
+    },
+    {
+      "type": "text",
+      "x": 70,
+      "y": 98,
+      "w": 1140,
+      "h": 54,
+      "paragraphs": [{ "runs": [{ "text": "学术争论：汉语有定式/非定式吗？ (학술 논쟁)", "sizePt": 32, "bold": true, "color": "#173F35", "font": "Microsoft YaHei" }] }]
+    },
+    {
+      "type": "shape",
+      "shape": "rect",
+      "x": 70,
+      "y": 182,
+      "w": 550,
+      "h": 330,
+      "fill": "#F5F2EA",
+      "stroke": { "color": "#D4DCD6", "widthPt": 1 }
+    },
+    {
+      "type": "shape",
+      "shape": "rect",
+      "x": 70,
+      "y": 182,
+      "w": 550,
+      "h": 52,
+      "fill": "#52615B"
+    },
+    {
+      "type": "text",
+      "x": 96,
+      "y": 195,
+      "w": 498,
+      "h": 32,
+      "paragraphs": [{ "runs": [{ "text": "否定派 (부정파)  ·  No Finiteness", "sizePt": 20, "bold": true, "color": "#FFFDF8", "font": "Microsoft YaHei" }] }]
+    },
+    {
+      "type": "text",
+      "x": 96,
+      "y": 250,
+      "w": 498,
+      "h": 240,
+      "paragraphs": [
+        { "spaceAfterPt": 10, "runs": [{ "text": "Hu, Pan, & Xu (2001), Linguistics", "sizePt": 17, "bold": true, "color": "#173F35", "font": "Microsoft YaHei" }] },
+        { "bullet": true, "spaceAfterPt": 9, "lineSpacingPct": 128, "runs": [{ "text": "重新检验 会 · 了 · 空主语 (기존 진단 재검토)", "sizePt": 16, "color": "#173F35", "font": "Microsoft YaHei" }] },
+        { "bullet": true, "spaceAfterPt": 9, "lineSpacingPct": 128, "runs": [{ "text": "无法独立证明定式/非定式二分 (증명 불충분)", "sizePt": 16, "color": "#173F35", "font": "Microsoft YaHei" }] },
+        { "bullet": true, "lineSpacingPct": 128, "runs": [{ "text": "忌生搬印欧语标签 (서구 꼬리표 남용 경계)", "sizePt": 16, "color": "#52615B", "font": "Microsoft YaHei" }] }
+      ]
+    },
+    {
+      "type": "shape",
+      "shape": "rect",
+      "x": 660,
+      "y": 182,
+      "w": 550,
+      "h": 330,
+      "fill": "#EDF2EE",
+      "stroke": { "color": "#2C6E5D", "widthPt": 1.5 }
+    },
+    {
+      "type": "shape",
+      "shape": "rect",
+      "x": 660,
+      "y": 182,
+      "w": 550,
+      "h": 52,
+      "fill": "#173F35"
+    },
+    {
+      "type": "text",
+      "x": 686,
+      "y": 195,
+      "w": 498,
+      "h": 32,
+      "paragraphs": [{ "runs": [{ "text": "肯定派 (긍정파)  ·  Yes Finiteness", "sizePt": 20, "bold": true, "color": "#FFFDF8", "font": "Microsoft YaHei" }] }]
+    },
+    {
+      "type": "text",
+      "x": 686,
+      "y": 250,
+      "w": 498,
+      "h": 240,
+      "paragraphs": [
+        { "spaceAfterPt": 10, "runs": [{ "text": "Huang (1989)  ·  Lin (2011), Linguistics", "sizePt": 17, "bold": true, "color": "#173F35", "font": "Microsoft YaHei" }] },
+        { "bullet": true, "spaceAfterPt": 9, "lineSpacingPct": 128, "runs": [{ "text": "无形态标记，有抽象句法差异 (통사 차이 존재)", "sizePt": 16, "color": "#173F35", "font": "Microsoft YaHei" }] },
+        { "bullet": true, "spaceAfterPt": 9, "lineSpacingPct": 128, "runs": [{ "text": "定式从句 TP 赋值 (유한절 독립 TP 보유)", "sizePt": 16, "color": "#173F35", "font": "Microsoft YaHei" }] },
+        { "bullet": true, "lineSpacingPct": 128, "runs": [{ "text": "控制补足语限制独立 会 / 了 (통제 보문 제약)", "sizePt": 16, "color": "#52615B", "font": "Microsoft YaHei" }] }
+      ]
+    },
+    {
+      "type": "shape",
+      "shape": "rect",
+      "x": 70,
+      "y": 538,
+      "w": 1140,
+      "h": 106,
+      "fill": "#173F35"
+    },
+    {
+      "type": "text",
+      "x": 100,
+      "y": 558,
+      "w": 1080,
+      "h": 72,
+      "paragraphs": [
+        { "spaceAfterPt": 6, "runs": [{ "text": "折中与功能视角 (절충·기능문법 종합)", "sizePt": 15, "bold": true, "color": "#B7863C", "font": "Microsoft YaHei" }] },
+        { "lineSpacingPct": 130, "runs": [{ "text": "Grano (2015)：单句/双句再结构化 (단절·복절)   |   Li & Thompson (1981)：连动 · 兼语 (연동·겸어문)", "sizePt": 16, "color": "#FFFDF8", "font": "Microsoft YaHei" }] }
+      ]
+    }
+  ]
+}

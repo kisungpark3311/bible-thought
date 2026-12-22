@@ -1,0 +1,127 @@
+{
+  "title": "② 分词功能 B：V₁ + 着 + V₂ (동시상황 분사구문)",
+  "type": "content",
+  "layout": "two_column_comparison",
+  "background": "#FFFDF8",
+  "elements": [
+    {
+      "type": "text",
+      "x": 70,
+      "y": 40,
+      "w": 900,
+      "h": 28,
+      "paragraphs": [{ "runs": [{ "text": "03  ·  PARTICIPLE B (분사 기능 B: 동시상황)", "sizePt": 14, "bold": true, "color": "#B7863C", "font": "Microsoft YaHei" }] }]
+    },
+    {
+      "type": "text",
+      "x": 1130,
+      "y": 40,
+      "w": 80,
+      "h": 28,
+      "paragraphs": [{ "align": "right", "runs": [{ "text": "07 / 12", "sizePt": 14, "color": "#52615B", "font": "Microsoft YaHei" }] }]
+    },
+    {
+      "type": "shape",
+      "shape": "rect",
+      "x": 70,
+      "y": 76,
+      "w": 1140,
+      "h": 1,
+      "fill": "#D4DCD6"
+    },
+    {
+      "type": "text",
+      "x": 70,
+      "y": 98,
+      "w": 1140,
+      "h": 54,
+      "paragraphs": [{ "runs": [{ "text": "② 分词功能 B：V₁ + 着 + V₂ (동시상황 분사구문)", "sizePt": 32, "bold": true, "color": "#173F35", "font": "Microsoft YaHei" }] }]
+    },
+    {
+      "type": "shape",
+      "shape": "rect",
+      "x": 70,
+      "y": 190,
+      "w": 520,
+      "h": 420,
+      "fill": "#173F35"
+    },
+    {
+      "type": "text",
+      "x": 102,
+      "y": 225,
+      "w": 456,
+      "h": 350,
+      "paragraphs": [
+        { "spaceAfterPt": 10, "runs": [{ "text": "结构规则 (Li & Thompson 1981)", "sizePt": 15, "bold": true, "color": "#B7863C", "font": "Microsoft YaHei" }] },
+        { "spaceAfterPt": 18, "runs": [{ "text": "V₁ + 着  +  V₂", "sizePt": 30, "bold": true, "color": "#FFFDF8", "font": "Microsoft YaHei" }] },
+        { "bullet": true, "spaceAfterPt": 12, "lineSpacingPct": 132, "runs": [{ "text": "V₁ + 着 = 背景 · 方式 (배경·방식)\n英语分词状语 (-ing)", "sizePt": 17, "color": "#DCE5DF", "font": "Microsoft YaHei" }] },
+        { "bullet": true, "spaceAfterPt": 12, "lineSpacingPct": 132, "runs": [{ "text": "V₂ = 核心事件 (중심 사건 · 정동사)\n句子的真正谓语", "sizePt": 17, "color": "#DCE5DF", "font": "Microsoft YaHei" }] },
+        { "bullet": true, "lineSpacingPct": 132, "runs": [{ "text": "后无 V₂ 时，V + 着 即为定式动词\n(뒤에 V₂ 없으면 상태 지속 정동사!)", "sizePt": 16, "color": "#B7863C", "font": "Microsoft YaHei" }] }
+      ]
+    },
+    {
+      "type": "shape",
+      "shape": "rect",
+      "x": 630,
+      "y": 190,
+      "w": 580,
+      "h": 126,
+      "fill": "#EDF2EE",
+      "stroke": { "color": "#D4DCD6", "widthPt": 1 }
+    },
+    {
+      "type": "text",
+      "x": 660,
+      "y": 212,
+      "w": 520,
+      "h": 84,
+      "paragraphs": [
+        { "spaceAfterPt": 6, "runs": [{ "text": "他 笑着 说。", "sizePt": 24, "bold": true, "color": "#173F35", "font": "Microsoft YaHei" }] },
+        { "runs": [{ "text": "(그는 웃으며 말했다)  —  笑着: 分词 / 说: 定式动词", "sizePt": 16, "color": "#52615B", "font": "Microsoft YaHei" }] }
+      ]
+    },
+    {
+      "type": "shape",
+      "shape": "rect",
+      "x": 630,
+      "y": 337,
+      "w": 580,
+      "h": 126,
+      "fill": "#EDF2EE",
+      "stroke": { "color": "#D4DCD6", "widthPt": 1 }
+    },
+    {
+      "type": "text",
+      "x": 660,
+      "y": 359,
+      "w": 520,
+      "h": 84,
+      "paragraphs": [
+        { "spaceAfterPt": 6, "runs": [{ "text": "别 站着 说话。", "sizePt": 24, "bold": true, "color": "#173F35", "font": "Microsoft YaHei" }] },
+        { "runs": [{ "text": "(서서 말하지 마라)  —  站着: 分词 / 说话: 定式动词", "sizePt": 16, "color": "#52615B", "font": "Microsoft YaHei" }] }
+      ]
+    },
+    {
+      "type": "shape",
+      "shape": "rect",
+      "x": 630,
+      "y": 484,
+      "w": 580,
+      "h": 126,
+      "fill": "#F5F2EA",
+      "stroke": { "color": "#B7863C", "widthPt": 1.5 }
+    },
+    {
+      "type": "text",
+      "x": 660,
+      "y": 506,
+      "w": 520,
+      "h": 84,
+      "paragraphs": [
+        { "spaceAfterPt": 6, "runs": [{ "text": "对照：门 开着。 (后无 V₂)", "sizePt": 24, "bold": true, "color": "#B7863C", "font": "Microsoft YaHei" }] },
+        { "runs": [{ "text": "(문이 열려 있다)  —  开着 = 状态持续定式动词 (is open)", "sizePt": 16, "color": "#52615B", "font": "Microsoft YaHei" }] }
+      ]
+    }
+  ]
+}

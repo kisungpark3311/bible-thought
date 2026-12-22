@@ -1,0 +1,149 @@
+{
+  "title": "长句拆解实战 (복합문 실전 분해)",
+  "type": "data",
+  "layout": "two_by_two_grid",
+  "background": "#FFFDF8",
+  "elements": [
+    {
+      "type": "text",
+      "x": 70,
+      "y": 40,
+      "w": 900,
+      "h": 28,
+      "paragraphs": [{ "runs": [{ "text": "05  ·  PRACTICE (실전 분해 연습)", "sizePt": 14, "bold": true, "color": "#B7863C", "font": "Microsoft YaHei" }] }]
+    },
+    {
+      "type": "text",
+      "x": 1130,
+      "y": 40,
+      "w": 80,
+      "h": 28,
+      "paragraphs": [{ "align": "right", "runs": [{ "text": "11 / 12", "sizePt": 14, "color": "#52615B", "font": "Microsoft YaHei" }] }]
+    },
+    {
+      "type": "shape",
+      "shape": "rect",
+      "x": 70,
+      "y": 76,
+      "w": 1140,
+      "h": 1,
+      "fill": "#D4DCD6"
+    },
+    {
+      "type": "text",
+      "x": 70,
+      "y": 96,
+      "w": 1140,
+      "h": 50,
+      "paragraphs": [{ "runs": [{ "text": "长句拆解实战 (복합문 실전 분해)", "sizePt": 32, "bold": true, "color": "#173F35", "font": "Microsoft YaHei" }] }]
+    },
+    {
+      "type": "shape",
+      "shape": "rect",
+      "x": 70,
+      "y": 160,
+      "w": 1140,
+      "h": 92,
+      "fill": "#173F35"
+    },
+    {
+      "type": "text",
+      "x": 96,
+      "y": 176,
+      "w": 1088,
+      "h": 62,
+      "paragraphs": [
+        { "align": "center", "spaceAfterPt": 4, "runs": [{ "text": "昨天刚从医院回来的他，坐在窗边笑着让女儿去买一本用来学习的书。", "sizePt": 22, "bold": true, "color": "#FFFDF8", "font": "Microsoft YaHei" }] },
+        { "align": "center", "runs": [{ "text": "(어제 막 병원에서 돌아온 그는 창가에 앉아 웃으며 딸에게 공부할 책을 한 권 사 오라고 했다.)", "sizePt": 15, "color": "#DCE5DF", "font": "Microsoft YaHei" }] }
+      ]
+    },
+    {
+      "type": "shape",
+      "shape": "rect",
+      "x": 70,
+      "y": 276,
+      "w": 555,
+      "h": 172,
+      "fill": "#F5F2EA",
+      "stroke": { "color": "#B7863C", "widthPt": 1.5 }
+    },
+    {
+      "type": "text",
+      "x": 98,
+      "y": 298,
+      "w": 500,
+      "h": 130,
+      "paragraphs": [
+        { "spaceAfterPt": 6, "runs": [{ "text": "① 分词功能 · 关系从句 (분사 관형절)", "sizePt": 16, "bold": true, "color": "#B7863C", "font": "Microsoft YaHei" }] },
+        { "spaceAfterPt": 8, "runs": [{ "text": "[昨天刚从医院回来] 的 他", "sizePt": 22, "bold": true, "color": "#173F35", "font": "Microsoft YaHei" }] },
+        { "runs": [{ "text": "(… 的 + 명사 他 → 어제 병원에서 돌아온 그는)", "sizePt": 16, "color": "#52615B", "font": "Microsoft YaHei" }] }
+      ]
+    },
+    {
+      "type": "shape",
+      "shape": "rect",
+      "x": 655,
+      "y": 276,
+      "w": 555,
+      "h": 172,
+      "fill": "#EDF2EE",
+      "stroke": { "color": "#2C6E5D", "widthPt": 1.5 }
+    },
+    {
+      "type": "text",
+      "x": 683,
+      "y": 298,
+      "w": 500,
+      "h": 130,
+      "paragraphs": [
+        { "spaceAfterPt": 6, "runs": [{ "text": "② 姿态 + 伴随分词 (선행 동작 + 동시 분사)", "sizePt": 16, "bold": true, "color": "#2C6E5D", "font": "Microsoft YaHei" }] },
+        { "spaceAfterPt": 8, "runs": [{ "text": "坐在窗边  +  笑着", "sizePt": 22, "bold": true, "color": "#173F35", "font": "Microsoft YaHei" }] },
+        { "runs": [{ "text": "(坐: 정동사 축1 / 笑着: V+着 분사구문, smiling)", "sizePt": 16, "color": "#52615B", "font": "Microsoft YaHei" }] }
+      ]
+    },
+    {
+      "type": "shape",
+      "shape": "rect",
+      "x": 70,
+      "y": 470,
+      "w": 555,
+      "h": 172,
+      "fill": "#EDF2EE",
+      "stroke": { "color": "#173F35", "widthPt": 1.5 }
+    },
+    {
+      "type": "text",
+      "x": 98,
+      "y": 492,
+      "w": 500,
+      "h": 130,
+      "paragraphs": [
+        { "spaceAfterPt": 6, "runs": [{ "text": "③ 核心定式动词 (문장 중심 정동사)", "sizePt": 16, "bold": true, "color": "#173F35", "font": "Microsoft YaHei" }] },
+        { "spaceAfterPt": 8, "runs": [{ "text": "让 女儿 ……", "sizePt": 22, "bold": true, "color": "#173F35", "font": "Microsoft YaHei" }] },
+        { "runs": [{ "text": "(사역 V₁ + 겸어 女儿 → 딸에게 … 시켰다)", "sizePt": 16, "color": "#52615B", "font": "Microsoft YaHei" }] }
+      ]
+    },
+    {
+      "type": "shape",
+      "shape": "rect",
+      "x": 655,
+      "y": 470,
+      "w": 555,
+      "h": 172,
+      "fill": "#F5F2EA",
+      "stroke": { "color": "#B7863C", "widthPt": 1.5 }
+    },
+    {
+      "type": "text",
+      "x": 683,
+      "y": 492,
+      "w": 500,
+      "h": 130,
+      "paragraphs": [
+        { "spaceAfterPt": 6, "runs": [{ "text": "④ 不定式链 (투부정사 연쇄 1·2·3)", "sizePt": 16, "bold": true, "color": "#B7863C", "font": "Microsoft YaHei" }] },
+        { "spaceAfterPt": 8, "runs": [{ "text": "去买 一本 [用来学习] 的 书", "sizePt": 21, "bold": true, "color": "#173F35", "font": "Microsoft YaHei" }] },
+        { "runs": [{ "text": "(去: to go / 买: to buy / 用来学习: 공부할 책)", "sizePt": 16, "color": "#52615B", "font": "Microsoft YaHei" }] }
+      ]
+    }
+  ]
+}

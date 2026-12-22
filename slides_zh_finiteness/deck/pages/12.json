@@ -1,0 +1,78 @@
+{
+  "title": "谢谢聆听 (감사합니다)",
+  "type": "closing",
+  "layout": "closing_thank_you",
+  "background": "#173F35",
+  "elements": [
+    {
+      "type": "shape",
+      "shape": "rect",
+      "x": 0,
+      "y": 0,
+      "w": 18,
+      "h": 720,
+      "fill": "#B7863C"
+    },
+    {
+      "type": "text",
+      "x": 95,
+      "y": 140,
+      "w": 1090,
+      "h": 34,
+      "paragraphs": [{ "align": "center", "runs": [{ "text": "KEY TAKEAWAY  ·  四步速记 (4단계 핵심 요약)", "sizePt": 15, "bold": true, "color": "#B7863C", "font": "Microsoft YaHei", "letterSpacingPt": 1.2 }] }]
+    },
+    {
+      "type": "shape",
+      "shape": "rect",
+      "x": 580,
+      "y": 190,
+      "w": 120,
+      "h": 3,
+      "fill": "#B7863C"
+    },
+    {
+      "type": "text",
+      "x": 95,
+      "y": 230,
+      "w": 1090,
+      "h": 70,
+      "paragraphs": [{ "align": "center", "runs": [{ "text": "看语序  ·  找虚词  ·  辨动词  ·  测会了", "sizePt": 38, "bold": true, "color": "#FFFDF8", "font": "Microsoft YaHei" }] }]
+    },
+    {
+      "type": "text",
+      "x": 95,
+      "y": 310,
+      "w": 1090,
+      "h": 42,
+      "paragraphs": [{ "align": "center", "runs": [{ "text": "(어순 보기 · 허사 찾기 · 상위 동사 구별 · 会/了 테스트)", "sizePt": 22, "color": "#DCE5DF", "font": "Microsoft YaHei" }] }]
+    },
+    {
+      "type": "text",
+      "x": 95,
+      "y": 405,
+      "w": 1090,
+      "h": 70,
+      "paragraphs": [{ "align": "center", "runs": [{ "text": "谢谢聆听 (감사합니다)", "sizePt": 34, "bold": true, "color": "#B7863C", "font": "Microsoft YaHei" }] }]
+    },
+    {
+      "type": "shape",
+      "shape": "rect",
+      "x": 180,
+      "y": 520,
+      "w": 920,
+      "h": 1,
+      "fill": "#35675A"
+    },
+    {
+      "type": "text",
+      "x": 120,
+      "y": 546,
+      "w": 1040,
+      "h": 95,
+      "paragraphs": [
+        { "align": "center", "spaceAfterPt": 6, "runs": [{ "text": "参考文献 (References)", "sizePt": 14, "bold": true, "color": "#B7863C", "font": "Microsoft YaHei" }] },
+        { "align": "center", "lineSpacingPct": 145, "runs": [{ "text": "Huang (1989)  ·  Hu, Pan & Xu (2001) Linguistics  ·  Lin (2011) Linguistics\nGrano (2015) Oxford Univ. Press  ·  Li & Thompson (1981) UC Press  ·  Chinese Grammar Wiki", "sizePt": 14, "color": "#DCE5DF", "font": "Microsoft YaHei" }] }
+      ]
+    }
+  ]
+}

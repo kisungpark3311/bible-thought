@@ -1,0 +1,130 @@
+{
+  "title": "现代汉语 定式动词 · 分词 · 不定式",
+  "type": "cover",
+  "layout": "cover_typography_hero",
+  "background": "#173F35",
+  "elements": [
+    {
+      "type": "shape",
+      "shape": "rect",
+      "x": 0,
+      "y": 0,
+      "w": 18,
+      "h": 720,
+      "fill": "#B7863C"
+    },
+    {
+      "type": "shape",
+      "shape": "rect",
+      "x": 920,
+      "y": 0,
+      "w": 360,
+      "h": 720,
+      "fill": "#1F4E42"
+    },
+    {
+      "type": "text",
+      "x": 95,
+      "y": 148,
+      "w": 760,
+      "h": 34,
+      "paragraphs": [
+        {
+          "align": "left",
+          "runs": [
+            { "text": "LECTURE DECK  ·  简体中文 / 한국어 병기", "sizePt": 15, "bold": true, "color": "#B7863C", "font": "Microsoft YaHei", "letterSpacingPt": 1.2 }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "shape",
+      "shape": "rect",
+      "x": 95,
+      "y": 196,
+      "w": 84,
+      "h": 4,
+      "fill": "#B7863C"
+    },
+    {
+      "type": "text",
+      "x": 95,
+      "y": 230,
+      "w": 780,
+      "h": 150,
+      "paragraphs": [
+        {
+          "align": "left",
+          "lineSpacingPct": 122,
+          "runs": [
+            { "text": "现代汉语\n定式动词 · 分词 · 不定式", "sizePt": 46, "bold": true, "color": "#FFFDF8", "font": "Microsoft YaHei" }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "x": 95,
+      "y": 405,
+      "w": 760,
+      "h": 54,
+      "paragraphs": [
+        {
+          "align": "left",
+          "runs": [
+            { "text": "(현대 중국어 정동사 · 분사 · 투부정사 판별법)", "sizePt": 24, "color": "#DCE5DF", "font": "Microsoft YaHei" }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "x": 95,
+      "y": 545,
+      "w": 760,
+      "h": 70,
+      "paragraphs": [
+        {
+          "align": "left",
+          "lineSpacingPct": 140,
+          "runs": [
+            { "text": "没有屈折变化的语言，如何阅读句法结构？\n(굴절 변화가 없는 언어를 읽는 4단계 통사 판별 전략)", "sizePt": 17, "color": "#DCE5DF", "font": "Microsoft YaHei" }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "x": 960,
+      "y": 225,
+      "w": 295,
+      "h": 280,
+      "paragraphs": [
+        { "spaceAfterPt": 16, "runs": [{ "text": "01  学术背景 (학술 배경)", "sizePt": 16, "bold": true, "color": "#FFFDF8", "font": "Microsoft YaHei" }] },
+        { "spaceAfterPt": 16, "runs": [{ "text": "02  定式动词 (정동사)", "sizePt": 16, "bold": true, "color": "#FFFDF8", "font": "Microsoft YaHei" }] },
+        { "spaceAfterPt": 16, "runs": [{ "text": "03  分词功能 (분사 기능)", "sizePt": 16, "bold": true, "color": "#FFFDF8", "font": "Microsoft YaHei" }] },
+        { "spaceAfterPt": 16, "runs": [{ "text": "04  不定式 (투부정사)", "sizePt": 16, "bold": true, "color": "#FFFDF8", "font": "Microsoft YaHei" }] },
+        { "spaceAfterPt": 16, "runs": [{ "text": "05  诊断与实战 (진단·실전)", "sizePt": 16, "bold": true, "color": "#FFFDF8", "font": "Microsoft YaHei" }] }
+      ]
+    },
+    {
+      "type": "shape",
+      "shape": "rect",
+      "x": 965,
+      "y": 545,
+      "w": 240,
+      "h": 1,
+      "fill": "#35675A"
+    },
+    {
+      "type": "text",
+      "x": 965,
+      "y": 565,
+      "w": 250,
+      "h": 45,
+      "paragraphs": [
+        { "runs": [{ "text": "2026. 12  ·  学术综述与阅读讲座\n(학술 논문 기반 강의 자료)", "sizePt": 14, "color": "#DCE5DF", "font": "Microsoft YaHei" }] }
+      ]
+    }
+  ]
+}

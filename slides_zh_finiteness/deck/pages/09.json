@@ -1,0 +1,133 @@
+{
+  "title": "关键诊断：会 / 了 测试 (핵심 진단법: 会·了 테스트)",
+  "type": "content",
+  "layout": "two_column_comparison",
+  "background": "#FFFDF8",
+  "elements": [
+    {
+      "type": "text",
+      "x": 70,
+      "y": 40,
+      "w": 900,
+      "h": 28,
+      "paragraphs": [{ "runs": [{ "text": "05  ·  DIAGNOSTIC TEST (핵심 진단법)", "sizePt": 14, "bold": true, "color": "#B7863C", "font": "Microsoft YaHei" }] }]
+    },
+    {
+      "type": "text",
+      "x": 1130,
+      "y": 40,
+      "w": 80,
+      "h": 28,
+      "paragraphs": [{ "align": "right", "runs": [{ "text": "09 / 12", "sizePt": 14, "color": "#52615B", "font": "Microsoft YaHei" }] }]
+    },
+    {
+      "type": "shape",
+      "shape": "rect",
+      "x": 70,
+      "y": 76,
+      "w": 1140,
+      "h": 1,
+      "fill": "#D4DCD6"
+    },
+    {
+      "type": "text",
+      "x": 70,
+      "y": 98,
+      "w": 1140,
+      "h": 54,
+      "paragraphs": [{ "runs": [{ "text": "关键诊断：会 / 了 测试 (핵심 진단법: 会·了 테스트)", "sizePt": 32, "bold": true, "color": "#173F35", "font": "Microsoft YaHei" }] }]
+    },
+    {
+      "type": "text",
+      "x": 70,
+      "y": 162,
+      "w": 1140,
+      "h": 34,
+      "paragraphs": [{ "runs": [{ "text": "基于 Huang (1989) 与 Grano (2015)：在 V₂ 前试着插入独立的 会 / 了 (V₂ 앞 독립 会·了 삽입 여부 검증)", "sizePt": 18, "color": "#52615B", "font": "Microsoft YaHei" }] }]
+    },
+    {
+      "type": "shape",
+      "shape": "rect",
+      "x": 70,
+      "y": 218,
+      "w": 550,
+      "h": 392,
+      "fill": "#EDF2EE",
+      "stroke": { "color": "#2C6E5D", "widthPt": 2 }
+    },
+    {
+      "type": "shape",
+      "shape": "rect",
+      "x": 70,
+      "y": 218,
+      "w": 550,
+      "h": 56,
+      "fill": "#2C6E5D"
+    },
+    {
+      "type": "text",
+      "x": 96,
+      "y": 233,
+      "w": 498,
+      "h": 32,
+      "paragraphs": [{ "runs": [{ "text": "允许 会/了 = 从句定式 (가능 = 내포절 정동사)", "sizePt": 16, "bold": true, "color": "#FFFDF8", "font": "Microsoft YaHei" }] }]
+    },
+    {
+      "type": "text",
+      "x": 100,
+      "y": 300,
+      "w": 490,
+      "h": 280,
+      "paragraphs": [
+        { "spaceAfterPt": 14, "runs": [{ "text": "言说 · 认知动词 (발화·인식: 说 / 知道 / 觉得)", "sizePt": 17, "bold": true, "color": "#2C6E5D", "font": "Microsoft YaHei" }] },
+        { "spaceAfterPt": 8, "runs": [{ "text": "我 知道 他 去了。  [自然]", "sizePt": 22, "bold": true, "color": "#173F35", "font": "Microsoft YaHei" }] },
+        { "spaceAfterPt": 20, "runs": [{ "text": "(나는 그가 갔다는 것을 안다)", "sizePt": 16, "color": "#52615B", "font": "Microsoft YaHei" }] },
+        { "spaceAfterPt": 8, "runs": [{ "text": "他 说 他 明天会来。  [自然]", "sizePt": 22, "bold": true, "color": "#173F35", "font": "Microsoft YaHei" }] },
+        { "spaceAfterPt": 18, "runs": [{ "text": "(그는 내일 올 것이라고 말했다)", "sizePt": 16, "color": "#52615B", "font": "Microsoft YaHei" }] },
+        { "runs": [{ "text": "→ 内嵌独立时间锚点 (독립 시제 축 보유)", "sizePt": 16, "bold": true, "color": "#173F35", "font": "Microsoft YaHei" }] }
+      ]
+    },
+    {
+      "type": "shape",
+      "shape": "rect",
+      "x": 660,
+      "y": 218,
+      "w": 550,
+      "h": 392,
+      "fill": "#F5F2EA",
+      "stroke": { "color": "#B7863C", "widthPt": 2 }
+    },
+    {
+      "type": "shape",
+      "shape": "rect",
+      "x": 660,
+      "y": 218,
+      "w": 550,
+      "h": 56,
+      "fill": "#B7863C"
+    },
+    {
+      "type": "text",
+      "x": 686,
+      "y": 233,
+      "w": 498,
+      "h": 32,
+      "paragraphs": [{ "runs": [{ "text": "禁止 会/了 = 非定式 (불가 = 투부정사)", "sizePt": 16, "bold": true, "color": "#FFFDF8", "font": "Microsoft YaHei" }] }]
+    },
+    {
+      "type": "text",
+      "x": 690,
+      "y": 300,
+      "w": 490,
+      "h": 280,
+      "paragraphs": [
+        { "spaceAfterPt": 14, "runs": [{ "text": "使令 · 控制动词 (사역·통제: 派 / 逼 / 设法 / 试图)", "sizePt": 17, "bold": true, "color": "#B7863C", "font": "Microsoft YaHei" }] },
+        { "spaceAfterPt": 8, "runs": [{ "text": "*她 设法 会解决 问题。  [不自然]", "sizePt": 21, "bold": true, "color": "#173F35", "font": "Microsoft YaHei" }] },
+        { "spaceAfterPt": 20, "runs": [{ "text": "(그녀는 문제를 해결하려 시도했다 → *会 결합 어색)", "sizePt": 15, "color": "#52615B", "font": "Microsoft YaHei" }] },
+        { "spaceAfterPt": 8, "runs": [{ "text": "*老师 派 我 会去 北京。  [不自然]", "sizePt": 21, "bold": true, "color": "#173F35", "font": "Microsoft YaHei" }] },
+        { "spaceAfterPt": 18, "runs": [{ "text": "(선생님이 나를 베이징에 보냈다 → V₂ 종속)", "sizePt": 15, "color": "#52615B", "font": "Microsoft YaHei" }] },
+        { "runs": [{ "text": "→ 时间完全绑定主句动词 (주절 동사에 묶임)", "sizePt": 16, "bold": true, "color": "#173F35", "font": "Microsoft YaHei" }] }
+      ]
+    }
+  ]
+}

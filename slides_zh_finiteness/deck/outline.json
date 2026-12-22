@@ -1,0 +1,90 @@
+{
+  "topic": "现代汉语（简体中文）定式动词 · 分词 · 不定式 判别法 (현대 중국어 정동사·분사·투부정사 판별법)",
+  "core_hook": "没有形态屈折变化(0개 굴절 표지)，靠语序·虚词·上层动词·会/了测试四步判别",
+  "pages": [
+    {
+      "title": "现代汉语 定式动词 · 分词 · 不定式",
+      "type": "cover",
+      "layout": "cover_typography_hero",
+      "brief": "Cover slide on deep forest green #173F35: kicker, gold accent rule, main Simplified Chinese title with Korean translation in parentheses, subtitle, date and academic lecture footer.",
+      "image_queries": []
+    },
+    {
+      "title": "核心前提：0 个屈折变化 (굴절 표지 0개)",
+      "type": "content",
+      "layout": "hero_big_number",
+      "brief": "Big gold hero numeral 0 on left, right panel explaining isolating language (고립어) without -ed/-ing/to V and the four reading signals: 语序, 虚词, 上层动词, 会/了 测试.",
+      "image_queries": []
+    },
+    {
+      "title": "学术争论：汉语有定式/非定式吗？ (학술 논쟁)",
+      "type": "content",
+      "layout": "two_column_comparison",
+      "brief": "Two comparison panels: 否定派 Hu, Pan & Xu (2001) vs 肯定派 Huang (1989) & Lin (2011), plus bottom synthesis strip for Grano (2015) and Li & Thompson (1981).",
+      "image_queries": []
+    },
+    {
+      "title": "三种句法功能总览 (3대 통사 기능 한눈에 보기)",
+      "type": "content",
+      "layout": "three_column_cards",
+      "brief": "Three cards comparing 定式动词 (정동사), 分词功能 (분사 기능), and 不定式功能 (투부정사 기능) with core markers and quick reading questions.",
+      "image_queries": []
+    },
+    {
+      "title": "① 定式动词：句子的脊梁 (정동사: 문장의 척추)",
+      "type": "content",
+      "layout": "two_column_comparison",
+      "brief": "Left panel lists four grammatical signals (能愿动词, 否定词, 体标记, 句末语气词); right panel shows three concrete bilingual examples including embedded finite clause 我知道他去了.",
+      "image_queries": []
+    },
+    {
+      "title": "② 分词功能 A：V + 的 + 名词 (관형절)",
+      "type": "content",
+      "layout": "three_column_cards",
+      "brief": "Three cards: 主动·进行 (坐在窗边的老人, 哭着跑过来的孩子), 被动·完成 (被雨淋湿的衣服), 受事修饰 (他昨天买的书) with Korean glosses in parentheses.",
+      "image_queries": []
+    },
+    {
+      "title": "② 分词功能 B：V₁ + 着 + V₂ (동시상황 분사구문)",
+      "type": "content",
+      "layout": "two_column_comparison",
+      "brief": "Left explains Li & Thompson (1981) backgrounding function of 着 (V1=background, V2=main finite verb); right contrasts 他笑着说, 别站着说话, and standalone 门开着.",
+      "image_queries": []
+    },
+    {
+      "title": "③ 不定式功能：三类核心结构 (투부정사 기능: 3대 구조)",
+      "type": "content",
+      "layout": "timeline_horizontal",
+      "brief": "Three horizontal nodes connected by gold line: 1) 连动目的 (去超市买东西, 为了完成项目), 2) 兼语句 (老师派我去, 请我吃饭), 3) 控制补足语 (决定明天出发, 设法解决).",
+      "image_queries": []
+    },
+    {
+      "title": "关键诊断：会 / 了 测试 (핵심 진단법: 会·了 테스트)",
+      "type": "content",
+      "layout": "two_column_comparison",
+      "brief": "Side-by-side diagnostic test from Huang (1989) and Grano (2015): 宾语从句定式动词 (我知道他去了 / 他说他会来 - OK) vs 控制·兼语非定式补足语 (她设法会解决 - NO / 老师派我去).",
+      "image_queries": []
+    },
+    {
+      "title": "阅读三大常见陷阱 (독해 3대 함정)",
+      "type": "content",
+      "layout": "three_column_cards",
+      "brief": "Three warning cards contrasting: 1) V+的 vs 是…的, 2) 门开着 vs 他笑着开门, 3) 我派他去 vs 我知道他去了.",
+      "image_queries": []
+    },
+    {
+      "title": "长句拆解实战 (복합문 실전 분해)",
+      "type": "data",
+      "layout": "two_by_two_grid",
+      "brief": "Top banner sentence 昨天刚从医院回来的他，坐在窗边笑着让女儿去买一本用来学习的书。 followed by a 2x2 grid decomposing 分词定语, 姿态+伴随, 核心定式, and 不定式链.",
+      "image_queries": []
+    },
+    {
+      "title": "谢谢聆听 (감사합니다)",
+      "type": "closing",
+      "layout": "closing_thank_you",
+      "brief": "Dark green closing slide summarizing the four-step mantra 看语序 · 找虚词 · 辨动词 · 测会了 and listing the five core academic references.",
+      "image_queries": []
+    }
+  ]
+}
