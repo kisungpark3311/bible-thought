@@ -1,0 +1,710 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0b1329">
+<title>하늘이 먼저 부르신 아들, 우리 이름 사이에 서시다 (누가복음 3:21-38) — 1단 지면</title>
+<link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" />
+<style>
+  @import url('https://cdn.jsdelivr.net/font-kopub/1.0/KoPubBatang.css');
+
+  :root{
+    --ink:#24302c;
+    --ink-2:#24302c;
+    --mute:#64748b;
+    --rule:#d8d0c6;
+    --rust:#9a4a2e;
+    --accent:#2563eb;
+    --paper:#fffdf8;
+    --desk:#e8e4de;
+    --toolbar-bg:rgba(255, 253, 248, 0.95);
+    --btn-bg:#f8fafc;
+    --body-size:18px;
+    --pull-size:18px;
+    --addr-size:18px;
+  }
+
+  [data-theme="dark"]{
+    --ink:#f1f5f9;
+    --ink-2:#f1f5f9;
+    --mute:#94a3b8;
+    --rule:#233554;
+    --rust:#60a5fa;
+    --accent:#3b82f6;
+    --paper:#152238;
+    --desk:#0b1329;
+    --toolbar-bg:rgba(21, 34, 56, 0.95);
+    --btn-bg:#0b1329;
+  }
+
+  *{box-sizing:border-box; -webkit-tap-highlight-color:transparent}
+  html,body{margin:0; padding:0}
+  body{
+    background-color:var(--desk);
+    color:var(--ink);
+    font-family:'KoPub Batang', 'KoPubWorldBatang', serif;
+    line-height:1.8;
+    word-break:keep-all;
+    padding:0 0 110px;
+    transition:background-color .2s, color .2s;
+  }
+
+  /* ---------- 상단 고정 툴바 (우측 상단 글자크기 · 음영변화 · 복사 · 공유) ---------- */
+  #top-toolbar{
+    position:sticky;
+    top:0;
+    height:60px;
+    background:var(--toolbar-bg);
+    border-bottom:1px solid var(--rule);
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    padding:0 28px;
+    z-index:50;
+    backdrop-filter:blur(8px);
+    -webkit-backdrop-filter:blur(8px);
+    margin-bottom:32px;
+    transition:background-color .2s, border-color .2s;
+  }
+  .toolbar-left{
+    display:flex;
+    align-items:center;
+    gap:16px;
+    overflow:hidden;
+  }
+  .current-section-title{
+    font-family:'Pretendard', sans-serif;
+    font-size:0.95rem;
+    font-weight:600;
+    color:var(--ink);
+    white-space:nowrap;
+    overflow:hidden;
+    text-overflow:ellipsis;
+  }
+  .toolbar-right{
+    display:flex;
+    align-items:center;
+    gap:8px;
+    flex-shrink:0;
+  }
+  .tool-btn{
+    background:var(--btn-bg);
+    border:1px solid var(--rule);
+    color:var(--ink);
+    padding:6px 12px;
+    border-radius:6px;
+    font-size:0.85rem;
+    font-family:'Pretendard', sans-serif;
+    font-weight:500;
+    cursor:pointer;
+    display:flex;
+    align-items:center;
+    gap:4px;
+    transition:all .2s;
+  }
+  .tool-btn:hover{
+    border-color:var(--accent);
+    color:var(--accent);
+  }
+  .tool-btn:active{
+    transform:scale(.96);
+  }
+  #fontScaleDisplay{
+    font-size:0.85rem;
+    font-family:'Pretendard', sans-serif;
+    font-weight:600;
+    min-width:44px;
+    text-align:center;
+    color:var(--ink);
+  }
+
+  /* ---------- page (A4, 794×1123) ---------- */
+  .page{
+    width:794px; min-height:1123px;
+    margin:0 auto 40px;
+    background:var(--paper);
+    box-shadow:0 1px 2px rgba(0,0,0,.06), 0 12px 32px rgba(0,0,0,.14);
+    padding:44px 60px 28px;
+    display:flex; flex-direction:column;
+    transition:background-color .2s, color .2s, box-shadow .2s;
+  }
+  .runhead{
+    display:flex; justify-content:space-between; align-items:baseline; gap:20px;
+    padding-bottom:10px; border-bottom:1px solid var(--ink);
+    font-size:12px; letter-spacing:.08em;
+  }
+  .runhead b{font-weight:700}
+  .runhead span{color:var(--mute); white-space:nowrap}
+
+  .kicker{
+    margin:32px 0 0;
+    font-size:13px; font-weight:500;
+    letter-spacing:1px; color:var(--rust);
+  }
+  h1{
+    margin:12px 0 16px;
+    font-size:26px; line-height:1.4; font-weight:700; letter-spacing:-0.5px;
+    color:var(--ink);
+    word-break:keep-all;
+  }
+
+  /* ---------- 중간제목 (3개 내외 · 좌측 포인트 보더) ---------- */
+  h2.subhead{
+    margin:6px 0 14px;
+    padding:3px 0 3px 11px;
+    border-left:3.5px solid var(--rust);
+    font-family:'Pretendard', 'KoPub Batang', sans-serif;
+    font-size:17px;
+    line-height:1.45;
+    font-weight:700;
+    letter-spacing:-0.3px;
+    color:var(--rust);
+    word-break:keep-all;
+  }
+  h2.subhead .subhead-num{
+    font-family:'KoPub Batang', serif;
+    font-weight:700;
+    margin-right:5px;
+    opacity:0.92;
+  }
+
+  /* ---------- figure (페이지 상단 전폭 컷 일러스트) ---------- */
+  figure{
+    margin:18px 0 26px;
+    width:100%;
+  }
+  .photo{
+    position:relative;
+    height:160px;
+    overflow:hidden;
+    background:#1a222d;
+    border-radius:2px;
+  }
+  .photo svg{display:block; width:100%; height:100%}
+  .photo img{display:block; width:100%; height:100%; object-fit:cover; object-position:center;}
+  .cut-caption{
+    margin-top:6px;
+    font-family:'Pretendard', sans-serif;
+    font-size:11.5px;
+    color:var(--mute);
+    letter-spacing:.02em;
+    display:flex;
+    justify-content:space-between;
+    align-items:baseline;
+  }
+  .cut-caption span:first-child{
+    font-weight:600;
+    color:var(--ink);
+  }
+  .cut-caption span:last-child{
+    font-style:italic;
+    opacity:0.88;
+    white-space:nowrap;
+  }
+
+  .night{
+    background:
+      radial-gradient(1.4px 1.4px at 12% 22%, #fff 60%, transparent),
+      radial-gradient(1px 1px at 22% 58%, #f6e7b8 60%, transparent),
+      radial-gradient(1.6px 1.6px at 31% 14%, #fff 60%, transparent),
+      radial-gradient(1px 1px at 41% 70%, #fff 60%, transparent),
+      radial-gradient(1.2px 1.2px at 48% 35%, #f6e7b8 60%, transparent),
+      radial-gradient(1px 1px at 57% 12%, #fff 60%, transparent),
+      radial-gradient(1.4px 1.4px at 82% 62%, #fff 60%, transparent),
+      radial-gradient(1px 1px at 90% 20%, #f6e7b8 60%, transparent),
+      radial-gradient(1.2px 1.2px at 94% 78%, #fff 60%, transparent),
+      radial-gradient(1px 1px at 6% 80%, #fff 60%, transparent),
+      radial-gradient(1px 1px at 66% 84%, #f6e7b8 60%, transparent),
+      radial-gradient(120% 90% at 70% 10%, #2c3a63 0%, #141b30 70%);
+  }
+  .night::before,.night::after{content:""; position:absolute; background:rgba(255,255,255,.10)}
+  .night::before{left:50%; top:0; bottom:0; width:6px; transform:translateX(-50%)}
+  .night::after{left:0; right:0; top:50%; height:6px}
+  .moon{
+    position:absolute; left:68%; top:18%;
+    width:48px; height:48px; border-radius:50%;
+    background:linear-gradient(90deg, transparent 50%, #f3d27c 50%);
+    filter:drop-shadow(0 0 12px rgba(243,210,124,.45));
+  }
+
+  /* ---------- body (AI-HTML 서체·굵기·크기·행간 + 핵심 구절 형광·볼드 강조) ---------- */
+  .body{
+    display:block;
+    font-size:var(--body-size);
+    transition:font-size .2s ease;
+  }
+  .body::after{
+    content:"";
+    display:table;
+    clear:both;
+  }
+  .body p{
+    margin:0 0 24px 0;
+  }
+  .body p.dc::first-letter{
+    float:left; margin:4px 12px 0 0;
+    font-size:52px; line-height:.9; font-weight:700; color:var(--rust);
+  }
+  .body p.pull{
+    margin:20px 0 24px; padding:4px 0 4px 20px;
+    border-left:3px solid var(--rust);
+    font-size:var(--pull-size); line-height:1.8; font-weight:400; color:var(--ink);
+  }
+  .break{display:block; width:36px; height:1px; margin:20px auto 26px; background:var(--rust)}
+
+  /* 핵심 구절 형광펜 + 볼드체 강조 (은은한 웜 골드 톤) */
+  mark.hl, .hl{
+    background:linear-gradient(to top, rgba(250, 204, 21, 0.24) 46%, transparent 46%);
+    color:var(--ink);
+    font-weight:700;
+    padding:0 2px;
+    border-radius:2px;
+    box-decoration-break:clone;
+    -webkit-box-decoration-break:clone;
+  }
+  strong.kw, .kw, .body strong, .address strong{
+    font-weight:700;
+    color:var(--ink);
+  }
+  [data-theme="dark"] mark.hl, [data-theme="dark"] .hl{
+    background:linear-gradient(to top, rgba(234, 179, 8, 0.22) 46%, transparent 46%);
+    color:#fef3c7;
+    font-weight:700;
+  }
+
+  /* 결미 단락 */
+  .address{
+    margin:12px 0 6px; padding:22px 0 2px;
+    border-top:1px solid var(--ink);
+    font-size:var(--addr-size);
+    transition:font-size .2s ease;
+  }
+  .address p{
+    margin:0 0 24px 0;
+    font-weight:400;
+  }
+
+  .foot{
+    margin-top:auto; padding-top:12px;
+    border-top:1px solid var(--rule);
+    display:flex; justify-content:space-between;
+    font-size:12px; color:var(--mute); letter-spacing:.04em;
+  }
+
+  /* ---------- zoom control ---------- */
+  .zoom{
+    position:fixed; left:50%; bottom:20px; transform:translateX(-50%);
+    display:flex; align-items:center; gap:4px;
+    padding:6px 10px; border-radius:999px;
+    background:var(--paper); border:1px solid var(--rule);
+    box-shadow:0 4px 18px rgba(0,0,0,.18);
+    font-family:'Pretendard', sans-serif;
+    z-index:10;
+  }
+  .zoom button{
+    width:40px; height:40px; border:0; border-radius:50%; background:transparent;
+    color:var(--mute); cursor:pointer; display:grid; place-items:center;
+  }
+  .zoom button:hover{background:var(--btn-bg); color:var(--ink)}
+  .zoom output{min-width:56px; text-align:center; font-size:13.5px; font-weight:600; color:var(--ink)}
+
+  /* ---------- 토스트 알림 ---------- */
+  #toast{
+    position:fixed; bottom:84px; left:50%;
+    transform:translateX(-50%) translateY(100px);
+    background:rgba(15, 23, 42, 0.92); color:#fff;
+    padding:12px 24px; border-radius:30px;
+    font-family:'Pretendard', sans-serif;
+    font-size:0.9rem; opacity:0; transition:all .3s cubic-bezier(.4, 0, .2, 1);
+    pointer-events:none; z-index:1000; white-space:nowrap;
+    box-shadow:0 4px 15px rgba(0,0,0,.2);
+  }
+  #toast.show{
+    transform:translateX(-50%) translateY(0); opacity:1;
+  }
+
+  /* ---------- A4 양식 & 모바일 반응형 자동 전환 + 수동 뷰 전환 지원 ---------- */
+  body[data-view="mobile"] #book{
+    zoom:1 !important;
+  }
+  body[data-view="mobile"] .page{
+    width:min(100% - 24px, 680px);
+    min-height:auto;
+    margin:0 auto 20px;
+    padding:28px 22px 22px;
+    border-radius:10px;
+  }
+  body[data-view="mobile"] .runhead{
+    flex-wrap:wrap;
+    gap:4px 10px;
+    font-size:11.5px;
+  }
+  body[data-view="mobile"] .kicker{margin-top:20px; font-size:12px}
+  body[data-view="mobile"] h1{font-size:22px; line-height:1.38; margin:8px 0 12px}
+  body[data-view="mobile"] h2.subhead{font-size:15.5px; margin:4px 0 12px}
+  body[data-view="mobile"] figure{
+    margin:14px 0 18px;
+    width:100%;
+    float:none;
+    max-width:none;
+    padding:0;
+    border:none;
+    box-shadow:none;
+    background:transparent;
+  }
+  body[data-view="mobile"] .photo{height:clamp(120px, 34vw, 160px); border-radius:3px}
+  body[data-view="mobile"] .cut-caption{
+    flex-direction:row;
+    justify-content:space-between;
+    align-items:baseline;
+    font-size:11px;
+  }
+  body[data-view="mobile"] .cut-caption span:last-child{
+    white-space:nowrap;
+  }
+  body[data-view="mobile"] .body p{margin:0 0 18px 0}
+  body[data-view="mobile"] .body p.dc::first-letter{font-size:42px; margin:2px 8px 0 0}
+  body[data-view="mobile"] .body p.pull{padding-left:14px; margin:16px 0 18px}
+  body[data-view="mobile"] .zoom{
+    display:none;
+  }
+
+  @media (max-width: 840px){
+    body{padding:0 0 48px}
+    #top-toolbar{
+      height:auto;
+      min-height:54px;
+      padding:8px 12px;
+      margin-bottom:16px;
+      flex-direction:column;
+      align-items:stretch;
+      gap:6px;
+    }
+    .toolbar-left{
+      display:flex;
+      justify-content:center;
+    }
+    .current-section-title{
+      font-size:0.84rem;
+      text-align:center;
+    }
+    .toolbar-right{
+      width:100%;
+      justify-content:center;
+      flex-wrap:wrap;
+      gap:6px;
+    }
+    .tool-btn{
+      padding:5px 9px;
+      font-size:0.8rem;
+    }
+    body:not([data-view="a4"]) #book{zoom:1 !important}
+    body:not([data-view="a4"]) .page{
+      width:calc(100% - 20px);
+      min-height:auto;
+      margin:0 auto 18px;
+      padding:26px 20px 20px;
+      border-radius:8px;
+    }
+    body:not([data-view="a4"]) .runhead{
+      flex-wrap:wrap;
+      gap:4px 10px;
+      font-size:11px;
+    }
+    body:not([data-view="a4"]) .kicker{margin-top:20px; font-size:12px}
+    body:not([data-view="a4"]) h1{font-size:22px; line-height:1.38; margin:8px 0 12px}
+    body:not([data-view="a4"]) h2.subhead{font-size:15.5px; margin:4px 0 12px}
+    body:not([data-view="a4"]) figure{
+      margin:14px 0 18px;
+      width:100%;
+      float:none;
+      max-width:none;
+      padding:0;
+      border:none;
+      box-shadow:none;
+      background:transparent;
+    }
+    body:not([data-view="a4"]) .photo{height:clamp(120px, 34vw, 160px); border-radius:3px}
+    body:not([data-view="a4"]) .cut-caption{
+      flex-direction:row;
+      justify-content:space-between;
+      align-items:baseline;
+      font-size:11px;
+    }
+    body:not([data-view="a4"]) .cut-caption span:last-child{
+      white-space:nowrap;
+    }
+    body:not([data-view="a4"]) .body p{margin:0 0 18px 0}
+    body:not([data-view="a4"]) .body p.dc::first-letter{font-size:42px; margin:2px 8px 0 0}
+    body:not([data-view="a4"]) .body p.pull{padding-left:14px; margin:16px 0 18px}
+    body:not([data-view="a4"]) .zoom{display:none}
+  }
+
+  @media (max-width: 480px){
+    body:not([data-view="a4"]) .page{
+      width:calc(100% - 12px);
+      padding:22px 16px 18px;
+    }
+    body:not([data-view="a4"]) h1{font-size:20px}
+    body:not([data-view="a4"]) h2.subhead{font-size:14.5px}
+    body:not([data-view="a4"]) figure{margin:12px 0 16px; width:100%; float:none}
+    .tool-btn{padding:5px 8px; font-size:0.76rem}
+    #fontScaleDisplay{min-width:38px; font-size:0.78rem}
+  }
+
+  @media print{
+    @page{size:A4; margin:0}
+    body{background:#fff !important; color:#000 !important; padding:0}
+    #book{zoom:1 !important}
+    #top-toolbar,.zoom,#toast{display:none !important}
+    .page{width:794px !important; min-height:1123px !important; margin:0 !important; padding:44px 60px 28px !important; background:#fff !important; color:#000 !important; box-shadow:none !important; break-after:page}
+  }
+</style>
+</head>
+<body>
+
+<!-- 상단 고정 툴바 (우측 상단 글자크기 가-/100%/가+, 반응형 뷰 전환, 음영변화 🌓, 복사, 공유) -->
+<header id="top-toolbar">
+  <div class="toolbar-left">
+    <span class="current-section-title" id="currentSectionTitle">하늘이 먼저 부르신 아들, 우리 이름 사이에 서시다 (누가복음 3:21-38)</span>
+  </div>
+  <div class="toolbar-right">
+    <button type="button" class="tool-btn" onclick="changeFontSize(-1)" title="글자 작게">가-</button>
+    <span id="fontScaleDisplay">100%</span>
+    <button type="button" class="tool-btn" onclick="changeFontSize(1)" title="글자 크게">가+</button>
+    <button type="button" class="tool-btn" id="viewModeBtn" onclick="toggleViewMode()" title="A4 지면 / 모바일 반응형 뷰 전환">📱 모바일뷰</button>
+    <button type="button" class="tool-btn" onclick="toggleTheme()" title="다크/라이트 음영 전환">🌓</button>
+    <button type="button" class="tool-btn" onclick="copySermon()" title="본문 복사">📋 복사</button>
+    <button type="button" class="tool-btn" onclick="shareSermon()" title="공유하기">🔗 공유</button>
+  </div>
+</header>
+
+<main id="book">
+<article class="page">
+  <header class="runhead"><b>하늘이 먼저 부르신 아들, 우리 이름 사이에 서시다 (누가복음 3:21-38)</b><span>01 · 2027년 01월 13일</span></header>
+  <p class="kicker">말씀과 묵상 · 에세이</p>
+  <h1 id="doc-title">하늘이 먼저 부르신 아들, 우리 이름 사이에 서시다 (누가복음 3:21-38)</h1>
+  <h2 class="subhead"><span class="subhead-num">1.</span>이름만 스쳐 가는 날, 열린 하늘의 첫소리</h2>
+
+  <figure>
+    <div class="photo">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 674 160" preserveAspectRatio="xMidYMid slice" role="img" aria-label="겨울 아침 동네 병원 대기실의 차가운 플라스틱 의자 줄과 흐린 보케 전광판 너머 창밖에서 비스듬히 들어오는 맑은 겨울 햇살과 열린 하늘빛"><defs><linearGradient id="c1Wall" x1="0" y1="0" x2="1" y2="0.3"><stop offset="0" stop-color="#1b2530"/><stop offset="0.46" stop-color="#2c3c4e"/><stop offset="0.78" stop-color="#495e73"/><stop offset="1" stop-color="#8ca7be"/></linearGradient><linearGradient id="c1Floor" x1="0" y1="0" x2="1" y2="0.4"><stop offset="0" stop-color="#212d39"/><stop offset="0.55" stop-color="#364656"/><stop offset="1" stop-color="#7c8f9e"/></linearGradient><linearGradient id="c1Sky" x1="0.2" y1="0" x2="0.8" y2="1"><stop offset="0" stop-color="#5f9bd0"/><stop offset="0.42" stop-color="#c5ddf2"/><stop offset="0.76" stop-color="#fef3c7"/><stop offset="1" stop-color="#fffbeb"/></linearGradient><radialGradient id="c1SunGlow" cx="0.86" cy="0.26" r="0.42"><stop offset="0" stop-color="#fffef2" stop-opacity="0.92"/><stop offset="0.36" stop-color="#fde68a" stop-opacity="0.48"/><stop offset="0.72" stop-color="#bae6fd" stop-opacity="0.14"/><stop offset="1" stop-color="#1b2530" stop-opacity="0"/></radialGradient><linearGradient id="c1Beam" x1="1" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffbeb" stop-opacity="0.44"/><stop offset="0.55" stop-color="#fde68a" stop-opacity="0.18"/><stop offset="1" stop-color="#fef3c7" stop-opacity="0"/></linearGradient><linearGradient id="c1Chair" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5c7489"/><stop offset="0.55" stop-color="#425668"/><stop offset="1" stop-color="#2c3b49"/></linearGradient><linearGradient id="c1Coat" x1="0" y1="0" x2="1" y2="0.8"><stop offset="0" stop-color="#2a3038"/><stop offset="0.62" stop-color="#3b424d"/><stop offset="0.9" stop-color="#646b75"/><stop offset="1" stop-color="#9c9484"/></linearGradient><linearGradient id="c1Scarf" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#6a7482"/><stop offset="1" stop-color="#a8a29e"/></linearGradient><filter id="c1Blur" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="2.2"/></filter><filter id="c1Soft" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="4"/></filter></defs><rect width="674" height="160" fill="url(#c1Wall)"/><polygon points="0,114 674,114 674,160 0,160" fill="url(#c1Floor)"/><line x1="0" y1="114" x2="674" y2="114" stroke="#51667a" stroke-width="1" opacity="0.6"/><g stroke="#1a232e" stroke-width="0.8" opacity="0.35"><line x1="60" y1="114" x2="10" y2="160"/><line x1="160" y1="114" x2="125" y2="160"/><line x1="265" y1="114" x2="248" y2="160"/><line x1="375" y1="114" x2="382" y2="160"/><line x1="490" y1="114" x2="522" y2="160"/><line x1="0" y1="134" x2="674" y2="134"/></g><g transform="translate(34, 18)"><rect x="0" y="0" width="164" height="60" rx="5" fill="#121922" stroke="#3f5164" stroke-width="1.5"/><rect x="6" y="6" width="152" height="48" rx="3" fill="#0c1219"/><g filter="url(#c1Blur)"><rect x="14" y="13" width="54" height="6" rx="3" fill="#fbbf24" opacity="0.9"/><rect x="76" y="13" width="24" height="6" rx="3" fill="#fde68a" opacity="0.75"/><circle cx="142" cy="16" r="4" fill="#f59e0b" opacity="0.9"/><rect x="14" y="27" width="46" height="5" rx="2.5" fill="#7dd3fc" opacity="0.65"/><rect x="68" y="27" width="28" height="5" rx="2.5" fill="#bae6fd" opacity="0.48"/><circle cx="142" cy="29.5" r="3.5" fill="#38bdf8" opacity="0.55"/><rect x="14" y="40" width="50" height="5" rx="2.5" fill="#94a3b8" opacity="0.45"/><rect x="72" y="40" width="22" height="5" rx="2.5" fill="#cbd5e1" opacity="0.32"/><circle cx="142" cy="42.5" r="3" fill="#64748b" opacity="0.45"/></g></g><g transform="translate(468, 0)"><rect x="0" y="0" width="206" height="122" fill="url(#c1Sky)"/><path d="M10 54 Q52 38 96 49 Q138 34 198 46 L198 64 Q144 55 96 64 Q48 56 10 68 Z" fill="#ffffff" opacity="0.58" filter="url(#c1Soft)"/><path d="M26 22 Q74 8 124 25 Q164 12 202 27 L202 41 Q156 31 114 39 Q68 29 26 37 Z" fill="#ffffff" opacity="0.5" filter="url(#c1Soft)"/><ellipse cx="120" cy="44" rx="58" ry="24" fill="#fffef0" opacity="0.55" filter="url(#c1Soft)"/><path d="M128 33 Q134 28 141 31 Q146 27 152 29 Q145 33 139 34 Q133 36 128 33 Z" fill="#ffffff" opacity="0.95"/><path d="M134 32 Q137 25 142 23 Q140 28 138 32 Z" fill="#ffffff" opacity="0.9"/><rect x="0" y="98" width="206" height="24" fill="#9ec3dc" opacity="0.42"/><path d="M0 108 Q55 103 115 109 T206 106" fill="none" stroke="#fffbeb" stroke-width="1.4" opacity="0.7"/><path d="M24 115 Q82 111 142 116 T206 113" fill="none" stroke="#fde68a" stroke-width="1.1" opacity="0.6"/><rect x="0" y="0" width="8" height="124" fill="#2a3846"/><rect x="102" y="0" width="6" height="124" fill="#2f3e4d" opacity="0.85"/><rect x="0" y="118" width="206" height="8" fill="#344454"/><rect x="0" y="62" width="206" height="4" fill="#2f3e4d" opacity="0.7"/></g><polygon points="472,14 674,0 674,122 252,160 170,160" fill="url(#c1Beam)"/><polygon points="472,56 674,38 674,160 326,160" fill="url(#c1Beam)" opacity="0.65"/><g transform="translate(32, 86)"><rect x="6" y="34" width="358" height="5" rx="2" fill="#1d2732"/><line x1="24" y1="39" x2="18" y2="68" stroke="#71879b" stroke-width="3"/><line x1="184" y1="39" x2="184" y2="68" stroke="#71879b" stroke-width="3"/><line x1="346" y1="39" x2="352" y2="68" stroke="#71879b" stroke-width="3"/><g><rect x="14" y="0" width="54" height="32" rx="6" fill="url(#c1Chair)" stroke="#6c8499" stroke-width="1"/><rect x="12" y="29" width="58" height="9" rx="4" fill="#3c5062"/><rect x="78" y="0" width="54" height="32" rx="6" fill="url(#c1Chair)" stroke="#6c8499" stroke-width="1"/><rect x="76" y="29" width="58" height="9" rx="4" fill="#3c5062"/><rect x="142" y="0" width="54" height="32" rx="6" fill="url(#c1Chair)" stroke="#6c8499" stroke-width="1"/><rect x="140" y="29" width="58" height="9" rx="4" fill="#3c5062"/><rect x="206" y="0" width="54" height="32" rx="6" fill="url(#c1Chair)" stroke="#7a93a9" stroke-width="1"/><rect x="204" y="29" width="58" height="9" rx="4" fill="#455b6f"/><rect x="270" y="0" width="54" height="32" rx="6" fill="url(#c1Chair)" stroke="#8da8be" stroke-width="1"/><rect x="268" y="29" width="58" height="9" rx="4" fill="#4f677d"/><rect x="334" y="0" width="36" height="32" rx="6" fill="url(#c1Chair)" stroke="#9eb7cc" stroke-width="1"/></g><polygon points="272,2 322,2 322,30 292,30" fill="#fef3c7" opacity="0.22"/><polygon points="335,2 369,2 369,30 344,30" fill="#fef3c7" opacity="0.34"/></g><g transform="translate(302, 46)"><ellipse cx="32" cy="106" rx="26" ry="5.5" fill="#10171f" opacity="0.42"/><path d="M24 84 L20 107 L29 107 L33 88 L39 107 L48 107 L43 84 Z" fill="#1e232a"/><path d="M16 40 C12 45 10 56 11 72 L13 88 L46 88 L52 72 C53 56 48 44 38 38 Z" fill="url(#c1Coat)"/><path d="M20 40 C26 44 35 45 41 40 L37 52 C32 54 26 53 22 49 Z" fill="url(#c1Scarf)"/><path d="M22 28 C22 19 28 14 35 15 C41 16 44 21 43 28 C42 33 38 36 33 36 C27 36 22 33 22 28 Z" fill="#d9b59c"/><path d="M20 27 C20 17 27 12 35 13 C41 14 45 18 44 23 C40 20 34 19 29 22 C26 24 25 28 25 32 C22 31 20 29 20 27 Z" fill="#21252c"/><path d="M30 35 L35 35 L36 41 L29 41 Z" fill="#c8a289"/><path d="M16 54 C21 66 29 73 43 73 C47 73 49 76 47 79 C36 81 24 78 16 70 Z" fill="#2c323b"/><path d="M38 74 C43 72 49 73 51 76 C50 79 44 80 39 78 Z" fill="#d9b59c"/><path d="M42 42 C48 48 51 58 50 71" fill="none" stroke="#fde68a" stroke-width="1.2" opacity="0.42" filter="url(#c1Soft)"/></g><rect width="674" height="160" fill="url(#c1SunGlow)"/></svg>
+    </div>
+    <figcaption class="cut-caption"><span>▲ 차가운 병원 대기실의 흐릿한 전광판 너머로 비스듬히 스며드는 겨울 아침 햇살과 열린 하늘빛</span><span>누가복음 3:21-22 · “너는 내 사랑하는 아들이라 내가 너를 기뻐하노라”</span></figcaption>
+  </figure>
+
+  <div class="body">
+    <p class="dc essay-p">겨울 아침, 동네 병원 대기실의 차가운 플라스틱 의자에 앉아 진료실 위 전광판을 올려다봅니다. 이름 석 자가 깜빡이다 짧은 호출음과 함께 사라지고, 곧 다음 이름이 그 자리를 채웁니다. 창밖으로는 맑은 겨울 햇살이 비스듬히 스며드는데, 저마다의 밤과 사정을 매단 이름들은 바쁜 하루 속에서 차례를 기다리는 번호처럼 스쳐 갑니다. 내 이름도 다르지 않습니다. 해야 할 일 목록에서 지우지 못한 일들을 세어 보며, 오늘도 낸 결과로 내 값을 매기다 마음이 움츠러들곤 합니다. <mark class="hl"><strong>그러던 어느 날 성경을 펼쳤다가, 요단 강가의 한 장면 앞에서 한참을 멈춰 섰습니다.</strong></mark></p>
+    <p class="essay-p">누가복음 3장은 온 백성이 세례를 받으러 모인 요단 강가를 비춥니다. 예수께서도 따로 비켜서지 않고 백성과 함께 세례를 받으신 뒤 기도하십니다. 그때 하늘이 열리고 성령이 비둘기 같은 형체로 내려오십니다. 곧 위로부터 음성이 들려옵니다. <mark class="hl"><strong>&quot;너는 내 사랑하는 아들이라 내가 너를 기뻐하노라.&quot; 이날 무언가를 해내어 비로소 아들이 되신 것이 아닙니다.</strong></mark> 원래부터 사랑하는 아들이셨고, 온 백성이 세례를 받는 그 물가에서 아버지께서 그 이름을 친히 불러 주셨습니다.</p>
+    <p class="pull essay-p">오래 마음을 붙드는 대목은, 아버지가 기뻐하시는 까닭을 성경이 단 한마디도 적지 않았다는 점입니다. 공적을 따지거나 조건을 달지 않은 채, 사랑하는 아들이라는 말씀 곁에 기뻐하심이 그대로 놓여 있을 뿐입니다. <mark class="hl"><strong>아버지는 아들이 무엇을 해냈기 때문이 아니라, 사랑하는 아들이기에 먼저 기뻐하십니다.</strong></mark> 그런데 누가는 이 벅찬 하늘의 선언 바로 뒤에, 뜻밖에도 길고 낯선 이름들의 줄을 붙여 놓습니다.</p>
+  </div>
+
+  <footer class="foot"><span>001</span><span>1단 / 18px · 1.8</span></footer>
+</article>
+
+<article class="page">
+  <header class="runhead"><b>하늘이 먼저 부르신 아들, 우리 이름 사이에 서시다 (누가복음 3:21-38)</b><span>02 / 03</span></header>
+  <h2 class="subhead" style="margin-top:18px"><span class="subhead-num">2.</span>아담까지 이어진 이름들 속에 서신 아들</h2>
+
+  <figure style="margin-top:26px">
+    <div class="photo">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 674 160" preserveAspectRatio="xMidYMid slice" role="img" aria-label="늦은 오후 사광이 내려앉은 짙은 나무 책상 위에 펼쳐진 오래된 성경의 미세한 2단 인쇄 족보 페이지를 손가락으로 한 줄씩 짚어 가는 장면"><defs><linearGradient id="c2Desk" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1e130c"/><stop offset="0.48" stop-color="#362216"/><stop offset="0.82" stop-color="#4d311f"/><stop offset="1" stop-color="#24160e"/></linearGradient><radialGradient id="c2AfternoonLight" cx="0.24" cy="0.18" r="0.78"><stop offset="0" stop-color="#fde68a" stop-opacity="0.44"/><stop offset="0.45" stop-color="#f59e0b" stop-opacity="0.17"/><stop offset="1" stop-color="#1c110a" stop-opacity="0"/></radialGradient><linearGradient id="c2PageL" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#f4ead6"/><stop offset="0.78" stop-color="#f8f1e2"/><stop offset="1" stop-color="#d6c4a5"/></linearGradient><linearGradient id="c2PageR" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#d4c2a2"/><stop offset="0.18" stop-color="#fbf5e8"/><stop offset="0.86" stop-color="#f4ead4"/><stop offset="1" stop-color="#e2d2b5"/></linearGradient><linearGradient id="c2Hand" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f0cbb0"/><stop offset="0.55" stop-color="#d9aa89"/><stop offset="1" stop-color="#a8795b"/></linearGradient><linearGradient id="c2Ray" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fef3c7" stop-opacity="0.34"/><stop offset="0.65" stop-color="#f59e0b" stop-opacity="0.1"/><stop offset="1" stop-color="#f59e0b" stop-opacity="0"/></linearGradient><filter id="c2Shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="6" stdDeviation="5" flood-color="#0d0704" flood-opacity="0.62"/></filter><filter id="c2Soft" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="2.5"/></filter></defs><rect width="674" height="160" fill="url(#c2Desk)"/><g stroke="#24160d" stroke-width="1.1" opacity="0.42"><path d="M0 18 Q180 12 360 20 T674 16" fill="none"/><path d="M0 44 Q210 38 410 48 T674 42" fill="none"/><path d="M0 78 Q160 72 340 82 T674 75" fill="none"/><path d="M0 118 Q220 112 430 122 T674 116" fill="none"/><path d="M0 144 Q190 138 390 148 T674 142" fill="none"/></g><polygon points="0,0 265,0 520,160 110,160" fill="url(#c2Ray)"/><g transform="translate(116, 16)" filter="url(#c2Shadow)"><path d="M4 16 L432 16 L444 126 L-8 126 Z" fill="#2c1412" stroke="#5c3128" stroke-width="1.6"/><path d="M10 19 L216 14 L216 118 L2 121 Z" fill="#dfd1b6"/><path d="M216 14 L422 19 L430 121 L216 118 Z" fill="#d9cab0"/><path d="M13 17 L216 15 L216 116 L6 118 Z" fill="#ece0c8"/><path d="M216 15 L419 17 L426 118 L216 116 Z" fill="#e8dac0"/><path d="M16 15 Q116 6 216 16 L216 115 Q116 107 10 116 Z" fill="url(#c2PageL)" stroke="#cbb896" stroke-width="0.9"/><path d="M216 16 Q316 6 416 15 L422 116 Q316 107 216 115 Z" fill="url(#c2PageR)" stroke="#cbb896" stroke-width="0.9"/><line x1="216" y1="16" x2="216" y2="116" stroke="#a68e6b" stroke-width="1.6" opacity="0.8"/><path d="M214 114 Q212 134 202 145 L210 146 Q219 135 220 115 Z" fill="#8a2b24"/><g stroke="#6e5c47" stroke-linecap="round" opacity="0.62"><line x1="32" y1="25" x2="104" y2="24" stroke-width="1.4"/><line x1="32" y1="32" x2="98" y2="31" stroke-width="1.1"/><line x1="32" y1="38" x2="106" y2="37" stroke-width="1.1"/><line x1="32" y1="44" x2="94" y2="43" stroke-width="1.1"/><line x1="32" y1="50" x2="103" y2="49" stroke-width="1.1"/><line x1="32" y1="56" x2="100" y2="55" stroke-width="1.1"/><line x1="32" y1="62" x2="90" y2="61" stroke-width="1.1"/><line x1="32" y1="68" x2="104" y2="67" stroke-width="1.1"/><line x1="32" y1="74" x2="96" y2="73" stroke-width="1.1"/><line x1="32" y1="80" x2="102" y2="79" stroke-width="1.1"/><line x1="32" y1="86" x2="88" y2="85" stroke-width="1.1"/><line x1="32" y1="92" x2="100" y2="91" stroke-width="1.1"/><line x1="32" y1="98" x2="94" y2="97" stroke-width="1.1"/><line x1="122" y1="25" x2="194" y2="26" stroke-width="1.4"/><line x1="122" y1="32" x2="188" y2="33" stroke-width="1.1"/><line x1="122" y1="38" x2="196" y2="39" stroke-width="1.1"/><line x1="122" y1="44" x2="184" y2="45" stroke-width="1.1"/><line x1="122" y1="50" x2="192" y2="51" stroke-width="1.1"/><line x1="122" y1="56" x2="190" y2="57" stroke-width="1.1"/><line x1="122" y1="62" x2="180" y2="63" stroke-width="1.1"/><line x1="122" y1="68" x2="194" y2="69" stroke-width="1.1"/><line x1="122" y1="74" x2="188" y2="75" stroke-width="1.1"/><line x1="122" y1="80" x2="193" y2="81" stroke-width="1.1"/><line x1="122" y1="86" x2="178" y2="87" stroke-width="1.1"/><line x1="122" y1="92" x2="191" y2="93" stroke-width="1.1"/><line x1="122" y1="98" x2="182" y2="99" stroke-width="1.1"/></g><g stroke="#5c4a36" stroke-linecap="round" opacity="0.72"><line x1="236" y1="25" x2="308" y2="24" stroke-width="1.4"/><line x1="236" y1="32" x2="302" y2="31" stroke-width="1.1"/><line x1="236" y1="38" x2="310" y2="37" stroke-width="1.1"/><line x1="236" y1="44" x2="298" y2="43" stroke-width="1.1"/><line x1="236" y1="50" x2="306" y2="49" stroke-width="1.1"/><line x1="236" y1="56" x2="304" y2="55" stroke-width="1.1"/><line x1="236" y1="62" x2="296" y2="61" stroke-width="1.1"/><line x1="236" y1="68" x2="308" y2="67" stroke-width="1.1"/><line x1="236" y1="74" x2="300" y2="73" stroke-width="1.1"/><line x1="236" y1="80" x2="305" y2="79" stroke-width="1.1"/><line x1="236" y1="86" x2="292" y2="85" stroke-width="1.1"/><line x1="236" y1="92" x2="303" y2="91" stroke-width="1.1"/><line x1="236" y1="98" x2="297" y2="97" stroke-width="1.1"/><line x1="326" y1="25" x2="396" y2="26" stroke-width="1.5"/><line x1="326" y1="32" x2="390" y2="33" stroke-width="1.1"/><line x1="326" y1="38" x2="394" y2="39" stroke-width="1.1"/><line x1="326" y1="44" x2="384" y2="45" stroke-width="1.1"/><line x1="326" y1="50" x2="392" y2="51" stroke-width="1.1"/><line x1="326" y1="56" x2="388" y2="57" stroke-width="1.1"/><line x1="326" y1="62" x2="395" y2="63" stroke-width="1.1"/><line x1="326" y1="68" x2="382" y2="69" stroke-width="1.1"/><line x1="326" y1="74" x2="391" y2="75" stroke-width="1.1"/><line x1="326" y1="80" x2="388" y2="81" stroke-width="1.1"/><line x1="326" y1="86" x2="394" y2="87" stroke-width="1.2"/><line x1="326" y1="92" x2="384" y2="93" stroke-width="1.3"/><line x1="326" y1="98" x2="378" y2="99" stroke-width="1.4"/></g><rect x="322" y="88" width="76" height="14" rx="3" fill="#f59e0b" opacity="0.24" filter="url(#c2Soft)"/><line x1="326" y1="92" x2="384" y2="93" stroke="#92400e" stroke-width="1.5" opacity="0.85"/><line x1="326" y1="98" x2="378" y2="99" stroke="#b45309" stroke-width="1.6" opacity="0.9"/></g><g transform="translate(462, 62)"><path d="M40 54 C62 42 114 26 214 14 L214 54 C146 66 94 74 52 72 Z" fill="#120a05" opacity="0.38" filter="url(#c2Soft)"/><path d="M122 18 L216 -2 L216 48 L128 56 Z" fill="#3b3532"/><path d="M124 20 L142 16 L146 54 L128 56 Z" fill="#5a514b"/><path d="M46 44 C32 45 20 45 14 42 C10 40 11 35 17 34 C34 32 58 29 82 26 C98 22 114 18 130 18 L134 52 C112 56 88 57 68 53 C58 51 52 47 46 44 Z" fill="url(#c2Hand)"/><path d="M14 37 C17 35 22 35 24 38 C22 41 17 41 14 39 Z" fill="#f7dec8" opacity="0.85"/><path d="M56 49 C70 50 86 50 98 46" fill="none" stroke="#9c6b4b" stroke-width="1.4" opacity="0.6"/><path d="M62 54 C76 56 90 55 102 51" fill="none" stroke="#8c5e41" stroke-width="1.3" opacity="0.55"/><path d="M18 34 C46 31 86 24 128 18" fill="none" stroke="#fef3c7" stroke-width="1.4" opacity="0.62"/></g><g fill="#fde68a" opacity="0.65"><circle cx="158" cy="36" r="1.4"/><circle cx="214" cy="54" r="1.1"/><circle cx="286" cy="28" r="1.5"/><circle cx="378" cy="42" r="1.2"/><circle cx="442" cy="26" r="1.4"/><circle cx="192" cy="84" r="1"/></g><rect width="674" height="160" fill="url(#c2AfternoonLight)"/></svg>
+    </div>
+    <figcaption class="cut-caption"><span>▲ 늦은 오후 빛이 내려앉은 짙은 나무 책상 위, 펼쳐진 성경 족보의 이름 줄을 한 줄씩 짚어 가는 손가락</span><span>누가복음 3:23-38 · “그 위는 아담이요, 그 위는 하나님이시니라”</span></figcaption>
+  </figure>
+
+  <div class="body">
+    <p class="dc essay-p">늦은 오후 빛이 내려앉은 짙은 나무 책상 위에 성경을 펼치고, 족보 페이지를 손가락으로 한 줄씩 짚어 갑니다. 누가복음 3장 23절은 &quot;사람들이 아는 대로는 요셉의 아들이시니&quot;라는 조심스러운 단서로 이름의 줄을 엽니다. 동네 이웃들 눈에는 예수님이 그저 늘 보던 목수 집 아들이었을 뿐입니다. 그런데 하늘에서 들린 &#x27;아들&#x27;이라는 부름이 바로 다음 숨결에서 땅의 이름 줄로 이어집니다. 요셉의 위는 헬리요, 그 위는 맛닷이요, 그 위는 레위요 하고 이어지는 이름들은 대개 사연조차 모르는 사람들입니다. <mark class="hl"><strong>아무런 자랑도 없이 오직 누구의 아들, 또 누구의 아들이라는 짧은 이어짐만으로 길게 거슬러 오릅니다.</strong></mark></p>
+    <span class="break"></span>
+    <p class="essay-p">세상에서는 어떤 줄에 서 있고 어떤 이력을 쌓았는지가 사람의 값을 증명합니다. 이름 앞의 직함과 그동안 낸 결과가 그 사람을 설명하는 명함이 됩니다. 그러나 누가가 놓아둔 순서는 정반대입니다. 하늘의 부름이 먼저였고, 이름의 줄은 그 뒤에 따라옵니다. 이 긴 목록은 아들의 자격을 증명하는 서류가 아닙니다. 이미 하늘이 아들이라 부르신 분이 어디로 내려와 서 계신지를 받아 적는 자리의 기록입니다. <mark class="hl"><strong>이름의 줄이 아들을 증명한 것이 아니라, 하늘이 먼저 부르신 아들이 우리의 줄에 서셨습니다.</strong></mark></p>
+    <p class="essay-p">손가락을 따라 올라가는 이름의 줄은 다윗과 아브라함 앞에서 멈추지 않습니다. 더 멀리 거슬러 올라가 마침내 &quot;그 위는 아담이요, 그 위는 하나님이시니라&quot; 하고 끝을 맺습니다. 아담은 하나님이 지으신 첫 사람이자, 연약함과 허물을 안고 살아가는 모든 사람의 시작입니다. 사연도 모른 채 스쳐 가는 수많은 보통 사람들, 나 역시 그 아담에게서 이어진 줄 위에 서 있습니다. 줄 끝자락의 &#x27;아담&#x27;이라는 두 글자 위에서 손가락이 한참을 머뭅니다. 저 높은 하늘에만 계시지 않고, <mark class="hl"><strong>허물 많고 평범한 내 이름과 똑같은 그 줄 한 칸에 나란히 서 주셨구나 하는 생각에 오래 굳어 있던 어깨가 비로소 조금 풀립니다.</strong></mark></p>
+  </div>
+
+  <footer class="foot"><span>002</span><span>1단 / 18px · 1.8</span></footer>
+</article>
+
+<article class="page">
+  <header class="runhead"><b>하늘이 먼저 부르신 아들, 우리 이름 사이에 서시다 (누가복음 3:21-38)</b><span>03 / 03</span></header>
+  <h2 class="subhead" style="margin-top:18px"><span class="subhead-num">3.</span>아들을 바라보며, 아버지라 부르는 아침</h2>
+
+  <figure style="margin-top:26px">
+    <div class="photo">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 674 160" preserveAspectRatio="xMidYMid slice" role="img" aria-label="새 아침 햇살이 스며드는 창가 원목 식탁 위에 화면을 뒤집어 둔 휴대폰과 김이 오르는 흰 머그컵 곁에 두 손을 포개어 조용히 기도하는 장면"><defs><linearGradient id="c3Bg" x1="0" y1="0" x2="1" y2="0.6"><stop offset="0" stop-color="#fffdf7"/><stop offset="0.38" stop-color="#f5ead9"/><stop offset="0.78" stop-color="#e4d3bc"/><stop offset="1" stop-color="#cbb599"/></linearGradient><linearGradient id="c3Table" x1="0" y1="0" x2="1" y2="0.3"><stop offset="0" stop-color="#e3c8a4"/><stop offset="0.46" stop-color="#cfa97e"/><stop offset="0.82" stop-color="#b68a5e"/><stop offset="1" stop-color="#9b7149"/></linearGradient><radialGradient id="c3MorningSun" cx="0.12" cy="0.24" r="0.58"><stop offset="0" stop-color="#ffffff" stop-opacity="0.9"/><stop offset="0.35" stop-color="#fef3c7" stop-opacity="0.5"/><stop offset="0.75" stop-color="#fde68a" stop-opacity="0.12"/><stop offset="1" stop-color="#e4d3bc" stop-opacity="0"/></radialGradient><linearGradient id="c3SunBar" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff" stop-opacity="0.5"/><stop offset="0.6" stop-color="#fef3c7" stop-opacity="0.2"/><stop offset="1" stop-color="#fef3c7" stop-opacity="0"/></linearGradient><linearGradient id="c3Mug" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ffffff"/><stop offset="0.58" stop-color="#f4f1ea"/><stop offset="1" stop-color="#d6cfc4"/></linearGradient><linearGradient id="c3Phone" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3e4652"/><stop offset="0.55" stop-color="#272d36"/><stop offset="1" stop-color="#1a1f26"/></linearGradient><linearGradient id="c3HandTop" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f6d9c2"/><stop offset="0.5" stop-color="#e2b695"/><stop offset="1" stop-color="#bf8e6c"/></linearGradient><linearGradient id="c3HandBot" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e3b898"/><stop offset="0.6" stop-color="#c79775"/><stop offset="1" stop-color="#a37352"/></linearGradient><linearGradient id="c3Knit" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ece3d6"/><stop offset="0.55" stop-color="#d8cbb9"/><stop offset="1" stop-color="#bfa992"/></linearGradient><filter id="c3Blur" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="2.2"/></filter><filter id="c3Soft" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="4" dy="5" stdDeviation="4" flood-color="#63462c" flood-opacity="0.32"/></filter></defs><rect width="674" height="160" fill="url(#c3Bg)"/><g><rect x="0" y="0" width="176" height="96" fill="#fffef8"/><rect x="0" y="0" width="176" height="96" fill="#dbeafe" opacity="0.24"/><path d="M0 0 L52 0 Q38 46 56 96 L0 96 Z" fill="#ffffff" opacity="0.82"/><path d="M48 0 L98 0 Q82 48 102 96 L52 96 Q38 48 48 0 Z" fill="#faf5eb" opacity="0.66"/><path d="M96 0 L138 0 Q126 48 144 96 L100 96 Q84 48 96 0 Z" fill="#ffffff" opacity="0.52"/><line x1="84" y1="0" x2="84" y2="96" stroke="#e6dac6" stroke-width="3" opacity="0.7"/><rect x="172" y="0" width="7" height="96" fill="#d9cab5"/><rect x="0" y="92" width="184" height="6" fill="#d4c2aa"/></g><polygon points="0,96 674,96 674,160 0,160" fill="url(#c3Table)"/><line x1="0" y1="96" x2="674" y2="96" stroke="#f3dfc4" stroke-width="1.5"/><g stroke="#9c734c" stroke-width="0.9" opacity="0.35"><path d="M0 112 Q200 108 420 114 T674 110" fill="none"/><path d="M0 130 Q180 126 390 132 T674 128" fill="none"/><path d="M0 148 Q220 144 450 150 T674 146" fill="none"/></g><polygon points="42,0 172,0 448,160 128,160" fill="url(#c3SunBar)"/><g transform="translate(132, 108)" filter="url(#c3Soft)"><polygon points="12,4 102,0 114,24 20,28" fill="url(#c3Phone)" stroke="#56606e" stroke-width="1"/><polygon points="14,6 100,2 108,20 20,24" fill="#2d343e"/><rect x="22" y="7" width="22" height="11" rx="3" fill="#181c22" stroke="#4b5563" stroke-width="0.8"/><circle cx="29" cy="12.5" r="2.6" fill="#0f172a" stroke="#64748b" stroke-width="0.7"/><circle cx="38" cy="12.5" r="2.6" fill="#0f172a" stroke="#64748b" stroke-width="0.7"/><line x1="18" y1="25" x2="106" y2="21" stroke="#64748b" stroke-width="0.8" opacity="0.6"/></g><g transform="translate(278, 56)"><g fill="none" stroke="#ffffff" stroke-linecap="round" filter="url(#c3Blur)" opacity="0.82"><path d="M22 24 Q14 10 24 -4 Q32 -16 22 -26" stroke-width="3"/><path d="M34 22 Q42 8 32 -6 Q26 -16 36 -28" stroke-width="2.4" opacity="0.7"/><path d="M28 24 Q24 12 30 0" stroke-width="1.8" opacity="0.6"/></g><g filter="url(#c3Soft)"><path d="M52 44 C68 44 68 68 52 68" fill="none" stroke="#ece7de" stroke-width="6" stroke-linecap="round"/><path d="M52 44 C68 44 68 68 52 68" fill="none" stroke="#cdc5b8" stroke-width="1.4"/><path d="M8 32 L54 32 L51 74 C50 81 12 81 11 74 Z" fill="url(#c3Mug)" stroke="#ded7cc" stroke-width="1"/><ellipse cx="31" cy="32" rx="23" ry="6.5" fill="#faf7f2" stroke="#d8d1c5" stroke-width="1"/><ellipse cx="31" cy="33" rx="19" ry="4.6" fill="#b87333" opacity="0.85"/><path d="M16 33 Q28 30 42 32" fill="none" stroke="#fef3c7" stroke-width="1.2" opacity="0.75"/></g></g><g transform="translate(404, 62)"><ellipse cx="74" cy="70" rx="62" ry="10" fill="#6c482a" opacity="0.28" filter="url(#c3Blur)"/><path d="M126 30 C166 26 218 18 270 10 L270 46 C222 50 174 52 132 54 Z" fill="url(#c3Knit)" stroke="#cbbba8" stroke-width="0.9"/><path d="M118 48 C164 56 216 68 270 84 L270 102 C214 90 162 80 112 74 Z" fill="#d2c3b0" stroke="#bcab96" stroke-width="0.9"/><path d="M126 29 C136 28 142 35 142 54 L131 55 C130 42 128 35 126 29 Z" fill="#f3ece2" opacity="0.85"/><path d="M24 62 C30 52 46 48 68 49 C90 50 110 52 122 55 L118 72 C92 75 56 76 34 73 C24 72 21 67 24 62 Z" fill="url(#c3HandBot)"/><path d="M38 48 C48 37 68 33 88 35 C104 37 118 34 132 32 L134 55 C118 58 102 64 80 65 C62 66 44 62 34 56 C32 54 34 51 38 48 Z" fill="url(#c3HandTop)"/><path d="M36 53 C46 47 62 45 78 48" fill="none" stroke="#b98764" stroke-width="1.2" opacity="0.7"/><path d="M33 59 C46 54 64 54 80 57" fill="none" stroke="#ad7b58" stroke-width="1.2" opacity="0.72"/><path d="M34 65 C48 61 66 61 82 64" fill="none" stroke="#a37250" stroke-width="1.2" opacity="0.68"/><path d="M58 41 C72 37 88 38 102 43 C94 47 76 47 62 45 Z" fill="#f3d1b7" stroke="#c79775" stroke-width="0.9"/><path d="M42 46 C54 37 72 34 90 36" fill="none" stroke="#fffbeb" stroke-width="1.5" opacity="0.78"/></g><rect width="674" height="160" fill="url(#c3MorningSun)"/></svg>
+    </div>
+    <figcaption class="cut-caption"><span>▲ 새 아침 햇살이 스며드는 창가 식탁, 휴대폰을 뒤집어 두고 흰 머그컵 곁에 두 손을 포개는 기도의 첫 순간</span><span>누가복음 3:21-38 · 갈라디아서 4:4-5 · “일의 결과로 나를 재는 날, 먼저 아버지께서 기뻐하시는 아들을 바라봅니다”</span></figcaption>
+  </figure>
+
+  <div class="body">
+    <p class="dc essay-p">그러다 문득 한 가지 물음 앞에 멈춰 섭니다. 하늘이 기뻐하신 분은 예수님이신데, 하루에도 몇 번씩 흔들리는 내 삶과는 어떻게 이어질까 싶기 때문입니다. 그 망설임 앞에서 갈라디아서 4장(4~5절) 말씀을 떠올립니다. 때가 찼을 때 하나님께서 아들을 사람의 몸으로 보내신 까닭은, 우리에게도 아들의 자리를 열어 주어 하나님을 아버지라 부르게 하려 하심이었습니다. 일의 결과로 내 값을 매기며 마음이 좁아지는 날, 더 잘해 보겠다는 다짐으로 나를 몰아붙이기 전에 먼저 바라볼 분이 계십니다. <mark class="hl"><strong>일의 결과로 나를 재는 날, 먼저 아버지께서 기뻐하시는 아들을 바라봅니다.</strong></mark></p>
+    <p class="essay-p"><mark class="hl"><strong>이 믿음은 거창한 결심이 아니라 아침의 작은 순서 바꿈에서 시작됩니다.</strong></mark> 눈을 뜨자마자 알림과 일정표를 열던 손을 잠시 멈춥니다. 흰 머그컵에 따뜻한 차를 담아 새 아침 햇살이 드는 창가 식탁에 앉아 봅니다. 휴대폰은 화면이 보이지 않게 뒤집어 두고, 두 손을 포갠 채 아직 아무것도 해내지 않은 빈손 그대로 &quot;하나님 아버지&quot; 하고 부릅니다. 이어서 가족들의 이름을 한 사람씩 천천히 부르며 기도하고, 오늘 마주할 곁의 한 사람 이름도 역할이나 겉모습 너머의 귀한 한 삶으로 마음에 올려놓습니다.</p>
+  </div>
+  <section class="address">
+    <p class="essay-p">그렇게 아침 식탁에서 일어나 낮의 일상으로 걸어 들어가면, 머지않아 다시 병원 대기실 화면의 낯선 이름들을 마주하는 날이 올 것입니다. 화면도, 짧은 호출음도 전과 똑같겠지만 그 앞에 앉은 내 마음은 조금 달라져 있습니다. 이 아들을 믿어 하나님을 아버지라 부르게 되니, 우리와 같은 사람의 줄에 내려와 서 주신 그분의 온기가 내 시선에도 조금씩 스며듭니다. 전광판을 스쳐 가는 이름 석 자 뒤의 한 삶이 문득 또렷하게 눈에 들어옵니다. <mark class="hl"><strong>평범한 오늘의 내 자리 곁에도 이미 그 아들이 함께 서 계심을 기억하며, 조용히 다음 걸음을 옮깁니다.</strong></mark></p>
+  </section>
+
+  <footer class="foot"><span>003</span><span>1단 / 18px · 1.8</span></footer>
+</article>
+</main>
+
+<div class="zoom" role="group" aria-label="지면 확대·축소">
+  <button type="button" id="zout" aria-label="축소">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M8 11h6M20 20l-4-4"/></svg>
+  </button>
+  <output id="zval">100%</output>
+  <button type="button" id="zin" aria-label="확대">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M8 11h6M11 8v6M20 20l-4-4"/></svg>
+  </button>
+</div>
+
+<div id="toast"></div>
+
+<script>
+  const fontSizes = [14, 16, 18, 20, 22, 24.3, 26];
+  const defaultFontSize = 18;
+  let currentFontSize = 18;
+
+  function showToast(msg) {
+    const t = document.getElementById('toast');
+    t.textContent = msg;
+    t.classList.add('show');
+    clearTimeout(window.__toastTimer);
+    window.__toastTimer = setTimeout(() => t.classList.remove('show'), 2200);
+  }
+
+  function applyFontSize(size) {
+    currentFontSize = size;
+    document.documentElement.style.setProperty('--body-size', size + 'px');
+    document.documentElement.style.setProperty('--pull-size', size + 'px');
+    document.documentElement.style.setProperty('--addr-size', size + 'px');
+    const percent = Math.round((size / defaultFontSize) * 100) + '%';
+    document.getElementById('fontScaleDisplay').textContent = percent;
+    try {
+      localStorage.setItem('ait_html_font_size', size);
+    } catch(e) {}
+  }
+
+  function changeFontSize(delta) {
+    let idx = fontSizes.indexOf(currentFontSize);
+    if (idx === -1) idx = fontSizes.indexOf(defaultFontSize);
+    let nextIdx = idx + delta;
+    if (nextIdx >= 0 && nextIdx < fontSizes.length) {
+      applyFontSize(fontSizes[nextIdx]);
+      showToast(`글자 크기 ${fontSizes[nextIdx]}px (${Math.round((fontSizes[nextIdx]/defaultFontSize)*100)}%)`);
+    }
+  }
+
+  function toggleTheme() {
+    const current = document.documentElement.getAttribute('data-theme');
+    const next = current === 'dark' ? 'light' : 'dark';
+    document.documentElement.setAttribute('data-theme', next);
+    try {
+      localStorage.setItem('ait_html_theme', next);
+    } catch(e) {}
+    showToast(next === 'dark' ? '다크 모드가 적용되었습니다.' : '라이트 모드가 적용되었습니다.');
+  }
+
+  function updateViewModeButton(mode) {
+    const btn = document.getElementById('viewModeBtn');
+    if (!btn) return;
+    if (mode === 'mobile') {
+      btn.textContent = '📄 A4뷰';
+      btn.title = 'A4 1단 지면 양식으로 보기';
+    } else {
+      btn.textContent = '📱 모바일뷰';
+      btn.title = '모바일 반응형 양식으로 보기';
+    }
+  }
+
+  function applyViewMode(mode, notify) {
+    document.body.setAttribute('data-view', mode);
+    updateViewModeButton(mode);
+    try {
+      localStorage.setItem('ait_html_view_mode', mode);
+    } catch(e) {}
+    if (notify) {
+      showToast(mode === 'mobile' ? '모바일 반응형 뷰가 적용되었습니다.' : 'A4 1단 지면 뷰가 적용되었습니다.');
+    }
+  }
+
+  function toggleViewMode() {
+    const current = document.body.getAttribute('data-view') || (window.innerWidth <= 840 ? 'mobile' : 'a4');
+    const next = current === 'mobile' ? 'a4' : 'mobile';
+    applyViewMode(next, true);
+  }
+
+  function sermonText() {
+    const title = document.getElementById('doc-title').innerText.trim();
+    const paragraphs = Array.from(document.querySelectorAll('.essay-p'))
+      .map(p => p.innerText.trim());
+    return `[${title}]\n\n${paragraphs.join('\n\n')}`;
+  }
+
+  async function copySermon() {
+    try {
+      await navigator.clipboard.writeText(sermonText());
+      showToast('본문 텍스트가 클립보드에 복사되었습니다.');
+    } catch (err) {
+      showToast('복사 기능을 지원하지 않습니다.');
+    }
+  }
+
+  async function shareSermon() {
+    if (navigator.share) {
+      try {
+        await navigator.share({
+          title: document.title,
+          url: window.location.href
+        });
+        return;
+      } catch (error) {
+        if (error.name === 'AbortError') return;
+      }
+    }
+    try {
+      await navigator.clipboard.writeText(window.location.href);
+      showToast('페이지 링크가 복사되었습니다.');
+    } catch (e) {
+      showToast('공유 기능을 지원하지 않는 환경입니다.');
+    }
+  }
+
+  (function(){
+    var book = document.getElementById('book');
+    var out = document.getElementById('zval');
+    var steps = [0.36, 0.5, 0.67, 0.8, 0.9, 1, 1.1, 1.25, 1.5];
+    var i = 5;
+    function apply(){
+      book.style.zoom = steps[i];
+      out.textContent = Math.round(steps[i]*100) + '%';
+    }
+    document.getElementById('zout').addEventListener('click', function(){
+      if(i>0){ i--; apply(); }
+    });
+    document.getElementById('zin').addEventListener('click', function(){
+      if(i<steps.length-1){ i++; apply(); }
+    });
+  })();
+
+  window.addEventListener('DOMContentLoaded', function() {
+    try {
+      const savedTheme = localStorage.getItem('ait_html_theme');
+      if (savedTheme) {
+        document.documentElement.setAttribute('data-theme', savedTheme);
+      }
+      const savedSize = localStorage.getItem('ait_html_font_size');
+      if (savedSize && fontSizes.includes(Number(savedSize))) {
+        applyFontSize(Number(savedSize));
+      }
+    } catch(e) {}
+    updateViewModeButton(window.innerWidth <= 840 ? 'mobile' : 'a4');
+  });
+
+  window.addEventListener('resize', function() {
+    if (!document.body.getAttribute('data-view')) {
+      updateViewModeButton(window.innerWidth <= 840 ? 'mobile' : 'a4');
+    }
+  });
+</script>
+</body>
+</html>

@@ -1,0 +1,713 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0b1329">
+<title>안식일의 주인 앞에서 꽉 쥔 손을 펴다 (누가복음 6:1-11) — 1단 지면</title>
+<link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" />
+<style>
+  @import url('https://cdn.jsdelivr.net/font-kopub/1.0/KoPubBatang.css');
+
+  :root{
+    --ink:#24302c;
+    --ink-2:#24302c;
+    --mute:#64748b;
+    --rule:#d8d0c6;
+    --rust:#9a4a2e;
+    --accent:#2563eb;
+    --paper:#fffdf8;
+    --desk:#e8e4de;
+    --toolbar-bg:rgba(255, 253, 248, 0.95);
+    --btn-bg:#f8fafc;
+    --body-size:18px;
+    --pull-size:18px;
+    --addr-size:18px;
+  }
+
+  [data-theme="dark"]{
+    --ink:#f1f5f9;
+    --ink-2:#f1f5f9;
+    --mute:#94a3b8;
+    --rule:#233554;
+    --rust:#60a5fa;
+    --accent:#3b82f6;
+    --paper:#152238;
+    --desk:#0b1329;
+    --toolbar-bg:rgba(21, 34, 56, 0.95);
+    --btn-bg:#0b1329;
+  }
+
+  *{box-sizing:border-box; -webkit-tap-highlight-color:transparent}
+  html,body{margin:0; padding:0}
+  body{
+    background-color:var(--desk);
+    color:var(--ink);
+    font-family:'KoPub Batang', 'KoPubWorldBatang', serif;
+    line-height:1.8;
+    word-break:keep-all;
+    padding:0 0 110px;
+    transition:background-color .2s, color .2s;
+  }
+
+  /* ---------- 상단 고정 툴바 (우측 상단 글자크기 · 음영변화 · 복사 · 공유) ---------- */
+  #top-toolbar{
+    position:sticky;
+    top:0;
+    height:60px;
+    background:var(--toolbar-bg);
+    border-bottom:1px solid var(--rule);
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    padding:0 28px;
+    z-index:50;
+    backdrop-filter:blur(8px);
+    -webkit-backdrop-filter:blur(8px);
+    margin-bottom:32px;
+    transition:background-color .2s, border-color .2s;
+  }
+  .toolbar-left{
+    display:flex;
+    align-items:center;
+    gap:16px;
+    overflow:hidden;
+  }
+  .current-section-title{
+    font-family:'Pretendard', sans-serif;
+    font-size:0.95rem;
+    font-weight:600;
+    color:var(--ink);
+    white-space:nowrap;
+    overflow:hidden;
+    text-overflow:ellipsis;
+  }
+  .toolbar-right{
+    display:flex;
+    align-items:center;
+    gap:8px;
+    flex-shrink:0;
+  }
+  .tool-btn{
+    background:var(--btn-bg);
+    border:1px solid var(--rule);
+    color:var(--ink);
+    padding:6px 12px;
+    border-radius:6px;
+    font-size:0.85rem;
+    font-family:'Pretendard', sans-serif;
+    font-weight:500;
+    cursor:pointer;
+    display:flex;
+    align-items:center;
+    gap:4px;
+    transition:all .2s;
+  }
+  .tool-btn:hover{
+    border-color:var(--accent);
+    color:var(--accent);
+  }
+  .tool-btn:active{
+    transform:scale(.96);
+  }
+  #fontScaleDisplay{
+    font-size:0.85rem;
+    font-family:'Pretendard', sans-serif;
+    font-weight:600;
+    min-width:44px;
+    text-align:center;
+    color:var(--ink);
+  }
+
+  /* ---------- page (A4, 794×1123) ---------- */
+  .page{
+    width:794px; min-height:1123px;
+    margin:0 auto 40px;
+    background:var(--paper);
+    box-shadow:0 1px 2px rgba(0,0,0,.06), 0 12px 32px rgba(0,0,0,.14);
+    padding:44px 60px 28px;
+    display:flex; flex-direction:column;
+    transition:background-color .2s, color .2s, box-shadow .2s;
+  }
+  .runhead{
+    display:flex; justify-content:space-between; align-items:baseline; gap:20px;
+    padding-bottom:10px; border-bottom:1px solid var(--ink);
+    font-size:12px; letter-spacing:.08em;
+  }
+  .runhead b{font-weight:700}
+  .runhead span{color:var(--mute); white-space:nowrap}
+
+  .kicker{
+    margin:32px 0 0;
+    font-size:13px; font-weight:500;
+    letter-spacing:1px; color:var(--rust);
+  }
+  h1{
+    margin:12px 0 16px;
+    font-size:26px; line-height:1.4; font-weight:700; letter-spacing:-0.5px;
+    color:var(--ink);
+    word-break:keep-all;
+  }
+
+  /* ---------- 중간제목 (3개 내외 · 좌측 포인트 보더) ---------- */
+  h2.subhead{
+    margin:6px 0 14px;
+    padding:3px 0 3px 11px;
+    border-left:3.5px solid var(--rust);
+    font-family:'Pretendard', 'KoPub Batang', sans-serif;
+    font-size:17px;
+    line-height:1.45;
+    font-weight:700;
+    letter-spacing:-0.3px;
+    color:var(--rust);
+    word-break:keep-all;
+  }
+  h2.subhead .subhead-num{
+    font-family:'KoPub Batang', serif;
+    font-weight:700;
+    margin-right:5px;
+    opacity:0.92;
+  }
+
+  /* ---------- figure (페이지 상단 전폭 컷 일러스트) ---------- */
+  figure{
+    margin:18px 0 26px;
+    width:100%;
+  }
+  .photo{
+    position:relative;
+    height:160px;
+    overflow:hidden;
+    background:#1a222d;
+    border-radius:2px;
+  }
+  .photo svg{display:block; width:100%; height:100%}
+  .photo img{display:block; width:100%; height:100%; object-fit:cover; object-position:center;}
+  .cut-caption{
+    margin-top:6px;
+    font-family:'Pretendard', sans-serif;
+    font-size:11.5px;
+    color:var(--mute);
+    letter-spacing:.02em;
+    display:flex;
+    justify-content:space-between;
+    align-items:baseline;
+  }
+  .cut-caption span:first-child{
+    font-weight:600;
+    color:var(--ink);
+  }
+  .cut-caption span:last-child{
+    font-style:italic;
+    opacity:0.88;
+    white-space:nowrap;
+  }
+
+  .night{
+    background:
+      radial-gradient(1.4px 1.4px at 12% 22%, #fff 60%, transparent),
+      radial-gradient(1px 1px at 22% 58%, #f6e7b8 60%, transparent),
+      radial-gradient(1.6px 1.6px at 31% 14%, #fff 60%, transparent),
+      radial-gradient(1px 1px at 41% 70%, #fff 60%, transparent),
+      radial-gradient(1.2px 1.2px at 48% 35%, #f6e7b8 60%, transparent),
+      radial-gradient(1px 1px at 57% 12%, #fff 60%, transparent),
+      radial-gradient(1.4px 1.4px at 82% 62%, #fff 60%, transparent),
+      radial-gradient(1px 1px at 90% 20%, #f6e7b8 60%, transparent),
+      radial-gradient(1.2px 1.2px at 94% 78%, #fff 60%, transparent),
+      radial-gradient(1px 1px at 6% 80%, #fff 60%, transparent),
+      radial-gradient(1px 1px at 66% 84%, #f6e7b8 60%, transparent),
+      radial-gradient(120% 90% at 70% 10%, #2c3a63 0%, #141b30 70%);
+  }
+  .night::before,.night::after{content:""; position:absolute; background:rgba(255,255,255,.10)}
+  .night::before{left:50%; top:0; bottom:0; width:6px; transform:translateX(-50%)}
+  .night::after{left:0; right:0; top:50%; height:6px}
+  .moon{
+    position:absolute; left:68%; top:18%;
+    width:48px; height:48px; border-radius:50%;
+    background:linear-gradient(90deg, transparent 50%, #f3d27c 50%);
+    filter:drop-shadow(0 0 12px rgba(243,210,124,.45));
+  }
+
+  /* ---------- body (AI-HTML 서체·굵기·크기·행간 + 핵심 구절 형광·볼드 강조) ---------- */
+  .body{
+    display:block;
+    font-size:var(--body-size);
+    transition:font-size .2s ease;
+  }
+  .body::after{
+    content:"";
+    display:table;
+    clear:both;
+  }
+  .body p{
+    margin:0 0 24px 0;
+  }
+  .body p.dc::first-letter{
+    float:left; margin:4px 12px 0 0;
+    font-size:52px; line-height:.9; font-weight:700; color:var(--rust);
+  }
+  .body p.pull{
+    margin:20px 0 24px; padding:4px 0 4px 20px;
+    border-left:3px solid var(--rust);
+    font-size:var(--pull-size); line-height:1.8; font-weight:400; color:var(--ink);
+  }
+  .break{display:block; width:36px; height:1px; margin:20px auto 26px; background:var(--rust)}
+
+  /* 핵심 구절 형광펜 + 볼드체 강조 (은은한 웜 골드 톤) */
+  mark.hl, .hl{
+    background:linear-gradient(to top, rgba(250, 204, 21, 0.24) 46%, transparent 46%);
+    color:var(--ink);
+    font-weight:700;
+    padding:0 2px;
+    border-radius:2px;
+    box-decoration-break:clone;
+    -webkit-box-decoration-break:clone;
+  }
+  strong.kw, .kw, .body strong, .address strong{
+    font-weight:700;
+    color:var(--ink);
+  }
+  [data-theme="dark"] mark.hl, [data-theme="dark"] .hl{
+    background:linear-gradient(to top, rgba(234, 179, 8, 0.22) 46%, transparent 46%);
+    color:#fef3c7;
+    font-weight:700;
+  }
+
+  /* 결미 단락 */
+  .address{
+    margin:12px 0 6px; padding:22px 0 2px;
+    border-top:1px solid var(--ink);
+    font-size:var(--addr-size);
+    transition:font-size .2s ease;
+  }
+  .address p{
+    margin:0 0 24px 0;
+    font-weight:400;
+  }
+
+  .foot{
+    margin-top:auto; padding-top:12px;
+    border-top:1px solid var(--rule);
+    display:flex; justify-content:space-between;
+    font-size:12px; color:var(--mute); letter-spacing:.04em;
+  }
+
+  /* ---------- zoom control ---------- */
+  .zoom{
+    position:fixed; left:50%; bottom:20px; transform:translateX(-50%);
+    display:flex; align-items:center; gap:4px;
+    padding:6px 10px; border-radius:999px;
+    background:var(--paper); border:1px solid var(--rule);
+    box-shadow:0 4px 18px rgba(0,0,0,.18);
+    font-family:'Pretendard', sans-serif;
+    z-index:10;
+  }
+  .zoom button{
+    width:40px; height:40px; border:0; border-radius:50%; background:transparent;
+    color:var(--mute); cursor:pointer; display:grid; place-items:center;
+  }
+  .zoom button:hover{background:var(--btn-bg); color:var(--ink)}
+  .zoom output{min-width:56px; text-align:center; font-size:13.5px; font-weight:600; color:var(--ink)}
+
+  /* ---------- 토스트 알림 ---------- */
+  #toast{
+    position:fixed; bottom:84px; left:50%;
+    transform:translateX(-50%) translateY(100px);
+    background:rgba(15, 23, 42, 0.92); color:#fff;
+    padding:12px 24px; border-radius:30px;
+    font-family:'Pretendard', sans-serif;
+    font-size:0.9rem; opacity:0; transition:all .3s cubic-bezier(.4, 0, .2, 1);
+    pointer-events:none; z-index:1000; white-space:nowrap;
+    box-shadow:0 4px 15px rgba(0,0,0,.2);
+  }
+  #toast.show{
+    transform:translateX(-50%) translateY(0); opacity:1;
+  }
+
+  /* ---------- A4 양식 & 모바일 반응형 자동 전환 + 수동 뷰 전환 지원 ---------- */
+  body[data-view="mobile"] #book{
+    zoom:1 !important;
+  }
+  body[data-view="mobile"] .page{
+    width:min(100% - 24px, 680px);
+    min-height:auto;
+    margin:0 auto 20px;
+    padding:28px 22px 22px;
+    border-radius:10px;
+  }
+  body[data-view="mobile"] .runhead{
+    flex-wrap:wrap;
+    gap:4px 10px;
+    font-size:11.5px;
+  }
+  body[data-view="mobile"] .kicker{margin-top:20px; font-size:12px}
+  body[data-view="mobile"] h1{font-size:22px; line-height:1.38; margin:8px 0 12px}
+  body[data-view="mobile"] h2.subhead{font-size:15.5px; margin:4px 0 12px}
+  body[data-view="mobile"] figure{
+    margin:14px 0 18px;
+    width:100%;
+    float:none;
+    max-width:none;
+    padding:0;
+    border:none;
+    box-shadow:none;
+    background:transparent;
+  }
+  body[data-view="mobile"] .photo{height:clamp(120px, 34vw, 160px); border-radius:3px}
+  body[data-view="mobile"] .cut-caption{
+    flex-direction:row;
+    justify-content:space-between;
+    align-items:baseline;
+    font-size:11px;
+  }
+  body[data-view="mobile"] .cut-caption span:last-child{
+    white-space:nowrap;
+  }
+  body[data-view="mobile"] .body p{margin:0 0 18px 0}
+  body[data-view="mobile"] .body p.dc::first-letter{font-size:42px; margin:2px 8px 0 0}
+  body[data-view="mobile"] .body p.pull{padding-left:14px; margin:16px 0 18px}
+  body[data-view="mobile"] .zoom{
+    display:none;
+  }
+
+  @media (max-width: 840px){
+    body{padding:0 0 48px}
+    #top-toolbar{
+      height:auto;
+      min-height:54px;
+      padding:8px 12px;
+      margin-bottom:16px;
+      flex-direction:column;
+      align-items:stretch;
+      gap:6px;
+    }
+    .toolbar-left{
+      display:flex;
+      justify-content:center;
+    }
+    .current-section-title{
+      font-size:0.84rem;
+      text-align:center;
+    }
+    .toolbar-right{
+      width:100%;
+      justify-content:center;
+      flex-wrap:wrap;
+      gap:6px;
+    }
+    .tool-btn{
+      padding:5px 9px;
+      font-size:0.8rem;
+    }
+    body:not([data-view="a4"]) #book{zoom:1 !important}
+    body:not([data-view="a4"]) .page{
+      width:calc(100% - 20px);
+      min-height:auto;
+      margin:0 auto 18px;
+      padding:26px 20px 20px;
+      border-radius:8px;
+    }
+    body:not([data-view="a4"]) .runhead{
+      flex-wrap:wrap;
+      gap:4px 10px;
+      font-size:11px;
+    }
+    body:not([data-view="a4"]) .kicker{margin-top:20px; font-size:12px}
+    body:not([data-view="a4"]) h1{font-size:22px; line-height:1.38; margin:8px 0 12px}
+    body:not([data-view="a4"]) h2.subhead{font-size:15.5px; margin:4px 0 12px}
+    body:not([data-view="a4"]) figure{
+      margin:14px 0 18px;
+      width:100%;
+      float:none;
+      max-width:none;
+      padding:0;
+      border:none;
+      box-shadow:none;
+      background:transparent;
+    }
+    body:not([data-view="a4"]) .photo{height:clamp(120px, 34vw, 160px); border-radius:3px}
+    body:not([data-view="a4"]) .cut-caption{
+      flex-direction:row;
+      justify-content:space-between;
+      align-items:baseline;
+      font-size:11px;
+    }
+    body:not([data-view="a4"]) .cut-caption span:last-child{
+      white-space:nowrap;
+    }
+    body:not([data-view="a4"]) .body p{margin:0 0 18px 0}
+    body:not([data-view="a4"]) .body p.dc::first-letter{font-size:42px; margin:2px 8px 0 0}
+    body:not([data-view="a4"]) .body p.pull{padding-left:14px; margin:16px 0 18px}
+    body:not([data-view="a4"]) .zoom{display:none}
+  }
+
+  @media (max-width: 480px){
+    body:not([data-view="a4"]) .page{
+      width:calc(100% - 12px);
+      padding:22px 16px 18px;
+    }
+    body:not([data-view="a4"]) h1{font-size:20px}
+    body:not([data-view="a4"]) h2.subhead{font-size:14.5px}
+    body:not([data-view="a4"]) figure{margin:12px 0 16px; width:100%; float:none}
+    .tool-btn{padding:5px 8px; font-size:0.76rem}
+    #fontScaleDisplay{min-width:38px; font-size:0.78rem}
+  }
+
+  @media print{
+    @page{size:A4; margin:0}
+    body{background:#fff !important; color:#000 !important; padding:0}
+    #book{zoom:1 !important}
+    #top-toolbar,.zoom,#toast{display:none !important}
+    .page{width:794px !important; min-height:1123px !important; margin:0 !important; padding:44px 60px 28px !important; background:#fff !important; color:#000 !important; box-shadow:none !important; break-after:page}
+  }
+</style>
+</head>
+<body>
+
+<!-- 상단 고정 툴바 (우측 상단 글자크기 가-/100%/가+, 반응형 뷰 전환, 음영변화 🌓, 복사, 공유) -->
+<header id="top-toolbar">
+  <div class="toolbar-left">
+    <span class="current-section-title" id="currentSectionTitle">안식일의 주인 앞에서 꽉 쥔 손을 펴다 (누가복음 6:1-11)</span>
+  </div>
+  <div class="toolbar-right">
+    <button type="button" class="tool-btn" onclick="changeFontSize(-1)" title="글자 작게">가-</button>
+    <span id="fontScaleDisplay">100%</span>
+    <button type="button" class="tool-btn" onclick="changeFontSize(1)" title="글자 크게">가+</button>
+    <button type="button" class="tool-btn" id="viewModeBtn" onclick="toggleViewMode()" title="A4 지면 / 모바일 반응형 뷰 전환">📱 모바일뷰</button>
+    <button type="button" class="tool-btn" onclick="toggleTheme()" title="다크/라이트 음영 전환">🌓</button>
+    <button type="button" class="tool-btn" onclick="copySermon()" title="본문 복사">📋 복사</button>
+    <button type="button" class="tool-btn" onclick="shareSermon()" title="공유하기">🔗 공유</button>
+  </div>
+</header>
+
+<main id="book">
+<article class="page">
+  <header class="runhead"><b>안식일의 주인 앞에서 꽉 쥔 손을 펴다 (누가복음 6:1-11)</b><span>01 · 2027년 01월 20일</span></header>
+  <p class="kicker">말씀과 묵상 · 에세이</p>
+  <h1 id="doc-title">안식일의 주인 앞에서 꽉 쥔 손을 펴다 (누가복음 6:1-11)</h1>
+  <h2 class="subhead"><span class="subhead-num">1.</span>잘 쉬려고 세운 규칙이 식탁을 얼릴 때</h2>
+
+  <figure>
+    <div class="photo">
+      <svg viewBox="0 0 674 160" preserveAspectRatio="xMidYMid slice" role="img" aria-label="좌측 토요일 오전 아홉 시 반 부엌 식탁의 스마트폰 체크리스트와 반쯤 남긴 식어 버린 아침 커피잔, 중앙 안식일의 주인으로 뒤집히는 질문의 전환축, 우측 햇살 가득한 갈릴리 밀밭 길과 황금빛 밀 이삭의 3단 에디토리얼 세밀화"><defs><linearGradient id="gC1CoolRoom" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1a2430"/><stop offset="0.55" stop-color="#2c3b4a"/><stop offset="1" stop-color="#3e4c59"/></linearGradient><linearGradient id="gC1WheatSky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f3e46"/><stop offset="0.42" stop-color="#8b6d47"/><stop offset="0.78" stop-color="#d4a359"/><stop offset="1" stop-color="#f2d08a"/></linearGradient><linearGradient id="gC1Wood" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#3b2a1f"/><stop offset="0.5" stop-color="#573e2e"/><stop offset="1" stop-color="#422f22"/></linearGradient><linearGradient id="gC1SunBeam" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fef3c7" stop-opacity="0.34"/><stop offset="1" stop-color="#fef3c7" stop-opacity="0"/></linearGradient><radialGradient id="gC1CenterGlow" cx="0.5" cy="0.48" r="0.42"><stop offset="0" stop-color="#fde68a" stop-opacity="0.45"/><stop offset="0.6" stop-color="#d97706" stop-opacity="0.14"/><stop offset="1" stop-color="#1a2430" stop-opacity="0"/></radialGradient></defs><rect x="0" y="0" width="340" height="160" fill="url(#gC1CoolRoom)"/><rect x="334" y="0" width="340" height="160" fill="url(#gC1WheatSky)"/><rect x="210" y="0" width="254" height="160" fill="url(#gC1CenterGlow)"/><g id="c1-left-kitchen"><rect x="14" y="12" width="72" height="76" rx="2" fill="#8fa5b8" opacity="0.28" stroke="#94a3b8" stroke-width="1.2"/><line x1="50" y1="12" x2="50" y2="88" stroke="#cbd5e1" stroke-width="1.2" opacity="0.5"/><line x1="14" y1="50" x2="86" y2="50" stroke="#cbd5e1" stroke-width="1.2" opacity="0.5"/><polygon points="14,12 86,12 195,126 65,126" fill="url(#gC1SunBeam)"/><circle cx="178" cy="36" r="18" fill="#e2e8f0" stroke="#64748b" stroke-width="1.6" opacity="0.88"/><circle cx="178" cy="36" r="1.8" fill="#1e293b"/><line x1="178" y1="36" x2="167" y2="34" stroke="#1e293b" stroke-width="1.8" stroke-linecap="round"/><line x1="178" y1="36" x2="178" y2="48" stroke="#475569" stroke-width="1.3" stroke-linecap="round"/><line x1="178" y1="21" x2="178" y2="24" stroke="#475569" stroke-width="1"/><line x1="193" y1="36" x2="190" y2="36" stroke="#475569" stroke-width="1"/><line x1="163" y1="36" x2="166" y2="36" stroke="#475569" stroke-width="1"/><polygon points="0,104 238,104 252,160 0,160" fill="url(#gC1Wood)"/><line x1="0" y1="104" x2="238" y2="104" stroke="#7c5c43" stroke-width="1.4"/><line x1="10" y1="122" x2="230" y2="122" stroke="#2b1e16" stroke-width="0.9" opacity="0.55"/><line x1="0" y1="140" x2="242" y2="140" stroke="#2b1e16" stroke-width="0.9" opacity="0.55"/><g transform="translate(26, 94) rotate(-8)"><rect x="0" y="0" width="54" height="42" rx="5" fill="#0f172a" stroke="#64748b" stroke-width="1.2"/><rect x="4" y="4" width="46" height="34" rx="2.5" fill="#1e293b"/><rect x="9" y="9" width="6" height="6" rx="1" fill="none" stroke="#94a3b8" stroke-width="1"/><line x1="19" y1="12" x2="44" y2="12" stroke="#cbd5e1" stroke-width="1.3"/><rect x="9" y="19" width="6" height="6" rx="1" fill="none" stroke="#94a3b8" stroke-width="1"/><line x1="19" y1="22" x2="40" y2="22" stroke="#94a3b8" stroke-width="1.3"/><rect x="9" y="29" width="6" height="6" rx="1" fill="none" stroke="#f87171" stroke-width="1"/><line x1="19" y1="32" x2="42" y2="32" stroke="#cbd5e1" stroke-width="1.3"/></g><g transform="translate(132, 86)"><ellipse cx="24" cy="42" rx="26" ry="6.5" fill="#1e140e" opacity="0.42"/><ellipse cx="22" cy="39" rx="22" ry="5.5" fill="#cbd5e1" stroke="#94a3b8" stroke-width="1"/><path d="M6,14 L38,14 L35,36 Q22,41 9,36 Z" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.2"/><path d="M38,18 C47,18 47,30 36,31" fill="none" stroke="#e2e8f0" stroke-width="2.6" stroke-linecap="round"/><ellipse cx="22" cy="14" rx="16" ry="4.2" fill="#e2e8f0" stroke="#94a3b8" stroke-width="1"/><ellipse cx="22" cy="17.5" rx="13.5" ry="3.2" fill="#3f2617" opacity="0.92"/><path d="M11,16.5 Q22,19.5 33,16.5" fill="none" stroke="#785238" stroke-width="0.9" opacity="0.7"/></g><rect x="14" y="138" width="118" height="16" rx="3" fill="#0f172a" opacity="0.72"/><text x="73" y="149" font-family="serif" font-size="8.8" fill="#cbd5e1" text-anchor="middle">토요일 9:30 · 식어 버린 식탁</text></g><g id="c1-center-bridge" transform="translate(242, 16)"><rect x="0" y="0" width="190" height="128" rx="8" fill="#1c242b" fill-opacity="0.86" stroke="#d9a05b" stroke-width="1.3"/><line x1="18" y1="46" x2="172" y2="46" stroke="#475569" stroke-width="0.9" stroke-dasharray="3 3"/><text x="95" y="22" font-family="serif" font-size="9.2" fill="#94a3b8" text-anchor="middle">“어찌하여 하지 못할 일을 하느냐”</text><text x="95" y="36" font-family="serif" font-size="8.5" fill="#f87171" text-anchor="middle">손(행위)을 겨누는 잣대 · 눅 6:2</text><line x1="46" y1="20" x2="144" y2="20" stroke="#ef4444" stroke-width="1" opacity="0.55"/><polygon points="95,62 89,52 101,52" fill="#fbbf24"/><circle cx="95" cy="88" r="20" fill="#3b2a14" stroke="#fbbf24" stroke-width="1.4" opacity="0.9"/><text x="95" y="85" font-family="serif" font-size="10.5" fill="#fef3c7" text-anchor="middle" font-weight="bold">주인</text><text x="95" y="98" font-family="serif" font-size="7.8" fill="#fcd34d" text-anchor="middle">눅 6:5</text><text x="95" y="120" font-family="serif" font-size="9.8" fill="#fde68a" text-anchor="middle" font-weight="bold">“인자는 안식일의 주인이니라”</text></g><g id="c1-right-wheat"><path d="M440,108 Q505,82 575,98 T674,88 L674,160 L440,160 Z" fill="#785327" opacity="0.78"/><path d="M440,124 Q520,108 595,120 T674,110 L674,160 L440,160 Z" fill="#9c6b30"/><path d="M525,160 Q552,130 572,110 L592,110 Q580,132 574,160 Z" fill="#c8a26b" opacity="0.72"/><circle cx="624" cy="32" r="24" fill="#fef08a" opacity="0.28"/><circle cx="624" cy="32" r="11" fill="#fffbeb" opacity="0.75"/><g stroke="#f5c869" stroke-linecap="round" fill="none"><path d="M462,158 Q468,118 482,78" stroke-width="1.8"/><path d="M484,158 Q490,112 508,68" stroke-width="2.1"/><path d="M506,158 Q516,120 532,84" stroke-width="1.7"/><path d="M602,158 Q594,116 576,72" stroke-width="2"/><path d="M624,158 Q618,110 600,64" stroke-width="2.2"/><path d="M648,158 Q642,118 628,78" stroke-width="1.8"/></g><g fill="#fde08d" stroke="#b47824" stroke-width="0.6"><ellipse cx="482" cy="74" rx="3.5" ry="7" transform="rotate(18 482 74)"/><ellipse cx="476" cy="84" rx="3.2" ry="6.5" transform="rotate(22 476 84)"/><ellipse cx="487" cy="86" rx="3.2" ry="6.5" transform="rotate(12 487 86)"/><ellipse cx="509" cy="64" rx="3.8" ry="7.5" transform="rotate(22 509 64)"/><ellipse cx="502" cy="75" rx="3.4" ry="7" transform="rotate(26 502 75)"/><ellipse cx="514" cy="77" rx="3.4" ry="7" transform="rotate(15 514 77)"/><ellipse cx="533" cy="80" rx="3.2" ry="6.5" transform="rotate(20 533 80)"/><ellipse cx="575" cy="68" rx="3.6" ry="7.2" transform="rotate(-22 575 68)"/><ellipse cx="582" cy="79" rx="3.3" ry="6.5" transform="rotate(-15 582 79)"/><ellipse cx="599" cy="60" rx="3.8" ry="7.6" transform="rotate(-20 599 60)"/><ellipse cx="607" cy="71" rx="3.4" ry="6.8" transform="rotate(-14 607 71)"/><ellipse cx="594" cy="73" rx="3.3" ry="6.8" transform="rotate(-26 594 73)"/><ellipse cx="628" cy="74" rx="3.4" ry="6.8" transform="rotate(-16 628 74)"/></g><rect x="528" y="138" width="132" height="16" rx="3" fill="#2b1d0e" opacity="0.78"/><text x="594" y="149" font-family="serif" font-size="8.8" fill="#fde68a" text-anchor="middle">안식일 밀밭 · 생명을 살리는 법</text></g></svg>
+    </div>
+    <figcaption class="cut-caption"><span>▲ 토요일 아침 식어 버린 커피잔과 체크리스트 곁으로 겹쳐지는 햇빛 찬 안식일의 밀밭 길</span><span>누가복음 6:1-5 · “해도 되느냐를 따지기 전에, 이 날이 누구의 것인지 먼저 물어야 한다”</span></figcaption>
+  </figure>
+
+  <div class="body">
+    <p class="dc essay-p">토요일 오전 아홉 시 반, 부엌 창으로 햇살이 기울고 세탁기가 낮게 돌아가고 있었다. 가족과 오후를 편히 보내려고 스마트폰 체크리스트를 엄지로 꽉 누르며 벽시계부터 올려다보았다. &quot;열두 시 전에 빨래 개고 청소기 돌려야 쉬지.&quot; 말끝에 힘이 들어가고 어깨가 솟아 숨이 얕아졌다. 그때 식탁 맞은편에 턱을 괴고 앉은 배우자와 눈이 마주쳤다. <mark class="hl"><strong>고단한 눈빛과 반쯤 남긴 채 식어 버린 아침 커피잔 앞에서, 화면을 누르던 엄지가 멎고 가슴 한쪽에 묵직한 부끄러움이 밀려왔다.</strong></mark></p>
+    <p class="essay-p">잘 쉬려고 세운 규칙이 어쩌다 식탁 공기까지 얼려 놓았을까. 그 정적 위로 이천 년 전 안식일의 밀밭 길이 겹쳐졌다. 배가 고파 밀 이삭 몇 줄기를 잘라 손으로 비벼 먹던 제자들, 그 손끝을 매섭게 노려보던 바리새인들의 시선이었다. <mark class="hl"><strong>&quot;어찌하여 안식일에 하지 못할 일을 하느냐.&quot; 날 선 물음이 떨어지자 이삭을 쥔 제자의 손은 멎고 가슴은 철렁 내려앉았을 것이다.</strong></mark></p>
+    <p class="essay-p">그때 예수님은 제자들 앞으로 나서며 다윗의 옛이야기를 꺼내셨다. 쫓기며 굶주렸던 다윗이 하나님 앞에 차려 두어 제사장만 먹던 떡을 일행과 나누어 먹은 일이었다. 하나님의 법은 애초에 배고픈 생명을 살리는 쪽으로 숨구멍이 열려 있었음을 짚으신 뒤, 예수님은 논쟁의 판을 단숨에 뒤집으셨다. <mark class="hl"><strong>&quot;인자는 안식일의 주인이니라.&quot;</strong></mark></p>
+    <p class="pull essay-p">따지던 물음은 제자들의 &#x27;손&#x27;을 겨누었는데, 예수님의 대답은 밀밭 길 위에 서신 &#x27;주인&#x27;을 가리킨다. <mark class="hl"><strong>해도 되느냐를 따지기 전에, 이 날이 누구의 것인지 먼저 물어야 한다.</strong></mark> 주인의 자리를 잊은 채 옳고 그름의 잣대부터 들이대면, 쉬라고 주신 날조차 숨 막히는 시험장이 되고 만다.</p>
+  </div>
+
+  <footer class="foot"><span>001</span><span>1단 / 18px · 1.8</span></footer>
+</article>
+
+<article class="page">
+  <header class="runhead"><b>안식일의 주인 앞에서 꽉 쥔 손을 펴다 (누가복음 6:1-11)</b><span>02 / 03</span></header>
+  <h2 class="subhead" style="margin-top:18px"><span class="subhead-num">2.</span>채찍이 된 규칙을 생명의 울타리로</h2>
+
+  <figure style="margin-top:26px">
+    <div class="photo">
+      <svg viewBox="0 0 674 160" preserveAspectRatio="xMidYMid slice" role="img" aria-label="좌측 회당 그늘에서 고발할 틈을 엿보는 차가운 시선, 중앙 빛이 비껴 드는 돌벽 회당 한가운데 겉옷 자락 속에 마른 오른손을 감추고 선 사람과 선과 생명의 물음, 우측 채찍이 생명을 품는 울타리로 회복되는 3단 에디토리얼 세밀화"><defs><linearGradient id="gC2StoneBg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#181c22"/><stop offset="0.48" stop-color="#2e2c2a"/><stop offset="1" stop-color="#3b3228"/></linearGradient><linearGradient id="gC2LightShaft" x1="0.2" y1="0" x2="0.6" y2="1"><stop offset="0" stop-color="#fef3c7" stop-opacity="0.46"/><stop offset="0.58" stop-color="#fde68a" stop-opacity="0.18"/><stop offset="1" stop-color="#fde68a" stop-opacity="0.02"/></linearGradient><linearGradient id="gC2Cloak" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#d6c7b2"/><stop offset="0.55" stop-color="#a89780"/><stop offset="1" stop-color="#6e5f4d"/></linearGradient><radialGradient id="gC2Sanctuary" cx="0.5" cy="0.5" r="0.52"><stop offset="0" stop-color="#fcd34d" stop-opacity="0.38"/><stop offset="1" stop-color="#181c22" stop-opacity="0"/></radialGradient></defs><rect width="674" height="160" fill="url(#gC2StoneBg)"/><g id="c2-stone-masonry" stroke="#1f1d1b" stroke-width="1" opacity="0.52"><rect x="0" y="0" width="110" height="32" fill="#2a2a2e"/><rect x="110" y="0" width="124" height="32" fill="#32302d"/><rect x="234" y="0" width="118" height="32" fill="#3c3730"/><rect x="352" y="0" width="130" height="32" fill="#35312c"/><rect x="482" y="0" width="192" height="32" fill="#2d2a26"/><rect x="0" y="32" width="72" height="34" fill="#24262b"/><rect x="72" y="32" width="128" height="34" fill="#2d2d30"/><rect x="200" y="32" width="136" height="34" fill="#3f3932"/><rect x="336" y="32" width="122" height="34" fill="#3a342c"/><rect x="458" y="32" width="216" height="34" fill="#322d27"/><rect x="0" y="66" width="104" height="34" fill="#23252a"/><rect x="104" y="66" width="120" height="34" fill="#2c2b2c"/><rect x="224" y="66" width="140" height="34" fill="#3b352d"/><rect x="364" y="66" width="128" height="34" fill="#363029"/><rect x="492" y="66" width="182" height="34" fill="#2f2a24"/></g><rect x="0" y="124" width="674" height="36" fill="#1b1815"/><line x1="0" y1="124" x2="674" y2="124" stroke="#574c40" stroke-width="1.2"/><g id="c2-left-watchers"><rect x="16" y="96" width="164" height="28" rx="2" fill="#23262d" stroke="#475569" stroke-width="1"/><circle cx="54" cy="62" r="9" fill="#12161c" stroke="#475569" stroke-width="0.9"/><path d="M36,118 L42,74 Q54,69 66,74 L72,118 Z" fill="#171c24" stroke="#334155" stroke-width="0.9"/><circle cx="104" cy="64" r="9" fill="#12161c" stroke="#475569" stroke-width="0.9"/><path d="M86,118 L92,76 Q104,71 116,76 L122,118 Z" fill="#1a2029" stroke="#334155" stroke-width="0.9"/><circle cx="150" cy="66" r="8.5" fill="#12161c" stroke="#475569" stroke-width="0.9"/><path d="M134,118 L140,78 Q150,73 160,78 L166,118 Z" fill="#151a22" stroke="#334155" stroke-width="0.9"/><line x1="116" y1="66" x2="268" y2="72" stroke="#94a3b8" stroke-width="0.8" stroke-dasharray="3 4" opacity="0.48"/><line x1="162" y1="68" x2="268" y2="76" stroke="#94a3b8" stroke-width="0.8" stroke-dasharray="3 4" opacity="0.42"/><rect x="16" y="134" width="164" height="18" rx="3" fill="#0f172a" opacity="0.82"/><text x="98" y="146" font-family="serif" font-size="8.8" fill="#94a3b8" text-anchor="middle">엿보는 차가운 시선 · 얼어붙은 침묵</text></g><g id="c2-center-synagogue-light"><path d="M232,0 L282,0 L282,22 Q257,30 232,22 Z" fill="#fef3c7" opacity="0.78"/><polygon points="232,22 282,22 418,160 226,160" fill="url(#gC2LightShaft)"/><g fill="#fef3c7" opacity="0.75"><circle cx="266" cy="42" r="1.2"/><circle cx="284" cy="58" r="1"/><circle cx="258" cy="74" r="1.4"/><circle cx="304" cy="70" r="1.1"/><circle cx="338" cy="92" r="1.3"/><circle cx="274" cy="104" r="1"/><circle cx="354" cy="112" r="1.2"/></g><g transform="translate(274, 34)"><ellipse cx="32" cy="94" rx="34" ry="6" fill="#0f0d0b" opacity="0.55"/><circle cx="32" cy="14" r="11" fill="#c9b59c" stroke="#78634d" stroke-width="1"/><path d="M12,92 L16,32 Q32,24 48,32 L54,92 Z" fill="url(#gC2Cloak)" stroke="#6e5f4d" stroke-width="1.2"/><path d="M20,36 Q32,48 44,36" fill="none" stroke="#78634d" stroke-width="1.2"/><path d="M46,42 Q34,46 28,58 Q36,64 46,60" fill="#8d7b66" stroke="#5c4d3c" stroke-width="1.3"/><path d="M18,52 L22,90 M42,64 L46,90" stroke="#6e5f4d" stroke-width="1" opacity="0.65"/></g><rect x="348" y="34" width="118" height="58" rx="5" fill="#1c1917" fill-opacity="0.78" stroke="#d9a05b" stroke-width="1.1"/><text x="407" y="52" font-family="serif" font-size="9.2" fill="#fde68a" text-anchor="middle" font-weight="bold">“선과 생명,</text><text x="407" y="67" font-family="serif" font-size="9.2" fill="#fef3c7" text-anchor="middle" font-weight="bold">어느 것이 옳으냐”</text><text x="407" y="83" font-family="serif" font-size="8" fill="#cbd5e1" text-anchor="middle">눅 6:9 · 한가운데 서라</text><rect x="232" y="134" width="186" height="18" rx="3" fill="#292017" opacity="0.86"/><text x="325" y="146" font-family="serif" font-size="8.8" fill="#fde68a" text-anchor="middle">겉옷 자락에 감춘 마른 손</text></g><g id="c2-right-fence" transform="translate(480, 14)"><rect x="0" y="0" width="178" height="134" rx="8" fill="#231f1b" fill-opacity="0.9" stroke="#b47b3a" stroke-width="1.2"/><circle cx="89" cy="68" r="56" fill="url(#gC2Sanctuary)"/><path d="M22,42 Q50,24 76,40" fill="none" stroke="#ef4444" stroke-width="1.4" stroke-dasharray="3 3" opacity="0.6"/><text x="50" y="28" font-family="serif" font-size="8.2" fill="#fca5a5" text-anchor="middle">채찍이 된 규칙</text><path d="M82,36 L98,36" stroke="#fbbf24" stroke-width="1.6"/><polygon points="102,36 95,32 95,40" fill="#fbbf24"/><text x="134" y="28" font-family="serif" font-size="8.4" fill="#fde68a" text-anchor="middle" font-weight="bold">생명의 울타리</text><path d="M34,104 L34,64 Q89,40 144,64 L144,104" fill="none" stroke="#e2b872" stroke-width="2.4" stroke-linecap="round"/><line x1="54" y1="56" x2="54" y2="104" stroke="#c89b55" stroke-width="1.8"/><line x1="76" y1="50" x2="76" y2="104" stroke="#c89b55" stroke-width="1.8"/><line x1="102" y1="50" x2="102" y2="104" stroke="#c89b55" stroke-width="1.8"/><line x1="124" y1="56" x2="124" y2="104" stroke="#c89b55" stroke-width="1.8"/><line x1="30" y1="84" x2="148" y2="84" stroke="#d9a05b" stroke-width="1.6"/><path d="M89,98 L89,68" stroke="#86efac" stroke-width="2" stroke-linecap="round"/><path d="M89,80 Q76,74 74,64 Q85,66 89,76" fill="#4ade80" opacity="0.85"/><path d="M89,75 Q102,69 104,59 Q93,61 89,71" fill="#86efac" opacity="0.9"/><text x="89" y="122" font-family="serif" font-size="9" fill="#fef3c7" text-anchor="middle" font-weight="bold">주인 앞의 규칙 · 생명을 품는 쉼</text></g></svg>
+    </div>
+    <figcaption class="cut-caption"><span>▲ 빛이 비껴 드는 돌벽 회당, 겉옷 자락에 감춘 마른 손과 생명을 품는 울타리</span><span>누가복음 6:6-9 · “주인을 잃은 규칙은 채찍이 되지만, 주인 앞의 규칙은 생명을 품는 울타리가 된다”</span></figcaption>
+  </figure>
+
+  <div class="body">
+    <p class="dc essay-p">그렇다면 안식일의 주인은 그날을 무엇으로 채우길 원하실까. 누가복음은 곧바로 또 다른 안식일의 회당으로 우리를 이끈다. 빛이 비껴 드는 돌벽 회당 한쪽에 오른손이 마른 사람이 서 있었다. 생업과 인사를 맡아 온 그 손을 그는 겉옷 자락 속에 깊숙이 감추고 있었다. 서기관과 바리새인들은 그의 불편함에 마음을 닫고 예수님을 고발할 틈만 엿보았다. <mark class="hl"><strong>예수님이 &quot;일어나 한가운데 서라&quot; 부르시자, 그는 차가운 시선 사이로 망설이면서도 떨리는 걸음을 떼어 사람들 앞으로 나섰다.</strong></mark></p>
+    <span class="break"></span>
+    <p class="essay-p">숨죽인 회당 안으로 예수님의 물음이 맑고 단단하게 울렸다. &quot;안식일에 선을 행하는 것과 악을 행하는 것, 생명을 구하는 것과 죽이는 것, 어느 것이 옳으냐.&quot; 본래 안식일은 하지 말아야 할 금지 목록이 아니라, <mark class="hl"><strong>하나님이 지으신 세상을 기뻐하며 고된 수고와 종살이에서 풀려나 숨을 고르라고 주신 선물이었다.</strong></mark> 안식일의 참모습은 늘 사람을 살리는 쪽을 향해 있었다.</p>
+    <p class="essay-p">하지만 생명을 구하는 것이 옳으냐는 물음 앞에서, 엿보던 이들은 아무 대답도 못 한 채 입을 꾹 다물었다. 그 싸늘한 시선과 얼어붙은 침묵은 먼 옛날 이야기만은 아니다. 오늘 내 안을 비추는 정직한 거울이다. 주인의 자리를 잊을수록 규칙은 자꾸 두꺼워진다. 계획과 원칙이 조금만 틀어져도 짜증이 먼저 솟고, 곁의 피곤한 얼굴보다 <mark class="hl"><strong>밀린 집안일 순서부터 눈에 밟힌다.</strong></mark></p>
+    <p class="essay-p">여기서 자연스레 반문이 고개를 든다. &quot;그럼 집안 규칙도 계획표도 다 치우고 대충 살라는 말인가? 질서가 무너지면 어쩌나?&quot; 나 역시 한때 그렇게 걱정했다. 계획표가 어긋나면 주말이 통째로 허물어질 것 같았다. 하지만 예수님은 질서를 없애신 게 아니다. 사람을 다그치던 규칙을 제자리로 돌려놓으신 것이다. <mark class="hl"><strong>주인을 잃은 규칙은 채찍이 되지만, 주인 앞의 규칙은 생명을 품는 울타리가 된다.</strong></mark> 그 울타리 안에서 이 날이 선과 생명을 위한 날임을 알아본다.</p>
+  </div>
+
+  <footer class="foot"><span>002</span><span>1단 / 18px · 1.8</span></footer>
+</article>
+
+<article class="page">
+  <header class="runhead"><b>안식일의 주인 앞에서 꽉 쥔 손을 펴다 (누가복음 6:1-11)</b><span>03 / 03</span></header>
+  <h2 class="subhead" style="margin-top:18px"><span class="subhead-num">3.</span>네 손을 내밀라, 오늘의 쉼이 열리는 자리</h2>
+
+  <figure style="margin-top:26px">
+    <div class="photo">
+      <svg viewBox="0 0 674 160" preserveAspectRatio="xMidYMid slice" role="img" aria-label="좌측 꽉 쥔 주먹에서 네 손을 내밀라의 부름으로 펼쳐지는 열린 손바닥과 풀려나는 숨결, 중앙 화면을 꺼서 엎어 둔 스마트폰과 따뜻한 햇살 아래 김이 모락모락 오르는 따뜻한 차 한 잔의 토요일 식탁, 우측 문턱 밖 일상으로 번지는 부드러운 온기의 3단 에디토리얼 세밀화"><defs><linearGradient id="gC3WarmBg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2c2420"/><stop offset="0.42" stop-color="#593f2b"/><stop offset="0.78" stop-color="#a37243"/><stop offset="1" stop-color="#e8bc79"/></linearGradient><linearGradient id="gC3Table" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#4a3222"/><stop offset="0.5" stop-color="#7c5336"/><stop offset="1" stop-color="#63422b"/></linearGradient><radialGradient id="gC3TeaGlow" cx="0.54" cy="0.45" r="0.42"><stop offset="0" stop-color="#fff7d6" stop-opacity="0.62"/><stop offset="0.55" stop-color="#f59e0b" stop-opacity="0.22"/><stop offset="1" stop-color="#2c2420" stop-opacity="0"/></radialGradient><linearGradient id="gC3Steam" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#fffbeb" stop-opacity="0.82"/><stop offset="1" stop-color="#fffbeb" stop-opacity="0"/></linearGradient></defs><rect width="674" height="160" fill="url(#gC3WarmBg)"/><rect width="674" height="160" fill="url(#gC3TeaGlow)"/><polygon points="225,0 455,0 535,120 185,120" fill="#fef3c7" opacity="0.14"/><g id="c3-left-hands" transform="translate(14, 14)"><rect x="0" y="0" width="192" height="132" rx="8" fill="#211b18" fill-opacity="0.82" stroke="#d9a05b" stroke-width="1.1"/><circle cx="44" cy="58" r="20" fill="#362822" stroke="#94a3b8" stroke-width="1" stroke-dasharray="3 3"/><rect x="33" y="48" width="22" height="18" rx="6" fill="#8c6b53" stroke="#3b2a1f" stroke-width="1.2"/><line x1="39" y1="48" x2="39" y2="58" stroke="#3b2a1f" stroke-width="1.1"/><line x1="45" y1="48" x2="45" y2="58" stroke="#3b2a1f" stroke-width="1.1"/><line x1="51" y1="48" x2="51" y2="58" stroke="#3b2a1f" stroke-width="1.1"/><text x="44" y="92" font-family="serif" font-size="8.2" fill="#cbd5e1" text-anchor="middle">꽉 쥔 주먹</text><path d="M68,58 L92,58" stroke="#fbbf24" stroke-width="1.8"/><polygon points="96,58 89,54 89,62" fill="#fbbf24"/><circle cx="140" cy="58" r="26" fill="#5c3d1e" stroke="#fcd34d" stroke-width="1.4"/><path d="M122,64 Q134,70 154,62 Q160,59 156,56 Q144,58 136,56" fill="none" stroke="#fde68a" stroke-width="2.2" stroke-linecap="round"/><path d="M124,58 Q138,50 158,48" fill="none" stroke="#fef3c7" stroke-width="1.8" stroke-linecap="round"/><path d="M126,53 Q138,44 154,42" fill="none" stroke="#fde68a" stroke-width="1.6" stroke-linecap="round"/><path d="M114,30 Q140,20 166,30" fill="none" stroke="#fcd34d" stroke-width="1.1" opacity="0.72"/><path d="M120,23 Q140,15 160,23" fill="none" stroke="#fef3c7" stroke-width="0.9" opacity="0.55"/><text x="140" y="96" font-family="serif" font-size="8.8" fill="#fde68a" text-anchor="middle" font-weight="bold">“네 손을 내밀라”</text><text x="96" y="118" font-family="serif" font-size="8.6" fill="#fef3c7" text-anchor="middle">눅 6:10 · 풀려나는 숨결과 손끝</text></g><g id="c3-center-table"><polygon points="204,104 494,104 510,160 190,160" fill="url(#gC3Table)"/><line x1="204" y1="104" x2="494" y2="104" stroke="#c89b6c" stroke-width="1.5"/><line x1="200" y1="122" x2="500" y2="122" stroke="#3b2416" stroke-width="0.9" opacity="0.48"/><line x1="195" y1="140" x2="505" y2="140" stroke="#3b2416" stroke-width="0.9" opacity="0.48"/><g transform="translate(226, 114) rotate(-6)"><rect x="0" y="0" width="58" height="26" rx="4.5" fill="#1e293b" stroke="#64748b" stroke-width="1.2"/><rect x="5" y="4" width="12" height="8" rx="2" fill="#0f172a" stroke="#475569" stroke-width="0.8"/><circle cx="9" cy="8" r="1.8" fill="#334155"/><circle cx="14" cy="8" r="1.8" fill="#334155"/></g><g transform="translate(336, 70)"><ellipse cx="38" cy="54" rx="38" ry="8" fill="#29180d" opacity="0.45"/><ellipse cx="36" cy="49" rx="32" ry="7" fill="#e8dcc8" stroke="#b89f7d" stroke-width="1.2"/><path d="M14,22 L58,22 L53,46 Q36,52 19,46 Z" fill="#f5ece0" stroke="#a68a64" stroke-width="1.3"/><path d="M58,26 C69,26 69,40 55,41" fill="none" stroke="#efe3d1" stroke-width="3" stroke-linecap="round"/><ellipse cx="36" cy="22" rx="22" ry="5.5" fill="#efe5d8" stroke="#b89f7d" stroke-width="1"/><ellipse cx="36" cy="23" rx="18" ry="4" fill="#b45309" opacity="0.88"/><ellipse cx="33" cy="22" rx="7" ry="1.6" fill="#fde68a" opacity="0.55"/><path d="M26,14 Q20,2 28,-8 Q34,-18 27,-28" fill="none" stroke="url(#gC3Steam)" stroke-width="2.4" stroke-linecap="round"/><path d="M37,13 Q44,0 35,-12 Q29,-22 38,-34" fill="none" stroke="url(#gC3Steam)" stroke-width="2.8" stroke-linecap="round"/><path d="M48,15 Q54,4 46,-7 Q41,-15 48,-24" fill="none" stroke="url(#gC3Steam)" stroke-width="2" stroke-linecap="round"/><path d="M-14,46 Q4,38 15,38" fill="none" stroke="#e6c39c" stroke-width="3.2" stroke-linecap="round"/><path d="M-10,51 Q6,45 17,44" fill="none" stroke="#d4a678" stroke-width="2.8" stroke-linecap="round"/><path d="M88,46 Q72,38 59,39" fill="none" stroke="#e6c39c" stroke-width="3.2" stroke-linecap="round"/><path d="M84,51 Q70,45 57,44" fill="none" stroke="#d4a678" stroke-width="2.8" stroke-linecap="round"/></g><rect x="236" y="138" width="232" height="16" rx="3" fill="#2b1a0e" opacity="0.82"/><text x="352" y="149" font-family="serif" font-size="8.8" fill="#fef3c7" text-anchor="middle">엎어 둔 스마트폰 · 따뜻한 차 한 잔과 부드러운 온기</text></g><g id="c3-right-horizon" transform="translate(514, 14)"><rect x="0" y="0" width="146" height="132" rx="8" fill="#3b2818" fill-opacity="0.78" stroke="#f2c97d" stroke-width="1.2"/><path d="M38,108 L38,44 Q73,16 108,44 L108,108 Z" fill="#fef3c7" opacity="0.24" stroke="#fde68a" stroke-width="1.3"/><circle cx="73" cy="62" r="16" fill="#fffbeb" opacity="0.52"/><circle cx="73" cy="62" r="28" fill="none" stroke="#fde68a" stroke-width="1" opacity="0.5"/><circle cx="73" cy="62" r="42" fill="none" stroke="#fcd34d" stroke-width="0.9" stroke-dasharray="4 4" opacity="0.42"/><line x1="24" y1="108" x2="122" y2="108" stroke="#fde68a" stroke-width="1.2" opacity="0.7"/><text x="73" y="98" font-family="serif" font-size="8.4" fill="#fef3c7" text-anchor="middle">일터와 문턱 밖 이웃으로</text><text x="73" y="122" font-family="serif" font-size="9" fill="#fde68a" text-anchor="middle" font-weight="bold">조용히 번지는 쉼</text></g></svg>
+    </div>
+    <figcaption class="cut-caption"><span>▲ 꽉 쥔 주먹을 펴고 스마트폰을 엎어 둔 토요일 식탁, 김이 모락모락 오르는 따뜻한 차 한 잔</span><span>누가복음 6:10-11 · “손바닥을 펴 곁을 향해 내밀 때, 굳었던 내 손이 사람을 살리는 손이 된다”</span></figcaption>
+  </figure>
+
+  <div class="body">
+    <p class="dc essay-p">무거운 침묵을 깨고 예수님의 음성이 회당 안으로 건너왔다. &quot;네 손을 내밀라.&quot; 옷자락 속에 오래 숨겼던 마른 손이 조심스레 쭉 펴지자, 오그라든 마디와 손바닥이 온전히 살아났다. 그런데 그 회복을 보고도 엿보던 이들은 노기가 가득하여 예수님을 어떻게 할까 의논했다. 이 선명한 대조가 오늘 우리 삶을 갈림길에 세운다. <mark class="hl"><strong>생명이 살아나는 자리에서도 주먹을 쥔 채 화를 품을 것인가, 주인의 부름에 손을 펴 살리는 이가 될 것인가.</strong></mark></p>
+    <p class="essay-p">돌이켜 보면 체크리스트와 피로를 움켜쥐느라 내 손도 오래전부터 마르고 굳어 있었다. 손바닥 위에 오늘의 일정표를 올려놓고 주먹을 꽉 쥐어 보면, 어깨가 솟고 턱에 힘이 들어가며 숨이 얕아진다. 반대로 손바닥을 하늘로 천천히 펴 내려놓으면, 솟았던 어깨가 툭 떨어지며 막힌 숨이 길게 풀린다. <mark class="hl"><strong>이 시간도 주인의 것이라는 고백은 머리로 외우기 전에, 풀려나는 숨결과 손끝이 먼저 안다.</strong></mark></p>
+    <p class="essay-p">그렇게 힘을 뺀 손으로 다시 토요일 오전의 식탁 앞에 선다. 스마트폰 화면을 꺼서 가만히 엎어 두고, 벽시계에서 눈을 떼어 맞은편 배우자의 피곤이 배어 있는 눈가를 바라본다. &quot;청소는 조금 늦게 해도 괜찮아. 이것부터 천천히 마셔.&quot; 김이 모락모락 오르는 따뜻한 차 한 잔을 두 손으로 건네는 순간, 서늘하던 식탁 위로 부드러운 온기가 서서히 번진다. <mark class="hl"><strong>손바닥을 펴 곁을 향해 내밀 때, 굳었던 내 손이 사람을 살리는 손이 된다.</strong></mark></p>
+  </div>
+  <section class="address">
+    <p class="essay-p"><mark class="hl"><strong>주말 식탁뿐 아니라 월요일 일터의 숨 가쁜 동료와 문턱 밖 이웃 앞에서도, 나는 잠시 멈춰 꽉 쥔 주먹을 펴 보려 한다.</strong></mark> 안식일의 주인을 떠올리며 곁의 얼굴을 먼저 살피는 그 짧은 틈에, 다그치던 마음이 누그러지기를 바란다. 그렇게 펴 내민 손길 사이로 내 하루도, 마주 앉은 이의 하루도 조용히 숨을 돌리면 좋겠다.</p>
+  </section>
+
+  <footer class="foot"><span>003</span><span>1단 / 18px · 1.8</span></footer>
+</article>
+</main>
+
+<div class="zoom" role="group" aria-label="지면 확대·축소">
+  <button type="button" id="zout" aria-label="축소">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M8 11h6M20 20l-4-4"/></svg>
+  </button>
+  <output id="zval">100%</output>
+  <button type="button" id="zin" aria-label="확대">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M8 11h6M11 8v6M20 20l-4-4"/></svg>
+  </button>
+</div>
+
+<div id="toast"></div>
+
+<script>
+  const fontSizes = [14, 16, 18, 20, 22, 24.3, 26];
+  const defaultFontSize = 18;
+  let currentFontSize = 18;
+
+  function showToast(msg) {
+    const t = document.getElementById('toast');
+    t.textContent = msg;
+    t.classList.add('show');
+    clearTimeout(window.__toastTimer);
+    window.__toastTimer = setTimeout(() => t.classList.remove('show'), 2200);
+  }
+
+  function applyFontSize(size) {
+    currentFontSize = size;
+    document.documentElement.style.setProperty('--body-size', size + 'px');
+    document.documentElement.style.setProperty('--pull-size', size + 'px');
+    document.documentElement.style.setProperty('--addr-size', size + 'px');
+    const percent = Math.round((size / defaultFontSize) * 100) + '%';
+    document.getElementById('fontScaleDisplay').textContent = percent;
+    try {
+      localStorage.setItem('ait_html_font_size', size);
+    } catch(e) {}
+  }
+
+  function changeFontSize(delta) {
+    let idx = fontSizes.indexOf(currentFontSize);
+    if (idx === -1) idx = fontSizes.indexOf(defaultFontSize);
+    let nextIdx = idx + delta;
+    if (nextIdx >= 0 && nextIdx < fontSizes.length) {
+      applyFontSize(fontSizes[nextIdx]);
+      showToast(`글자 크기 ${fontSizes[nextIdx]}px (${Math.round((fontSizes[nextIdx]/defaultFontSize)*100)}%)`);
+    }
+  }
+
+  function toggleTheme() {
+    const current = document.documentElement.getAttribute('data-theme');
+    const next = current === 'dark' ? 'light' : 'dark';
+    document.documentElement.setAttribute('data-theme', next);
+    try {
+      localStorage.setItem('ait_html_theme', next);
+    } catch(e) {}
+    showToast(next === 'dark' ? '다크 모드가 적용되었습니다.' : '라이트 모드가 적용되었습니다.');
+  }
+
+  function updateViewModeButton(mode) {
+    const btn = document.getElementById('viewModeBtn');
+    if (!btn) return;
+    if (mode === 'mobile') {
+      btn.textContent = '📄 A4뷰';
+      btn.title = 'A4 1단 지면 양식으로 보기';
+    } else {
+      btn.textContent = '📱 모바일뷰';
+      btn.title = '모바일 반응형 양식으로 보기';
+    }
+  }
+
+  function applyViewMode(mode, notify) {
+    document.body.setAttribute('data-view', mode);
+    updateViewModeButton(mode);
+    try {
+      localStorage.setItem('ait_html_view_mode', mode);
+    } catch(e) {}
+    if (notify) {
+      showToast(mode === 'mobile' ? '모바일 반응형 뷰가 적용되었습니다.' : 'A4 1단 지면 뷰가 적용되었습니다.');
+    }
+  }
+
+  function toggleViewMode() {
+    const current = document.body.getAttribute('data-view') || (window.innerWidth <= 840 ? 'mobile' : 'a4');
+    const next = current === 'mobile' ? 'a4' : 'mobile';
+    applyViewMode(next, true);
+  }
+
+  function sermonText() {
+    const title = document.getElementById('doc-title').innerText.trim();
+    const paragraphs = Array.from(document.querySelectorAll('.essay-p'))
+      .map(p => p.innerText.trim());
+    return `[${title}]\n\n${paragraphs.join('\n\n')}`;
+  }
+
+  async function copySermon() {
+    try {
+      await navigator.clipboard.writeText(sermonText());
+      showToast('본문 텍스트가 클립보드에 복사되었습니다.');
+    } catch (err) {
+      showToast('복사 기능을 지원하지 않습니다.');
+    }
+  }
+
+  async function shareSermon() {
+    if (navigator.share) {
+      try {
+        await navigator.share({
+          title: document.title,
+          url: window.location.href
+        });
+        return;
+      } catch (error) {
+        if (error.name === 'AbortError') return;
+      }
+    }
+    try {
+      await navigator.clipboard.writeText(window.location.href);
+      showToast('페이지 링크가 복사되었습니다.');
+    } catch (e) {
+      showToast('공유 기능을 지원하지 않는 환경입니다.');
+    }
+  }
+
+  (function(){
+    var book = document.getElementById('book');
+    var out = document.getElementById('zval');
+    var steps = [0.36, 0.5, 0.67, 0.8, 0.9, 1, 1.1, 1.25, 1.5];
+    var i = 5;
+    function apply(){
+      book.style.zoom = steps[i];
+      out.textContent = Math.round(steps[i]*100) + '%';
+    }
+    document.getElementById('zout').addEventListener('click', function(){
+      if(i>0){ i--; apply(); }
+    });
+    document.getElementById('zin').addEventListener('click', function(){
+      if(i<steps.length-1){ i++; apply(); }
+    });
+  })();
+
+  window.addEventListener('DOMContentLoaded', function() {
+    try {
+      const savedTheme = localStorage.getItem('ait_html_theme');
+      if (savedTheme) {
+        document.documentElement.setAttribute('data-theme', savedTheme);
+      }
+      const savedSize = localStorage.getItem('ait_html_font_size');
+      if (savedSize && fontSizes.includes(Number(savedSize))) {
+        applyFontSize(Number(savedSize));
+      }
+    } catch(e) {}
+    updateViewModeButton(window.innerWidth <= 840 ? 'mobile' : 'a4');
+  });
+
+  window.addEventListener('resize', function() {
+    if (!document.body.getAttribute('data-view')) {
+      updateViewModeButton(window.innerWidth <= 840 ? 'mobile' : 'a4');
+    }
+  });
+</script>
+</body>
+</html>
